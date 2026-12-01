@@ -1,0 +1,16 @@
+# Sources: https://straitly.ai/docs/quickstart, https://straitly.ai/models, https://api.straitly.ai/v1/models (checked 2026-12-01).
+id: straitly
+name: Straitly
+description: >-
+  OpenAI-compatible API gateway with one key for 100+ models from labs including Anthropic, OpenAI, Google, xAI and DeepSeek.
+  Billing is per token from prepaid credits, with no subscription or minimum, and most models are priced 40% under the provider's list price.
+  If a provider goes down, requests move to another provider. Failed requests are not billed.
+  Data handling policy: https://straitly.ai/privacy.
+api_base_url: https://api.straitly.ai/v1
+auth_type: bearer
+regions:
+  # Worldwide API access, not a processing-residency guarantee.
+  - global
+compatibility: openai
+created_at: "2026-12-01T00:00:00.000Z"
+updated_at: "2026-12-01T00:00:00.000Z"
