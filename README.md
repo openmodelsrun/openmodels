@@ -2,9 +2,9 @@
 
 The open-source registry of LLM models, inference providers, and provider-model mappings. Community-maintained, schema-validated, and machine-readable.
 
-**Current stats:** 241 models · 55 providers · 323 mappings
+**Current stats:** 242 models · 56 providers · 326 mappings
 
-Registry 1.23.0 adds 17 models and 21 verified connections, including GPT-6.2 Astra and Sol, Claude Fable 5.2, Gemini 4 Carbon, Hydrogen and Neon, Qwen4-Max, and Olala on OVHcloud AI Endpoints. Models without public pay-as-you-go API access are listed without inferred prices.
+Registry 1.24.0 adds [Amazon Ergo 1.0](https://huggingface.co/Amazon-FMR/Ergo), connections for GLM-5.4 and three additional models on Amazon Bedrock, and current Gemini 4 Argon and Carbon pricing. Retired Gemini 2.5 Pro and Flash cards are retained without their former Google connections. See the [changelog](CHANGELOG.md) for sources and pricing conditions.
 
 Sber's GigaChat 3.1 open-weight entries are retained as models, but their unverified hosted endpoints and USD rates are no longer listed as provider mappings. Current API access and RUB tariffs are described in the provider record and linked release notes.
 
@@ -16,6 +16,7 @@ OpenModels is a structured, version-controlled registry that serves as the singl
 
 | Vendor | Models |
 |--------|--------|
+| Amazon | Amazon Ergo 1.0 |
 | OpenAI | GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Sol, GPT-6 Luna, GPT-6 Astra, GPT-5.6 Terra, GPT-5.6 Sol, GPT-5.6 Luna, GPT-5.5, GPT-5.4 Mini, GPT-OSS 120B, GPT-OSS 20B, GPT-5.4, GPT-5.5 Pro, GPT-5, GPT-4 |
 | Anthropic | Claude Fable 5.2, Claude Haiku 5.5, Claude Sonnet 5.5, Claude Opus 5.5, Claude Fable 5.1, Claude Opus 5, Claude Sonnet 5, Claude Mythos 5, Claude Fable 5, Claude Opus 4.8, Claude Opus 4.7, Claude Sonnet 4.6, Claude Opus 4.6, Claude Sonnet 4.5, Claude Haiku 4.5, Claude 3 Opus |
 | Google | Gemini 4 Neon, Gemini 4 Hydrogen, Gemini 4 Carbon, Gemini 4 Argon, Gemini 3.8 Flash, Gemini 3.7 Flash, Gemini 3.6 Flash, Gemini 3.5 Flash-Lite, Gemini 3.5 Flash Cyber, Gemini 3.5 Pro, DiffusionGemma, Gemma 4 12B, Gemini 3 Flash, Gemini 3.5 Flash, Gemini 3.1 Flash-Lite, Gemma 4 (E2B/E4B/26B/31B), Gemini 3.1 Pro, Gemini 2.5 Pro, Gemini 2.5 Flash, Gemma 3 (1B/4B/12B/27B) |
@@ -80,7 +81,7 @@ OpenModels is a structured, version-controlled registry that serves as the singl
 
 ### Providers
 
-01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · Featherless · Fireworks · Google AI Studio · Google (Vertex AI) · Groq · Hugging Face Inference · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Lambda · Meta · MiniMax · Mistral · Modal · Moonshot · Nebius · NLP Cloud · Novita · NVIDIA NIM · OpenAI · OpenRouter · OVHcloud AI Endpoints · Perplexity · Reka AI · Replicate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · SiliconFlow · Snowflake Cortex AI · Synap by Linkrra · Tinker · Together AI · Upstage · xAI · Xiaomi MiMo · Yandex Cloud · Zhipu AI
+01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · Featherless · Fireworks · Google AI Studio · Google (Vertex AI) · Groq · Hugging Face Inference · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Lambda · Meta · MiniMax · Mistral · Modal · Moonshot · Nebius · NLP Cloud · Novita · NVIDIA NIM · OpenAI · OpenRouter · OVHcloud AI Endpoints · Perplexity · Reka AI · Replicate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · SiliconFlow · Snowflake Cortex AI · Synap by Linkrra · Tinker · Together AI · Upstage · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
 
 ## Structure
 
@@ -136,6 +137,8 @@ updated_at: "2025-01-01T00:00:00.000Z"
 ```
 
 **Required fields:** id, name, description, capabilities, modalities, context_window, licensing, created_at, updated_at
+
+When documented, also record the model's release date, lifecycle, openness, weight availability, license URL, self-hosting support, or parameter counts using the optional [model schema](schemas/model.schema.json) fields. A custom weight license should not be labeled Apache or MIT.
 
 #### Benchmark results (optional)
 

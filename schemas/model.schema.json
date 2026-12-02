@@ -109,6 +109,48 @@
       "minLength": 2,
       "maxLength": 2
     },
+    "release_date": {
+      "type": "string",
+      "description": "Published model release date (YYYY-MM-DD)",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "lifecycle_status": {
+      "type": "string",
+      "description": "Lifecycle of the canonical model, not any one API route",
+      "enum": ["active", "deprecated", "retired", "unknown"]
+    },
+    "openness_status": {
+      "type": "string",
+      "description": "Documented openness, including weights under a restricted license",
+      "enum": ["open_source", "open_weights", "open_weights_restricted", "proprietary", "unknown"]
+    },
+    "license_url": {
+      "type": "string",
+      "description": "Source for the model's published license terms",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "weights_available": {
+      "type": "boolean",
+      "description": "Whether downloadable weights are documented as available"
+    },
+    "local_deployment_support": {
+      "type": "boolean",
+      "description": "Whether self-hosted deployment is documented"
+    },
+    "parameter_count": {
+      "type": "integer",
+      "description": "Published total number of parameters",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "active_parameter_count": {
+      "type": "integer",
+      "description": "Published number of active parameters per token",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
     "benchmarks": {
       "type": "array",
       "description": "Published benchmark results for the model. Scores are copied from the cited source; do not add estimates.",

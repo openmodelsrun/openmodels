@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.24.0] - 2026-12-02
+
+### Added
+- **Amazon Ergo 1.0**, an open-weight 1.1T / 55B-active text model with 1,048,576 context tokens and up to 131,072 output tokens on Bedrock. Added Bedrock Global and OpenRouter at **$1 input / $3 output / $0.03 cache read** per million tokens, with **$1.25 cache writes** for the Bedrock 30-minute tier. The separate US rate is documented, and Turbo remains limited preview. [AWS model card](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html), [weights](https://huggingface.co/Amazon-FMR/Ergo), [license](https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md).
+- **GLM-5.4** connections on the international **Z.AI** Model API and OpenRouter, at **$1.40 input / $4.40 output / $0.26 cache read** per million. The canonical model ID and the separate Zhipu BigModel provider are unchanged. [Z.AI pricing](https://docs.z.ai/guides/overview/pricing), [OpenRouter catalog](https://openrouter.ai/api/v1/models).
+- **Amazon Bedrock Global** connections for **GPT-6.2 Astra**, **GPT-6.2 Sol**, and **Claude Fable 5.2**, including documented cache prices. The OpenAI rates are Standard for up to 272K input tokens; other tiers and the long-context rates are not folded into the standard row. [Astra](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-astra.html), [Sol](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-sol.html), [Fable](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-2.html).
+
+### Changed
+- **Gemini 4 Argon and Carbon** now list **$4 input / $20 output / $0.20 cache read** per million on Google AI Studio and OpenRouter. The Google Standard change took effect December 1; separately priced Batch, Flex, and Priority tiers are not substituted. [Google pricing](https://aistudio.google.com/docs/pricing), [OpenRouter catalog](https://openrouter.ai/api/v1/models).
+- Retired the **Gemini 2.5 Pro and Flash** connections on Google AI Studio and Vertex AI, retaining the canonical model IDs. Vertex AI retired both October 20. As of December 1, the old Gemini API IDs route to **Gemini 3.8 Flash** and **Gemini 3.5 Flash-Lite**, respectively. [Gemini API deprecations](https://aistudio.google.com/docs/deprecations), [Vertex AI lifecycle](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions).
+- Model files can record optional release, lifecycle, weight, license, and parameter metadata. Total coverage: **242 models, 56 providers, 326 mappings**, excluding the hidden pricing example.
+
 ## [1.23.1] - 2026-11-24
 
 ### Changed
