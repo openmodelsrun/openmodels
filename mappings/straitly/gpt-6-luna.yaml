@@ -1,4 +1,5 @@
-# Source: https://api.straitly.ai/v1/models and https://straitly.ai/models (checked 2026-12-01).
+# Source: https://api.straitly.ai/v1/models and https://straitly.ai/api/catalog (checked 2026-12-02).
+# cache_write_per_million is the one cache-write rate both feeds publish; they list no duration or API-format tier.
 model_id: gpt-6-luna
 provider_id: straitly
 provider_model_name: gpt-6-luna
@@ -6,6 +7,7 @@ pricing:
   input_per_million: 0.06
   output_per_million: 0.3
   currency: USD
+  cache_write_per_million: 0.075
   cache_read_per_million: 0.006
 rate_limits:
   requests_per_minute: null
@@ -14,4 +16,4 @@ context_window_override: null
 available_regions:
   - global
 created_at: "2026-12-01T00:00:00.000Z"
-updated_at: "2026-12-01T00:00:00.000Z"
+updated_at: "2026-12-02T00:00:00.000Z"
