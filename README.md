@@ -2,9 +2,9 @@
 
 The open-source registry of LLM models, inference providers, and provider-model mappings. Community-maintained, schema-validated, and machine-readable.
 
-**Current stats:** 242 models · 56 providers · 326 mappings
+**Current stats:** 243 models · 57 providers · 339 mappings
 
-Registry 1.24.0 adds [Amazon Ergo 1.0](https://huggingface.co/Amazon-FMR/Ergo), connections for GLM-5.4 and three additional models on Amazon Bedrock, and current Gemini 4 Argon and Carbon pricing. Retired Gemini 2.5 Pro and Flash cards are retained without their former Google connections. See the [changelog](CHANGELOG.md) for sources and pricing conditions.
+Registry 1.25.0 adds [MiniMax M4](https://www.minimax.io/blog/m4) on MiniMax and OpenRouter. It also includes the community-contributed Straitly provider and its 11 model connections. See the [changelog](CHANGELOG.md) for sources and pricing.
 
 Sber's GigaChat 3.1 open-weight entries are retained as models, but their unverified hosted endpoints and USD rates are no longer listed as provider mappings. Current API access and RUB tariffs are described in the provider record and linked release notes.
 
@@ -29,7 +29,7 @@ OpenModels is a structured, version-controlled registry that serves as the singl
 | Cohere | Command A+, Command A, Command R7B |
 | Cohere For AI | Tiny Aya, Aya Expanse 32B |
 | Zhipu | GLM-5.4, GLM-5.3-Prime, GLM-5.3-FlashX, GLM-5.3-Flash, GLM-5.3, GLM-5.2, GLM-5.1, GLM-4.7 |
-| MiniMax | M3.1 Flash, M3, M2.7 |
+| MiniMax | M4, M3.1 Flash, M3, M2.7 |
 | China Telecom (TeleAI) | Xing4.0-29B-A4B |
 | Sarvam AI | Sarvam-M, Sarvam-105B, Sarvam-30B, Sarvam-1 |
 | Sakana AI | Sakana Fugu Ultra v2, Sakana Fugu Max, Sakana Namazu, Sakana Fugu Ultra, Sakana Fugu |
@@ -81,7 +81,7 @@ OpenModels is a structured, version-controlled registry that serves as the singl
 
 ### Providers
 
-01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · Featherless · Fireworks · Google AI Studio · Google (Vertex AI) · Groq · Hugging Face Inference · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Lambda · Meta · MiniMax · Mistral · Modal · Moonshot · Nebius · NLP Cloud · Novita · NVIDIA NIM · OpenAI · OpenRouter · OVHcloud AI Endpoints · Perplexity · Reka AI · Replicate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · SiliconFlow · Snowflake Cortex AI · Synap by Linkrra · Tinker · Together AI · Upstage · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
+01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · Featherless · Fireworks · Google AI Studio · Google (Vertex AI) · Groq · Hugging Face Inference · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Lambda · Meta · MiniMax · Mistral · Modal · Moonshot · Nebius · NLP Cloud · Novita · NVIDIA NIM · OpenAI · OpenRouter · OVHcloud AI Endpoints · Perplexity · Reka AI · Replicate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · SiliconFlow · Snowflake Cortex AI · Straitly · Synap by Linkrra · Tinker · Together AI · Upstage · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
 
 ## Structure
 

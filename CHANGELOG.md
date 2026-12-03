@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.25.0] - 2026-12-03
+
+### Added
+- **MiniMax M4**, a multimodal model with a 1M-token context window and text, image, and video input. MiniMax and OpenRouter both list **$0.80 input / $3.10 output / $0.05 cached input** per million tokens. Downloadable weights are announced but not yet published. [MiniMax announcement](https://www.minimax.io/blog/m4), [MiniMax pricing](https://platform.minimax.io/docs/pricing/overview), [OpenRouter catalog](https://openrouter.ai/api/v1/models).
+- **Straitly** provider and 11 model connections from [community PR #15](https://github.com/openmodelsrun/openmodels/pull/15). Total coverage: **243 models, 57 providers, 339 mappings**, excluding the hidden pricing example.
+
 ## [1.24.0] - 2026-12-02
 
 ### Added
