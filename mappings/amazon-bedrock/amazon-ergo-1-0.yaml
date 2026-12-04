@@ -1,0 +1,24 @@
+# https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
+# Bedrock Runtime, Global CRIS Standard (30-minute cache writes).
+# US CRIS (us.amazon.ergo-1.0) costs $1.10 input / $3.30 output /
+# $0.033 cache read / $1.375 cache write per million. No in-Region inference.
+model_id: amazon-ergo-1-0
+provider_id: amazon-bedrock
+provider_model_name: global.amazon.ergo-1.0
+pricing:
+  input_per_million: 1
+  output_per_million: 3
+  cache_read_per_million: 0.03
+  cache_write_per_million: 1.25
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+available_regions:
+  - us-east-1
+  - us-west-2
+  - eu-west-1
+  - ap-southeast-1
+created_at: "2026-12-01T00:00:00.000Z"
+updated_at: "2026-12-02T00:00:00.000Z"

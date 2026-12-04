@@ -1,0 +1,30 @@
+# Sources checked 2026-12-03:
+# https://www.minimax.io/blog/m4
+# https://platform.minimax.io/docs/guides/text-generation#supported-models
+# https://github.com/MiniMax-AI/MiniMax-M4
+id: minimax-m4
+name: MiniMax M4
+description: "MiniMax's multimodal flagship for long-running coding, reasoning, and tool-using workflows. It has 2.74 trillion parameters, 66 billion active per token, and a 1,000,000-token context window. The API accepts text, images, and video and returns text, with configurable adaptive reasoning. Downloadable weights are announced but not yet published."
+capabilities:
+  - chat
+  - completion
+  - function-calling
+  - vision
+  - code-generation
+  - reasoning
+modalities:
+  - text
+  - image
+  - video
+  - code
+context_window: 1000000
+# API-only at launch; terms for downloadable weights are not yet published.
+licensing: proprietary
+country: cn
+release_date: "2026-12-03"
+lifecycle_status: active
+weights_available: false
+parameter_count: 2740000000000
+active_parameter_count: 66000000000
+created_at: "2026-12-03T00:00:00.000Z"
+updated_at: "2026-12-03T00:00:00.000Z"

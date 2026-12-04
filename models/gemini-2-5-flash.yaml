@@ -1,6 +1,12 @@
+# https://aistudio.google.com/docs/deprecations
+# https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/2-5-flash
 id: gemini-2-5-flash
 name: Gemini 2.5 Flash
-description: Google's cost-effective model optimized for high throughput tasks. Balances speed and intelligence with strong multimodal capabilities and 1M token context window.
+description: >-
+  Google's retired high-throughput multimodal model with a 1M-token context.
+  Vertex AI retired it on October 20, 2026. Since December 1, 2026, the old
+  Gemini API endpoint routes to Gemini 3.5 Flash-Lite rather than serving
+  Gemini 2.5 Flash.
 capabilities:
   - chat
   - completion
@@ -18,5 +24,6 @@ modalities:
 context_window: 1000000
 licensing: proprietary
 country: us
+lifecycle_status: retired
 created_at: "2025-06-17T00:00:00.000Z"
-updated_at: "2026-05-01T00:00:00.000Z"
+updated_at: "2026-12-02T00:00:00.000Z"
