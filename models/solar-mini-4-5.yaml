@@ -1,0 +1,32 @@
+# Sources checked 2026-12-05:
+# https://www.upstage.ai/blog/en/solar-mini-4-5
+# https://console.upstage.ai/ko/docs/models/solar-mini-4-5
+id: solar-mini-4-5
+name: Solar Mini 4.5
+description: >-
+  Upstage's production text model for coding, tool use, and long documents.
+  The 34B mixture-of-experts model activates 3B parameters per token and
+  supports a 524,288-token context. The stable API version was released on
+  December 3, 2026, with Upstage and OpenRouter offering a 90% discount
+  through December 15, 2026 (UTC). On-premises deployment is available by
+  arrangement with Upstage; downloadable weights have not been published.
+capabilities:
+  - chat
+  - completion
+  - function-calling
+  - code-generation
+  - reasoning
+modalities:
+  - text
+  - code
+context_window: 524288
+licensing: proprietary
+weights_available: false
+local_deployment_support: true
+country: kr
+release_date: "2026-12-03"
+lifecycle_status: active
+parameter_count: 34000000000
+active_parameter_count: 3000000000
+created_at: "2026-12-03T00:00:00.000Z"
+updated_at: "2026-12-05T00:00:00.000Z"

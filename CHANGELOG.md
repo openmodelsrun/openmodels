@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.26.0] - 2026-12-05
+
+### Added
+- **Qwen4-35B-A3B**, with Apache 2.0 weights, native 1,048,576-token context, and Alibaba Model Studio Singapore and OpenRouter connections. Both list **$0.06 input / $0.36 output / $0.003 cached input** per million tokens. The direct Alibaba endpoint has a 1,000,000-token limit. [Weights](https://huggingface.co/Qwen/Qwen4-35B-A3B), [Alibaba documentation](https://www.alibabacloud.com/help/en/model-studio/qwen4-35b-a3b), [OpenRouter catalog](https://openrouter.ai/api/v1/models).
+- **Solar Mini 4.5** on Upstage and OpenRouter. The registry records **$0.10 input / $0.40 output / $0.01 cached input** per million tokens at list price; the 90% launch discount ends December 15, 2026 (UTC). The Upstage provider now uses the documented API base URL. [Upstage model card](https://console.upstage.ai/ko/docs/models/solar-mini-4-5), [announcement](https://www.upstage.ai/blog/en/solar-mini-4-5).
+- **Xing4.1 Preview**, with Apache 2.0 weights and a documented TeleAI API. Alibaba Model Studio China's CNY tariff is described on the card, not included in USD comparisons. [Weights](https://huggingface.co/XingChen-AGI/Xing4.1-Preview), [API](https://github.com/XingChen-AGI/Xing4.1-Preview#quick-start), [China pricing](https://help.aliyun.com/zh/model-studio/xing-4-1-preview-by-xing).
+- **Mistral Cloud** connection for **GLM-5.4**. The EU endpoint charges **$1.54 input / $4.84 output / $0.154 cached input** per million tokens, including the 10% regional surcharge on Mistral's list prices. [Mistral announcement](https://mistral.ai/news/glm-5-4/), [regional billing](https://docs.mistral.ai/inference/regional-inference#pricing).
+
+### Changed
+- Marked **Gemini 4 Argon** as deprecated. On December 15, 2026, Google will remove Argon from AI Studio and route its Gemini API ID to Gemini 4 Carbon at Carbon rates. Existing provider mappings and tariffs are retained for now. [Google deprecations](https://aistudio.google.com/docs/deprecations#gemini-4-models).
+
+Total coverage: **246 models, 57 providers, 344 mappings**, excluding the hidden pricing example.
+
 ## [1.25.0] - 2026-12-03
 
 ### Added

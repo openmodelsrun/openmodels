@@ -1,0 +1,35 @@
+# Sources checked 2026-12-05:
+# https://github.com/XingChen-AGI/Xing4.1-Preview
+# https://huggingface.co/XingChen-AGI/Xing4.1-Preview
+# https://help.aliyun.com/zh/model-studio/xing-4-1-preview-by-xing
+id: xing-4-1-preview
+name: Xing4.1 Preview
+description: >-
+  China Telecom TeleAI's text-only preview model for coding, reasoning, and
+  long-running tool use. This 285B mixture-of-experts model activates about
+  17B parameters per token and has a native 1,048,576-token context. Apache
+  2.0 weights are available for self-hosting. TeleAI Open Platform offers
+  the OpenAI-compatible Xing4.1-Preview API. Separately, Alibaba Cloud
+  Model Studio China publishes list rates of CNY 1.50 input, CNY 6.00 output,
+  and CNY 0.03 cached input per million tokens.
+capabilities:
+  - chat
+  - completion
+  - function-calling
+  - code-generation
+  - reasoning
+modalities:
+  - text
+  - code
+context_window: 1048576
+licensing: apache-2.0
+license_url: https://github.com/XingChen-AGI/Xing4.1-Preview/blob/main/LICENSE
+weights_available: true
+local_deployment_support: true
+country: cn
+release_date: "2026-11-23"
+lifecycle_status: active
+parameter_count: 285000000000
+active_parameter_count: 17000000000
+created_at: "2026-11-23T00:00:00.000Z"
+updated_at: "2026-12-05T00:00:00.000Z"

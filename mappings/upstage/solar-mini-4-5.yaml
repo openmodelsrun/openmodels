@@ -1,0 +1,21 @@
+# Sources checked 2026-12-05:
+# https://console.upstage.ai/ko/docs/models/solar-mini-4-5
+# https://www.upstage.ai/blog/en/solar-mini-4-5
+# List rates, not the $0.01 input / $0.04 output / $0.001 cache-read
+# launch offer valid through 2026-12-15 (UTC).
+model_id: solar-mini-4-5
+provider_id: upstage
+provider_model_name: solar-mini-4-5
+pricing:
+  input_per_million: 0.10
+  output_per_million: 0.40
+  cache_read_per_million: 0.01
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+available_regions:
+  - global
+created_at: "2026-12-03T00:00:00.000Z"
+updated_at: "2026-12-05T00:00:00.000Z"

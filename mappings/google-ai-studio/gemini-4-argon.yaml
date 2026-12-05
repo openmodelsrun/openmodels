@@ -1,6 +1,8 @@
 # Source: https://aistudio.google.com/docs/pricing#gemini-4-argon
-# Standard rates effective 2026-12-01, checked 2026-12-02.
+# Standard rates effective 2026-12-01, checked 2026-12-05.
 # Implicit caching only; thinking tokens are included in output pricing.
+# https://aistudio.google.com/docs/deprecations#gemini-4-models
+# Google will route this model ID to Carbon starting 2026-12-15.
 model_id: gemini-4-argon
 provider_id: google-ai-studio
 provider_model_name: gemini-4-argon
@@ -16,4 +18,4 @@ context_window_override: null
 available_regions:
   - global
 created_at: "2026-10-13T00:00:00.000Z"
-updated_at: "2026-12-01T00:00:00.000Z"
+updated_at: "2026-12-05T00:00:00.000Z"

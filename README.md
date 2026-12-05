@@ -2,9 +2,9 @@
 
 The open-source registry of LLM models, inference providers, and provider-model mappings. Community-maintained, schema-validated, and machine-readable.
 
-**Current stats:** 243 models · 57 providers · 339 mappings
+**Current stats:** 246 models · 57 providers · 344 mappings
 
-Registry 1.25.0 adds [MiniMax M4](https://www.minimax.io/blog/m4) on MiniMax and OpenRouter. It also includes the community-contributed Straitly provider and its 11 model connections. See the [changelog](CHANGELOG.md) for sources and pricing.
+Registry 1.26.0 adds **Qwen4-35B-A3B**, **Solar Mini 4.5**, and **Xing4.1 Preview**. GLM-5.4 gains a Mistral Cloud EU connection, and Gemini 4 Argon is marked deprecated ahead of Google's December 15 migration to Carbon. See the [changelog](CHANGELOG.md) for sources and pricing.
 
 Sber's GigaChat 3.1 open-weight entries are retained as models, but their unverified hosted endpoints and USD rates are no longer listed as provider mappings. Current API access and RUB tariffs are described in the provider record and linked release notes.
 
@@ -24,13 +24,13 @@ OpenModels is a structured, version-controlled registry that serves as the singl
 | DeepSeek | DeepSeek V4.1 Flash 1017, DeepSeek V4 Flash Vision Exp, DeepSeek V4 Pro, DeepSeek V4 Flash, DeepSeek V4, DeepSeek R1, DeepSeek V3 |
 | Meta | Muse Ember, Muse Spark 1.3, Muse Spark 1.2, Muse Glimmer 30B, Muse Spark 1.1, Muse Spark, Llama 4 Scout, Llama 4 Maverick, Llama 3.3 70B, Llama 3.2 (3B/11B/90B), Llama 3.1 8B |
 | Mistral | Mistral Large 4, Mistral Small 4, Mistral Medium 3.5, Mistral Large 3, Devstral 2, Mistral Small 3.1, Codestral |
-| Alibaba | Qwen4-Max, Qwen 3.8 Max Prime, Qwen 3.8 Omni Flash, Qwen 3.8 Flash, Qwen3.8-Flash-Next, Qwen 3.8 Max, Qwen 3.8 2.4T-A95B, Qwen 3.8 27B, Qwen Flash Character, Qwen 3.7 Flash, Qwen 3.7 Plus, Qwen 3.7 Max, Qwen 3.6 (27B, 35B-A3B, Plus), Qwen 3.6, Qwen3 Coder, Qwen3 Coder 30B A3B Instruct, Qwen3 235B, Qwen3 32B, QwQ-32B |
+| Alibaba | Qwen4-Max, Qwen4-35B-A3B, Qwen 3.8 Max Prime, Qwen 3.8 Omni Flash, Qwen 3.8 Flash, Qwen3.8-Flash-Next, Qwen 3.8 Max, Qwen 3.8 2.4T-A95B, Qwen 3.8 27B, Qwen Flash Character, Qwen 3.7 Flash, Qwen 3.7 Plus, Qwen 3.7 Max, Qwen 3.6 (27B, 35B-A3B, Plus), Qwen 3.6, Qwen3 Coder, Qwen3 Coder 30B A3B Instruct, Qwen3 235B, Qwen3 32B, QwQ-32B |
 | Moonshot | Kimi K3.1 Pro, Kimi K3, Kimi K2.7 Code, Kimi K2.6 |
 | Cohere | Command A+, Command A, Command R7B |
 | Cohere For AI | Tiny Aya, Aya Expanse 32B |
 | Zhipu | GLM-5.4, GLM-5.3-Prime, GLM-5.3-FlashX, GLM-5.3-Flash, GLM-5.3, GLM-5.2, GLM-5.1, GLM-4.7 |
 | MiniMax | M4, M3.1 Flash, M3, M2.7 |
-| China Telecom (TeleAI) | Xing4.0-29B-A4B |
+| China Telecom (TeleAI) | Xing4.1 Preview, Xing4.0-29B-A4B |
 | Sarvam AI | Sarvam-M, Sarvam-105B, Sarvam-30B, Sarvam-1 |
 | Sakana AI | Sakana Fugu Ultra v2, Sakana Fugu Max, Sakana Namazu, Sakana Fugu Ultra, Sakana Fugu |
 | Motif Technologies | Motif 3 Beta |
@@ -72,7 +72,7 @@ OpenModels is a structured, version-controlled registry that serves as the singl
 | Dots Studio | Dots3-Note Preview |
 | Liquid AI | LFM2.5-2.6B |
 | Inference.net | Schematron V2 Turbo, Schematron V2 Small |
-| Upstage | Solar Pro 4, Solar Mini 4, Solar Pro 3 |
+| Upstage | Solar Pro 4, Solar Mini 4.5, Solar Mini 4, Solar Pro 3 |
 | LLM360/MBZUAI | K2 Think |
 | OpenAI (Audio) | Whisper |
 | VNGRS | Kumru 7B |

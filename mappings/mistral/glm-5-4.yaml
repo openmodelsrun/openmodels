@@ -1,0 +1,21 @@
+# Sources checked 2026-12-05:
+# https://mistral.ai/news/glm-5-4/
+# https://docs.mistral.ai/inference/regional-inference
+# EU route: https://api.eu.mistral.ai/v1. Prices include the 10% regional
+# surcharge on the published $1.40 input / $4.40 output / $0.14 cache read.
+model_id: glm-5-4
+provider_id: mistral
+provider_model_name: zai-glm-5-4
+pricing:
+  input_per_million: 1.54
+  output_per_million: 4.84
+  cache_read_per_million: 0.154
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+available_regions:
+  - eu-west-1
+created_at: "2026-12-02T00:00:00.000Z"
+updated_at: "2026-12-05T00:00:00.000Z"
