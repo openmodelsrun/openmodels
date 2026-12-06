@@ -1,0 +1,18 @@
+# Sources (accessed 2026-12-06):
+# https://inference.voracompute.com/docs/agents (base URL, Bearer API key,
+#   OpenAI-compatible Chat Completions, stateless Responses, Anthropic Messages)
+# https://inference.voracompute.com/docs/models (models, limits, flat plan, hosting EU)
+# https://api.voracompute.com/v1/models (public, no key)
+# https://voracompute.com/inference#pricing (flat plan per person)
+id: vora
+name: Vora Compute
+description: Vora Compute provides an OpenAI-compatible API (Chat Completions, stateless Responses, and Anthropic Messages) for open-weight models on GPUs in the European Union, serving Qwen4 35B-A3B. Access is priced as a flat subscription per person with no per-token billing, under a fair-use limit of up to 4 requests at a time per account. The API does not store prompts, responses or images, and requests are not used to train models.
+api_base_url: https://api.voracompute.com/v1
+auth_type: bearer
+regions:
+  # Inference runs on GPUs in the EU. eu-west-1 is the code the other EU-hosted
+  # providers in this registry use.
+  - eu-west-1
+compatibility: openai
+created_at: "2026-11-28T00:00:00.000Z"
+updated_at: "2026-12-06T00:00:00.000Z"
