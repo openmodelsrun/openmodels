@@ -1,6 +1,7 @@
 # Source: https://synap402.com/v1/models (checked 2026-12-06).
 # Route: Linkrra-operated GPUs; if no node is free, a zero-data-retention partner serves it at the same input/output price.
-# cache_read_per_million is the feed's cached-input rate and applies only on Linkrra nodes.
+# No cache_read_per_million here: the cached-input rate applies only on Linkrra nodes, not on the partner route,
+# so it is stated in providers/linkrra.yaml instead (a mapping-level rate would understate partner-route cost).
 # Text input only on this deployment; tools and tool_choice none/auto are advertised.
 model_id: muse-glimmer-30b
 provider_id: linkrra
@@ -9,7 +10,6 @@ pricing:
   input_per_million: 0.28
   output_per_million: 1.1
   currency: USD
-  cache_read_per_million: 0.035
 rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
