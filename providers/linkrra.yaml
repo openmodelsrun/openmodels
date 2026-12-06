@@ -8,7 +8,8 @@ description: >-
   when no Linkrra node is free, the request is served by a zero-data-retention partner at the same listed price.
   Gemma 4 26B A4B and Qwen3 VL 30B A3B Instruct currently have no Linkrra node and are served by a zero-data-retention partner as their normal route, at the listed price.
   The cached-input rate applies only to requests served on Linkrra nodes. The public model feed shows the current route of each model.
-  Prompts and completions are not stored or used for training. Data handling policy: https://synap402.com/privacy.
+  Prompts and completions are not stored or used for training.
+  This listing does not guarantee exclusively local request handling or zero retention. Data handling policy: https://synap402.com/privacy.
 api_base_url: https://synap402.com/v1
 auth_type: bearer
 regions:

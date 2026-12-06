@@ -2,6 +2,8 @@
 # Route: Linkrra-operated GPUs; if no node is free, a zero-data-retention partner serves it at the same input/output price.
 # cache_read_per_million is the feed's cached-input rate and applies only on Linkrra nodes.
 # Tools and tool_choice none/auto are advertised.
+# Context: Linkrra nodes serve 131,072 tokens (vLLM max_model_len, checked 2026-12-06); the partner route serves 262,144.
+# The feed currently shows 262,144; 131,072 is listed here because it holds on both routes.
 model_id: qwen3-30b-a3b-instruct-2507
 provider_id: linkrra
 provider_model_name: qwen/qwen3-30b-a3b-instruct-2507
@@ -13,7 +15,7 @@ pricing:
 rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
-context_window_override: 262144
+context_window_override: 131072
 available_regions:
   - global
 created_at: "2026-11-08T00:00:00.000Z"

@@ -1,6 +1,7 @@
 # Source: https://synap402.com/v1/models (checked 2026-12-06).
 # Route (feed route=upstream): currently no Linkrra node; served by a zero-data-retention partner as the normal route, at this listed price.
 # No cached-input rate is published for this route. Context limit is the one the feed advertises for the current route.
+# On the partner route a single completion may be capped at 16,384 tokens.
 # Text and image input; tools and tool_choice none/auto are advertised.
 model_id: qwen3-vl-30b-a3b-instruct
 provider_id: linkrra
