@@ -1,6 +1,7 @@
-# Source: https://pool.linkrra.com/v1/models (checked 2026-10-21).
-# Linkrra reports AWQ 4-bit weights; tools and json_schema are advertised.
-# These prices apply to Linkrra nodes while available; see the provider's routing caveat.
+# Source: https://synap402.com/v1/models (checked 2026-12-06).
+# Route: Linkrra-operated GPUs; if no node is free, a zero-data-retention partner serves it at the same input/output price.
+# cache_read_per_million is the feed's cached-input rate and applies only on Linkrra nodes.
+# Tools, tool_choice none/auto/required and json_schema are advertised.
 model_id: qwen3-coder-30b-a3b
 provider_id: linkrra
 provider_model_name: qwen3-coder-30b
@@ -8,11 +9,12 @@ pricing:
   input_per_million: 0.0675
   output_per_million: 0.27
   currency: USD
+  cache_read_per_million: 0.03375
 rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
-context_window_override: 32768
+context_window_override: 131072
 available_regions:
   - global
 created_at: "2026-10-21T00:00:00.000Z"
-updated_at: "2026-10-21T00:00:00.000Z"
+updated_at: "2026-12-06T00:00:00.000Z"
