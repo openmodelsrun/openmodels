@@ -1,0 +1,23 @@
+# Source: prices from https://synap402.com/v1/models (checked 2026-12-06).
+# Context: the max_model_len our engine serves for this model, read on the serving node on 2026-12-06.
+# The feed's catalog field says 262,144; the zero-data-retention fallback accepts more, but a Linkrra node is tried
+# first and serves 131,072, so 131,072 is the limit every request gets.
+# cache_read_per_million applies only when the request is served on a Linkrra node; the zero-data-retention
+# fallback (used when no node is online) bills the same input/output price with no cached-input discount.
+# Linkrra reports AWQ 4-bit weights; tools and tool_choice none/auto are advertised.
+model_id: qwen3-30b-a3b-instruct-2507
+provider_id: linkrra
+provider_model_name: qwen/qwen3-30b-a3b-instruct-2507
+pricing:
+  input_per_million: 0.081267
+  output_per_million: 0.2438
+  currency: USD
+  cache_read_per_million: 0.040634
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 131072
+available_regions:
+  - global
+created_at: "2026-11-08T00:00:00.000Z"
+updated_at: "2026-12-06T00:00:00.000Z"

@@ -1,6 +1,8 @@
-# Source: https://pool.linkrra.com/v1/models (checked 2026-10-21).
-# Linkrra reports native MXFP4 weights; tools and json_schema are advertised.
-# These prices apply to Linkrra nodes while available; see the provider's routing caveat.
+# Source: prices from https://synap402.com/v1/models (checked 2026-12-06).
+# Context: the max_model_len our engine serves for this model, read on the serving node on 2026-12-06.
+# cache_read_per_million applies only when the request is served on a Linkrra node; the zero-data-retention
+# fallback (used when no node is online) bills the same input/output price with no cached-input discount.
+# Linkrra reports native MXFP4 weights; tools, tool_choice none/auto/required and json_schema are advertised.
 model_id: gpt-oss-20b
 provider_id: linkrra
 provider_model_name: gpt-oss-20b
@@ -8,11 +10,12 @@ pricing:
   input_per_million: 0.017
   output_per_million: 0.085
   currency: USD
+  cache_read_per_million: 0.008
 rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
-context_window_override: 32768
+context_window_override: 131072
 available_regions:
   - global
 created_at: "2026-10-21T00:00:00.000Z"
-updated_at: "2026-10-21T00:00:00.000Z"
+updated_at: "2026-12-06T00:00:00.000Z"
