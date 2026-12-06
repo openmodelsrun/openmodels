@@ -1,7 +1,7 @@
-# Source: https://pool.linkrra.com/v1/models (checked 2026-10-21).
-# Linkrra reports AWQ 4-bit weights and text input only for this deployment.
-# The feed advertises tools, json_schema and tool_choice none/auto, not required.
-# These prices apply to Linkrra nodes while available; see the provider's routing caveat.
+# Source: https://synap402.com/v1/models (checked 2026-12-06).
+# Route (feed route=upstream): currently no Linkrra node; served by a zero-data-retention partner as the normal route, at this listed price.
+# No cached-input rate is published for this route. Context limit is the one the feed advertises for the current route.
+# Tools, tool_choice and json_schema are advertised; text input only.
 model_id: gemma-4-26b
 provider_id: linkrra
 provider_model_name: gemma-4-26b-a4b-it
@@ -16,4 +16,4 @@ context_window_override: 131072
 available_regions:
   - global
 created_at: "2026-10-21T00:00:00.000Z"
-updated_at: "2026-10-21T00:00:00.000Z"
+updated_at: "2026-12-06T00:00:00.000Z"

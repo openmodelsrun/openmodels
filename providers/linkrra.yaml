@@ -1,17 +1,22 @@
+# Source: https://synap402.com/v1/models (checked 2026-12-06), which publishes per model a "route"
+# field (fleet = Linkrra-operated GPUs, upstream = zero-data-retention partner), prices and context limits.
 id: linkrra
 name: Synap by Linkrra
 description: >-
   OpenAI-compatible API offering Linkrra-operated GPU deployments and separate brokered models.
-  The listed GPT-OSS 20B, Gemma 4 26B A4B and Qwen3 Coder 30B A3B deployments have public token prices and served context limits.
-  Linkrra reports native MXFP4 for GPT-OSS and AWQ 4-bit for Gemma and Qwen3 Coder; this Gemma deployment accepts text input only.
-  As disclosed on 2026-10-21, requests for these three models can still be forwarded to OpenRouter and rejected when Linkrra nodes are unavailable, pending a gateway fix.
-  This listing does not guarantee exclusively local request handling or zero retention. Data handling policy: https://synap.linkrra.com/privacy.
-api_base_url: https://pool.linkrra.com/v1
+  GPT-OSS 20B, Qwen3 Coder 30B A3B, Qwen3 30B A3B Instruct 2507 and Muse Glimmer 30B normally run on Linkrra-operated GPUs;
+  when no Linkrra node is free, the request is served by a zero-data-retention partner at the same listed price.
+  Gemma 4 26B A4B and Qwen3 VL 30B A3B Instruct currently have no Linkrra node and are served by a zero-data-retention partner as their normal route, at the listed price.
+  Cached-input rates (USD per million cached input tokens) apply only to requests served on Linkrra nodes, never on the partner route:
+  GPT-OSS 20B 0.008, Qwen3 Coder 30B A3B 0.03375, Qwen3 30B A3B Instruct 2507 0.040634, Muse Glimmer 30B 0.035.
+  They are therefore not set as cache_read_per_million in the mappings. The public model feed shows the current route of each model.
+  Prompts and completions are not stored or used for training.
+  This listing does not guarantee exclusively local request handling or zero retention. Data handling policy: https://synap402.com/privacy.
+api_base_url: https://synap402.com/v1
 auth_type: bearer
 regions:
-  # Worldwide API access, not guaranteed processing residency. The public feed
-  # reported serving nodes in South Korea on 2026-10-21; locations can change.
+  # Worldwide API access, not a processing-residency guarantee; node and partner locations can change.
   - global
 compatibility: openai
 created_at: "2026-10-21T00:00:00.000Z"
-updated_at: "2026-10-21T00:00:00.000Z"
+updated_at: "2026-12-06T00:00:00.000Z"
