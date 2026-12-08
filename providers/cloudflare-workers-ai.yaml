@@ -1,12 +1,14 @@
+# https://developers.cloudflare.com/workers-ai/configuration/open-ai-compatibility/
+# https://developers.cloudflare.com/workers-ai/platform/pricing/
 id: cloudflare-workers-ai
 name: Cloudflare Workers AI
-description: Serverless AI inference platform running on Cloudflare's global edge network. Offers 10,000 neurons/day free allocation with OpenAI-compatible API and wide model selection including vision models.
-api_base_url: https://api.cloudflare.com/client/v4/accounts
-auth_type: api-key
+description: Cloudflare-hosted inference via Workers bindings or the account-specific REST API. Replace YOUR_ACCOUNT_ID in the base URL with your Cloudflare account ID and authenticate with a bearer token. The daily neuron allowance applies only to eligible usage; some models require paid billing.
+api_base_url: https://api.cloudflare.com/client/v4/accounts/YOUR_ACCOUNT_ID/ai/v1
+auth_type: bearer
 regions:
   - us-east-1
   - eu-west-1
   - global
 compatibility: openai
 created_at: "2024-01-01T00:00:00.000Z"
-updated_at: "2025-05-01T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"

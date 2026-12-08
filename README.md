@@ -2,7 +2,9 @@
 
 The open-source registry of LLM models, inference providers, and provider-model mappings. Community-maintained, schema-validated, and machine-readable.
 
-**Current stats:** 248 models · 57 providers · 337 mappings
+**Current stats:** 248 models · 58 providers · 343 mappings
+
+Registry 1.27.0 adds Hetzner Inference API and three Cloudflare Workers AI routes.
 
 Registry 1.26.2 separates Hugging Face model files from hosted inference.
 AlemLLM and ISSAI KazLLM 1.0 70B have weight links but no confirmed Hugging Face
