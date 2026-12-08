@@ -4,7 +4,10 @@ The open-source registry of LLM models, inference providers, and provider-model 
 
 **Current stats:** 248 models · 57 providers · 337 mappings
 
-Registry 1.26.1 adds documented release dates for 17 existing models, including Claude Fable 5.2, GPT-6.2 Astra and Sol, Gemini 4 Neon, and Olala mini. See the [changelog](CHANGELOG.md) for the date policy and previous model and pricing updates.
+Registry 1.26.2 separates Hugging Face model files from hosted inference.
+AlemLLM and ISSAI KazLLM 1.0 70B have weight links but no confirmed Hugging Face
+API offer. Three partner-pinned routes retain their published prices. See the
+[changelog](CHANGELOG.md) for the exact routes and previous updates.
 
 Sber's GigaChat 3.1 open-weight entries are retained as models, but their unverified hosted endpoints and USD rates are no longer listed as provider mappings. Current API access and RUB tariffs are described in the provider record and linked release notes.
 
