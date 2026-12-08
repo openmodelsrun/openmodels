@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.27.0] - 2026-12-08
+
+### Added
+
+- [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/): three metered EU routes for GLM 5.3, GLM 5.3 Flash and Kolibri 1.
+- Three [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/models/) routes for DeepSeek V4.1 Flash, GLM 5.3 and Llama 3.3 70B. Expanded region validation to accept the EU-wide routing designation.
+
 ## [1.26.2] - 2026-12-08
 
 ### Fixed
