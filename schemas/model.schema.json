@@ -131,6 +131,12 @@
       "format": "uri",
       "pattern": "^https://"
     },
+    "weights_url": {
+      "type": "string",
+      "description": "Publisher's HTTPS link to the model weights or their access terms; not an inference endpoint",
+      "format": "uri",
+      "pattern": "^https://"
+    },
     "weights_available": {
       "type": "boolean",
       "description": "Whether downloadable weights are documented as available"

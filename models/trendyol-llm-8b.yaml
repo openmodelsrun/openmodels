@@ -12,6 +12,8 @@ modalities:
   - code
 context_window: 32768
 licensing: apache-2.0
+weights_url: https://huggingface.co/Trendyol/Trendyol-LLM-8B-T1
+weights_available: true
 country: tr
 created_at: "2025-07-17T00:00:00.000Z"
-updated_at: "2026-05-30T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"

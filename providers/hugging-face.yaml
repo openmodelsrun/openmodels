@@ -1,11 +1,13 @@
 id: hugging-face
-name: Hugging Face Inference
-description: Inference API and dedicated endpoints for open-source models hosted on the Hugging Face Hub. Offers serverless inference for popular models and dedicated GPU endpoints for production workloads.
-api_base_url: https://router.huggingface.co/hf-inference/v1
+name: Hugging Face Inference Providers
+description: >-
+  Hugging Face's shared inference router. Each listed chat model is pinned to
+  the named serving partner, whose published rate and context limit apply.
+  A Hub weights repository or a private dedicated endpoint is not a shared API route.
+api_base_url: https://router.huggingface.co/v1
 auth_type: bearer
 regions:
-  - us-east-1
-  - eu-west-1
+  - global
 compatibility: openai
 created_at: "2024-01-01T00:00:00.000Z"
-updated_at: "2026-05-01T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"

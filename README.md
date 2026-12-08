@@ -2,7 +2,7 @@
 
 The open-source registry of LLM models, inference providers, and provider-model mappings. Community-maintained, schema-validated, and machine-readable.
 
-**Current stats:** 246 models · 57 providers · 344 mappings
+**Current stats:** 248 models · 57 providers · 337 mappings
 
 Registry 1.26.1 adds documented release dates for 17 existing models, including Claude Fable 5.2, GPT-6.2 Astra and Sol, Gemini 4 Neon, and Olala mini. See the [changelog](CHANGELOG.md) for the date policy and previous model and pricing updates.
 
@@ -208,6 +208,16 @@ updated_at: "2025-01-01T00:00:00.000Z"
 `rate_limits.requests_per_minute` and `rate_limits.tokens_per_minute` are positive integers or `null` when no model-wide limit is published. `null` means unknown or account-specific, not zero or unlimited.
 
 ### Extensible Pricing Model
+
+For Hugging Face, put the publisher's Hub link in the model's `weights_url`.
+Only add an API mapping when the exact repository and named serving partner
+are live in the [router catalog](https://router.huggingface.co/v1/models).
+Use the partner-pinned ID (`org/model:provider`), its USD prices per million
+tokens and its served context. Downloadable files, account credits and a
+dedicated endpoint that users must provision are not free shared inference.
+See the [Hub API fields](https://huggingface.co/docs/inference-providers/en/hub-api).
+Run `python check_hugging_face_routes.py` to check these mappings against the
+live catalog. It does not make authenticated or billable inference requests.
 
 The pricing structure supports optional fields for specialized pricing dimensions:
 

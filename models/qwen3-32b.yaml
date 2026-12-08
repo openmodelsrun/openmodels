@@ -12,6 +12,8 @@ modalities:
   - code
 context_window: 131072
 licensing: apache-2.0
+weights_url: https://huggingface.co/Qwen/Qwen3-32B
+weights_available: true
 country: cn
 created_at: "2025-04-01T00:00:00.000Z"
-updated_at: "2025-05-15T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"

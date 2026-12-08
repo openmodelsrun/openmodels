@@ -9,6 +9,8 @@ modalities:
   - text
 context_window: 8192
 licensing: other
+weights_url: https://huggingface.co/WiroAI/wiroai-turkish-llm-9b
+weights_available: true
 country: tr
 created_at: "2025-04-16T00:00:00.000Z"
-updated_at: "2026-05-30T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"

@@ -8,6 +8,8 @@ modalities:
   - text
 context_window: 4096
 licensing: other
+weights_url: https://huggingface.co/uzlm/alloma-8B-Instruct
+weights_available: true
 country: uz
 created_at: "2026-05-24T00:00:00.000Z"
-updated_at: "2026-05-25T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"

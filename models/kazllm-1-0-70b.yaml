@@ -10,6 +10,10 @@ modalities:
   - code
 context_window: 128000
 licensing: other
+weights_url: https://huggingface.co/issai/LLama-3.1-KazLLM-1.0-70B
+weights_available: true
+openness_status: open_weights_restricted
+license_url: https://huggingface.co/issai/LLama-3.1-KazLLM-1.0-70B
 country: kz
 created_at: "2024-12-10T00:00:00.000Z"
-updated_at: "2026-05-11T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"
