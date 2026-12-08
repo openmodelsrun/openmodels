@@ -17,6 +17,8 @@ modalities:
   - code
 context_window: 262144
 licensing: apache-2.0
+weights_url: https://huggingface.co/google/gemma-4-12B-it
+weights_available: true
 country: us
 created_at: "2026-06-04T00:00:00.000Z"
-updated_at: "2026-06-04T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"

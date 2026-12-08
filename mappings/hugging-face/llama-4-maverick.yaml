@@ -1,16 +1,17 @@
+# Pinned partner and USD rates: https://router.huggingface.co/v1/models/meta-llama/Llama-4-Maverick-17B-128E-Instruct
 model_id: llama-4-maverick
 provider_id: hugging-face
-provider_model_name: meta-llama/Llama-4-Maverick-17B-128E-Instruct
+provider_model_name: meta-llama/Llama-4-Maverick-17B-128E-Instruct:parasail
 pricing:
-  input_per_million: 0.30
-  output_per_million: 0.30
+  input_per_million: 0.35
+  output_per_million: 1.00
+  cache_read_per_million: 0.17
   currency: USD
 rate_limits:
-  requests_per_minute: 300
-  tokens_per_minute: 500000
-context_window_override: null
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 524288
 available_regions:
-  - us-east-1
-  - eu-west-1
-created_at: "2025-05-01T00:00:00.000Z"
-updated_at: "2026-05-11T00:00:00.000Z"
+  - global
+created_at: "2026-12-08T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"

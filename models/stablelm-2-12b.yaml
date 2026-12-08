@@ -10,6 +10,8 @@ modalities:
   - code
 context_window: 4096
 licensing: other
+weights_url: https://huggingface.co/stabilityai/stablelm-2-12b-chat
+weights_available: true
 country: gb
 created_at: "2026-05-25T00:00:00.000Z"
-updated_at: "2026-05-25T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"

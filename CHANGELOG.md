@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.26.2] - 2026-12-08
+
+### Fixed
+
+- Corrected the 13 Hugging Face connections: removed ten unconfirmed routes and
+  replaced three with paid, provider-pinned routes for Qwen3-32B (DeepInfra),
+  Llama 4 Maverick (Parasail), and Kimi K2.7 Code (CoreWeave). Model weight links
+  are now separate from hosted API offers. See the [official route list](https://router.huggingface.co/v1/models).
+- Qwen3-32B via DeepInfra is **$0.08 / $0.28**, Llama 4 Maverick via Parasail
+  is **$0.35 / $1.00**, and Kimi K2.7 Code via CoreWeave is **$0.60 / $3.00**
+  per million input and output tokens. AlemLLM and ISSAI KazLLM 1.0 70B no
+  longer list a free Hugging Face API.
+
 ## [1.26.1] - 2026-12-08
 
 ### Changed

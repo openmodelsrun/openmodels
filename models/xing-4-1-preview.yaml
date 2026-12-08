@@ -23,6 +23,7 @@ modalities:
   - code
 context_window: 1048576
 licensing: apache-2.0
+weights_url: https://huggingface.co/XingChen-AGI/Xing4.1-Preview
 license_url: https://github.com/XingChen-AGI/Xing4.1-Preview/blob/main/LICENSE
 weights_available: true
 local_deployment_support: true
@@ -32,4 +33,4 @@ lifecycle_status: active
 parameter_count: 285000000000
 active_parameter_count: 17000000000
 created_at: "2026-11-23T00:00:00.000Z"
-updated_at: "2026-12-05T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"
