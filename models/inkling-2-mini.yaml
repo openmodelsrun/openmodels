@@ -1,6 +1,7 @@
 # Source: https://thinkingmachines.ai/model-card/inkling-2-mini/
 # Source: https://thinkingmachines.ai/news/inkling-2-mini/
 id: inkling-2-mini
+release_date: "2026-11-20"  # https://thinkingmachines.ai/news/inkling-2-mini/
 name: Inkling 2 Mini
 description: >-
   Thinking Machines Lab's open-weight multimodal model with 26.4B total parameters. Repeated middle layers provide additional reasoning without storing another copy of those weights. It accepts text and images, generates text, and is available for Tinker sampling and through hosted inference.
@@ -20,4 +21,4 @@ context_window: 1048576
 licensing: apache-2.0
 country: us
 created_at: "2026-11-20T00:00:00.000Z"
-updated_at: "2026-11-24T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"

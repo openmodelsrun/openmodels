@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.26.1] - 2026-12-08
+
+### Changed
+
+- Backfilled developer-documented release dates for 17 existing November models. The date is for the listed public model, checkpoint or named preview, not the registry import: Olala mini's model card specifies November 19; Gemini 4 Carbon's public Gemini API release was November 10.
+
 ## [1.26.0] - 2026-12-05
 
 ### Added

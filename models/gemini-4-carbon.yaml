@@ -1,6 +1,7 @@
 # Source: https://aistudio.google.com/docs/models/gemini-4-carbon
 # Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/
 id: gemini-4-carbon
+release_date: "2026-11-10"  # GA of the public Gemini API model (not the October restricted rollout): https://aistudio.google.com/docs/changelog#11-10-2026
 name: Gemini 4 Carbon
 description: >-
   Google DeepMind's Gemini 4 model for long-horizon reasoning and complex
@@ -25,4 +26,4 @@ context_window: 1048576
 licensing: proprietary
 country: us
 created_at: "2026-11-10T00:00:00.000Z"
-updated_at: "2026-12-02T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"

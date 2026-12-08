@@ -2,6 +2,7 @@
 # Source: https://docs.z.ai/guides/llm/glm-5.4
 # Source: https://mistral.ai/news/glm-5-4/
 id: glm-5-4
+release_date: "2026-11-23"  # Coding Plan availability, not the later API rollout: https://zcode.z.ai/en/changelog
 name: GLM-5.4
 description: >-
   Z.AI's November flagship reuses transformer layers to increase reasoning
@@ -26,4 +27,4 @@ context_window: 1000000
 licensing: proprietary
 country: cn
 created_at: "2026-11-23T00:00:00.000Z"
-updated_at: "2026-12-05T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"

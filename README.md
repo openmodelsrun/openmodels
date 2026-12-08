@@ -4,7 +4,7 @@ The open-source registry of LLM models, inference providers, and provider-model 
 
 **Current stats:** 246 models · 57 providers · 344 mappings
 
-Registry 1.26.0 adds **Qwen4-35B-A3B**, **Solar Mini 4.5**, and **Xing4.1 Preview**. GLM-5.4 gains a Mistral Cloud EU connection, and Gemini 4 Argon is marked deprecated ahead of Google's December 15 migration to Carbon. See the [changelog](CHANGELOG.md) for sources and pricing.
+Registry 1.26.1 adds documented release dates for 17 existing models, including Claude Fable 5.2, GPT-6.2 Astra and Sol, Gemini 4 Neon, and Olala mini. See the [changelog](CHANGELOG.md) for the date policy and previous model and pricing updates.
 
 Sber's GigaChat 3.1 open-weight entries are retained as models, but their unverified hosted endpoints and USD rates are no longer listed as provider mappings. Current API access and RUB tariffs are described in the provider record and linked release notes.
 
@@ -138,7 +138,9 @@ updated_at: "2025-01-01T00:00:00.000Z"
 
 **Required fields:** id, name, description, capabilities, modalities, context_window, licensing, created_at, updated_at
 
-When documented, also record the model's release date, lifecycle, openness, weight availability, license URL, self-hosting support, or parameter counts using the optional [model schema](schemas/model.schema.json) fields. A custom weight license should not be labeled Apache or MIT.
+Record a documented launch or public availability date for the listed model or checkpoint in `release_date` (YYYY-MM-DD), citing the developer's announcement or model card in a YAML comment. If there was an earlier private preview, specify which release the date covers. Radar reads this field; `created_at` and `updated_at` describe the registry entry and are not substitutes. Leave the date unset when it cannot be verified.
+
+When documented, also record lifecycle, openness, weight availability, license URL, self-hosting support, or parameter counts using the optional [model schema](schemas/model.schema.json) fields. A custom weight license should not be labeled Apache or MIT.
 
 #### Benchmark results (optional)
 

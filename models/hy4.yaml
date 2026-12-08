@@ -1,6 +1,7 @@
 # Source: https://huggingface.co/tencent/Hy4
 # Source: https://openrouter.ai/tencent/hy4
 id: hy4
+release_date: "2026-11-04"  # https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/
 name: Hy4
 description: >-
   Tencent's production Hy4, distinct from Hy4 Preview. Its language backbone has 770B total parameters and 49B active per token. The downloadable model handles text, images, and video under the Tencent Hy License. Hosted modalities vary; the listed OpenRouter endpoint advertises text and image inputs.
@@ -21,4 +22,4 @@ context_window: 1048576
 licensing: other
 country: cn
 created_at: "2026-11-04T00:00:00.000Z"
-updated_at: "2026-11-24T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"

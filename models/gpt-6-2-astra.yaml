@@ -1,6 +1,7 @@
 # Source: https://developers.openai.com/api/docs/models/gpt-6.2-astra
 # Source: https://developers.openai.com/api/docs/changelog
 id: gpt-6-2-astra
+release_date: "2026-11-17"  # https://developers.openai.com/api/docs/changelog
 name: GPT-6.2 Astra
 description: >-
   OpenAI's flagship GPT-6.2 model for difficult professional work, coding, and sustained reasoning. It accepts text and images, generates text, and supports up to 128,000 output tokens. Tool calling requires the Responses API.
@@ -19,4 +20,4 @@ context_window: 1050000
 licensing: proprietary
 country: us
 created_at: "2026-11-17T00:00:00.000Z"
-updated_at: "2026-11-24T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"
