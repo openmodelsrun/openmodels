@@ -1,0 +1,19 @@
+# USD prices excluding VAT: https://www.hetzner.com/ai/inference-api/
+# https://docs.hetzner.com/ai/inference-api/models/models-and-licences/
+# https://docs.hetzner.com/ai/inference-api/api-usage/limits/
+model_id: kolibri-1
+provider_id: hetzner
+provider_model_name: "Aleph-Alpha/Kolibri-1"
+pricing:
+  input_per_million: 0.08
+  output_per_million: 0.33
+  cache_read_per_million: 0.021
+  currency: USD
+rate_limits:
+  requests_per_minute: 100
+  tokens_per_minute: null
+context_window_override: 262144
+available_regions:
+  - eu
+created_at: "2026-12-08T00:00:00.000Z"
+updated_at: "2026-12-08T00:00:00.000Z"

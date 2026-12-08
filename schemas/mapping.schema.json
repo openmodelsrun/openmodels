@@ -127,8 +127,8 @@
       "uniqueItems": true,
       "items": {
         "type": "string",
-        "description": "Region identifier (e.g., 'us-east-1', 'eu-west-1') or 'global'",
-        "pattern": "^([a-z]{2}-[a-z]+-\\d+|global)$",
+        "description": "Named region, 'eu' for EU-wide service without a specified zone, or 'global'.",
+        "pattern": "^([a-z]{2}-[a-z]+-\\d+|eu|global)$",
         "minLength": 1,
         "maxLength": 50
       }
