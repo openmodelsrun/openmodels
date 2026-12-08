@@ -1,0 +1,13 @@
+id: dolphin-mistral-24b-venice-edition
+name: Dolphin Mistral 24B Venice Edition
+description: Uncensored fine-tune of Mistral Small 24B Instruct 2501 by Cognitive Computations (dphn) in collaboration with Venice, tuned to follow the system prompt without added refusals. Suited to creative writing, roleplay and steerable assistants. Weights at https://huggingface.co/dphn/Dolphin-Mistral-24B-Venice-Edition.
+capabilities:
+  - chat
+  - completion
+modalities:
+  - text
+context_window: 128000
+licensing: apache-2.0
+country: us
+created_at: "2025-06-12T00:00:00.000Z"
+updated_at: "2026-12-09T00:00:00.000Z"

@@ -1,0 +1,18 @@
+# Source: https://synap402.com/v1/models (checked 2026-12-09, available: true, route fleet).
+# Route: Linkrra-operated GPUs (llama.cpp, Q4_K_M); if no node is free, a zero-data-retention partner serves the
+# base qwen/qwen3.8-27b at the same input/output price. Text plus one image per request; no video input.
+model_id: qwen3-8-27b-abliterated
+provider_id: linkrra
+provider_model_name: huihui-ai/qwen3.8-27b-abliterated
+pricing:
+  input_per_million: 0.14
+  output_per_million: 2.15
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 65536
+available_regions:
+  - global
+created_at: "2026-12-09T00:00:00.000Z"
+updated_at: "2026-12-09T00:00:00.000Z"
