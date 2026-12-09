@@ -122,8 +122,7 @@
     },
     "available_regions": {
       "type": "array",
-      "description": "List of regions where this model is available (must be subset of provider's regions)",
-      "minItems": 1,
+      "description": "Published regions where this model is available, covered by the provider's regions. An empty array indicates unpublished regions for this mapping.",
       "uniqueItems": true,
       "items": {
         "type": "string",

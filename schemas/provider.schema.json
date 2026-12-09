@@ -55,8 +55,7 @@
     },
     "regions": {
       "type": "array",
-      "description": "List of geographic regions or availability zones where the provider operates",
-      "minItems": 1,
+      "description": "Published deployment regions or availability zones where the provider operates. An empty array indicates unpublished regions.",
       "uniqueItems": true,
       "items": {
         "type": "string",
