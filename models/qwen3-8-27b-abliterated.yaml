@@ -1,0 +1,15 @@
+id: qwen3-8-27b-abliterated
+name: Huihui Qwen 3.8 27B Abliterated
+description: Community "abliterated" variant of Alibaba's Qwen 3.8 27B by huihui-ai, with the refusal direction removed from the weights so it declines far fewer requests. Same 27B dense architecture as the base model; suited to fiction, roleplay and analysis of sensitive but legitimate topics. Weights at https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated.
+capabilities:
+  - chat
+  - completion
+  - function-calling
+  - vision
+modalities:
+  - text
+  - image
+context_window: 65536
+licensing: apache-2.0
+created_at: "2026-08-16T00:00:00.000Z"
+updated_at: "2026-12-09T00:00:00.000Z"
