@@ -186,6 +186,8 @@ updated_at: "2025-01-01T00:00:00.000Z"
 
 **Required fields:** id, name, description, api_base_url, auth_type, regions, compatibility, created_at, updated_at
 
+Use `regions: []` when the provider's deployment regions are unpublished.
+
 ### Adding a Mapping
 
 Create a new file at `mappings/{provider-id}/{model-id}.yaml`:
@@ -209,6 +211,8 @@ updated_at: "2025-01-01T00:00:00.000Z"
 ```
 
 **Required fields:** model_id, provider_id, provider_model_name, pricing, rate_limits, available_regions, created_at, updated_at
+
+Use `available_regions: []` when deployment regions for this mapping are unpublished.
 
 `rate_limits.requests_per_minute` and `rate_limits.tokens_per_minute` are positive integers or `null` when no model-wide limit is published. `null` means unknown or account-specific, not zero or unlimited.
 
