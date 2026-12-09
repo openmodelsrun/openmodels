@@ -1,4 +1,4 @@
-# Source: https://api.runcrate.ai/v1/models (public, no login; checked 2026-11-12).
+# Source: https://api.runcrate.ai/v1/models (public, no login; checked 2026-12-09).
 model_id: kimi-k2-6
 provider_id: runcrate
 provider_model_name: moonshotai/Kimi-K2.6
@@ -11,7 +11,6 @@ rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 context_window_override: 262144
-available_regions:
-  - global
+available_regions: []
 created_at: "2026-11-12T00:00:00.000Z"
-updated_at: "2026-11-12T00:00:00.000Z"
+updated_at: "2026-12-09T00:00:00.000Z"
