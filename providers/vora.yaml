@@ -1,4 +1,4 @@
-# Sources (accessed 2026-12-06):
+# Sources (accessed 2026-12-09):
 # https://inference.voracompute.com/docs/agents (base URL, Bearer API key,
 #   OpenAI-compatible Chat Completions, stateless Responses, Anthropic Messages)
 # https://inference.voracompute.com/docs/models (models, limits, flat plan, hosting EU)
@@ -10,9 +10,8 @@ description: Vora Compute provides an OpenAI-compatible API (Chat Completions, s
 api_base_url: https://api.voracompute.com/v1
 auth_type: bearer
 regions:
-  # Inference runs on GPUs in the EU. eu-west-1 is the code the other EU-hosted
-  # providers in this registry use.
-  - eu-west-1
+  # Inference runs on GPUs in the EU (region "EU" in /v1/models).
+  - eu
 compatibility: openai
 created_at: "2026-11-28T00:00:00.000Z"
-updated_at: "2026-12-06T00:00:00.000Z"
+updated_at: "2026-12-09T00:00:00.000Z"

@@ -1,4 +1,4 @@
-# Sources (accessed 2026-12-06):
+# Sources (accessed 2026-12-09):
 # https://api.voracompute.com/v1/models (public, no key): id qwen4-35b-a3b,
 #   default_model "qwen4-35b-a3b", deployment "live", context_window 1000000,
 #   max_output_tokens 32768, modalities text + image (video and audio return 400),
@@ -8,9 +8,10 @@
 # https://inference.voracompute.com/docs/models (Models, Limits, Qwen context and
 #   concurrency): flat plan per person (29 EUR/month or 288 EUR/year, excl. VAT;
 #   launch 9.90 EUR/month or 99 EUR first year through 2026-12-31 CET), tokens
-#   and requests are not metered, up to 4 requests at a time per account (at most
-#   1 request above 262,144 input-plus-output tokens). No per-minute request or
-#   token limits are published, so rate_limits are null.
+#   and requests are not metered, up to 4 admitted requests at a time per account
+#   (at most 2 requests reserving more than 262,144 combined input and output
+#   tokens). No per-minute request or token limits are published, so rate_limits
+#   are null.
 # context_window_override: 1000000 because upstream models/qwen4-35b-a3b.yaml
 # declares 1048576 while Vora serves a 1,000,000-token context window.
 # Prices are 0 because the model is included in the flat plan with no per-token
@@ -28,6 +29,6 @@ rate_limits:
   tokens_per_minute: null
 context_window_override: 1000000
 available_regions:
-  - eu-west-1
+  - eu
 created_at: "2026-12-04T00:00:00.000Z"
-updated_at: "2026-12-06T00:00:00.000Z"
+updated_at: "2026-12-09T00:00:00.000Z"
