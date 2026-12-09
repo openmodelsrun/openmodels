@@ -2,7 +2,7 @@
 
 The open-source registry of LLM models, inference providers, and provider-model mappings. Community-maintained, schema-validated, and machine-readable.
 
-**Current stats:** 248 models · 58 providers · 343 mappings
+**Registry snapshot on December 9, 2026** — 250 models · 59 providers · 347 published mappings. [Live registry statistics](https://api.openmodels.run/api/stats)
 
 Registry 1.27.0 adds Hetzner Inference API and three Cloudflare Workers AI routes.
 
@@ -86,7 +86,7 @@ OpenModels is a structured, version-controlled registry that serves as the singl
 
 ### Providers
 
-01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · Featherless · Fireworks · Google AI Studio · Google (Vertex AI) · Groq · Hugging Face Inference · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Lambda · Meta · MiniMax · Mistral · Modal · Moonshot · Nebius · NLP Cloud · Novita · NVIDIA NIM · OpenAI · OpenRouter · OVHcloud AI Endpoints · Perplexity · Reka AI · Replicate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · SiliconFlow · Snowflake Cortex AI · Straitly · Synap by Linkrra · Tinker · Together AI · Upstage · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
+01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · Featherless · Fireworks · Google AI Studio · Google Cloud Vertex AI · Groq · Hetzner Inference API · Hugging Face Inference Providers · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Lambda · Meta AI · MiniMax · Mistral AI · Modal · Moonshot AI · Nebius · NLP Cloud · Novita · NVIDIA NIM · OpenAI · OpenRouter · OVHcloud AI Endpoints · Perplexity · RainDragon · Reka AI · Replicate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · SiliconFlow · Snowflake Cortex AI · Straitly · Synap by Linkrra · Tinker · Together AI · Upstage · Vora Compute · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
 
 ## Structure
 
@@ -242,7 +242,7 @@ The pricing structure supports optional fields for specialized pricing dimension
 | `reasoning_tokens_per_million` | Price per 1M reasoning tokens |
 | `search_grounding_per_query` | Price per search grounding query |
 
-See `mappings/.example-extended-pricing.yaml` for a complete example.
+See the [extended pricing example](mappings/.example-extended-pricing.yaml) for a complete record.
 
 ### ID Format Rules
 
@@ -272,14 +272,16 @@ python validate_registry.py
 Example output on success:
 ```
 ✅ Validation Passed
-Validated 135 files successfully.
+Validated 657 files successfully.
 ```
+
+The validation total also includes the [extended pricing example](mappings/.example-extended-pricing.yaml).
 
 Example output on failure:
 ```
 ❌ Validation Failed
 
-Summary: 2 of 135 files failed validation.
+Summary: 2 of 657 files failed validation.
 
 Schema Validation Errors:
   models/invalid-model.yaml
@@ -313,10 +315,11 @@ On merge to `main`, the ingestion workflow automatically loads updated data into
 
 The OpenModels platform provides a REST API and web interface for querying registry data, comparing providers, and viewing telemetry (health, latency, uptime).
 
-- **API Documentation:** Available at `/api/docs` (Swagger UI) and `/api/docs/openapi.json` (OpenAPI spec)
-- **Web Interface:** Browse models, compare providers, and view real-time telemetry
-- **Registry Repository:** [github.com/openmodelsrun/openmodels](https://github.com/openmodelsrun/openmodels)
-- **Documentation Site:** [github.com/openmodelsrun/docs](https://github.com/openmodelsrun/docs)
+- **API documentation.** [Swagger UI](https://api.openmodels.run/api/docs) · [OpenAPI specification](https://api.openmodels.run/api/docs/openapi.json)
+- **Web interface.** [OpenModels](https://openmodels.run/) · [Model catalog](https://openmodels.run/models) · [Model comparison](https://openmodels.run/compare) · [Provider status](https://openmodels.run/status)
+- **Registry repository.** [openmodelsrun/openmodels](https://github.com/openmodelsrun/openmodels)
+- **Documentation site.** [OpenModels Docs](https://docs.openmodels.run/) · [Documentation source](https://github.com/openmodelsrun/docs)
+- **Contribution guide.** [Contribute to OpenModels](https://openmodels.run/contribute)
 
 ## License
 
