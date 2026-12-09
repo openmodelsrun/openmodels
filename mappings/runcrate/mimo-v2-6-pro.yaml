@@ -5,7 +5,7 @@ provider_model_name: XiaomiMiMo/MiMo-V2.6-Pro
 pricing:
   input_per_million: 0.40635
   output_per_million: 0.82215
-  cache_read_per_million: 0.003402
+  cache_read_per_million: 0.00336315
   currency: USD
 rate_limits:
   requests_per_minute: null
