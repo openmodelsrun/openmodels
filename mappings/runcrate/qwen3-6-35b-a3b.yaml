@@ -1,0 +1,15 @@
+# Source: https://api.runcrate.ai/v1/models (public, no login; checked 2026-12-09).
+model_id: qwen3-6-35b-a3b
+provider_id: runcrate
+provider_model_name: Qwen/Qwen3.6-35B-A3B
+pricing:
+  input_per_million: 0.105
+  output_per_million: 0.9975
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 262144
+available_regions: []
+created_at: "2026-11-12T00:00:00.000Z"
+updated_at: "2026-12-09T00:00:00.000Z"
