@@ -1,0 +1,18 @@
+{
+  "model_id": "qwen3-embedding-0-6b",
+  "provider_id": "linkrra",
+  "provider_model_name": "qwen3-embedding-0.6b",
+  "pricing": {
+    "input_per_million": 0.009,
+    "output_per_million": 0.009,
+    "currency": "USD"
+  },
+  "rate_limits": {
+    "requests_per_minute": null,
+    "tokens_per_minute": null
+  },
+  "context_window_override": 16384,
+  "available_regions": [],
+  "created_at": "2026-12-10T13:58:52Z",
+  "updated_at": "2026-12-10T13:58:52Z"
+}

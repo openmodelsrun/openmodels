@@ -1,0 +1,18 @@
+{
+  "model_id": "glm-5-3",
+  "provider_id": "linkrra",
+  "provider_model_name": "z-ai/glm-5.3",
+  "pricing": {
+    "input_per_million": 0.07678,
+    "output_per_million": 1.452,
+    "currency": "USD"
+  },
+  "rate_limits": {
+    "requests_per_minute": null,
+    "tokens_per_minute": null
+  },
+  "context_window_override": 1048576,
+  "available_regions": [],
+  "created_at": "2026-12-10T13:58:52Z",
+  "updated_at": "2026-12-10T13:58:52Z"
+}

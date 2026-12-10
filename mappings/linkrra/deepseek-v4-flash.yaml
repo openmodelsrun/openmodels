@@ -1,0 +1,18 @@
+{
+  "model_id": "deepseek-v4-flash",
+  "provider_id": "linkrra",
+  "provider_model_name": "deepseek/deepseek-v4-flash",
+  "pricing": {
+    "input_per_million": 0.0792,
+    "output_per_million": 0.1584,
+    "currency": "USD"
+  },
+  "rate_limits": {
+    "requests_per_minute": null,
+    "tokens_per_minute": null
+  },
+  "context_window_override": 1048576,
+  "available_regions": [],
+  "created_at": "2026-12-10T13:58:52Z",
+  "updated_at": "2026-12-10T13:58:52Z"
+}
