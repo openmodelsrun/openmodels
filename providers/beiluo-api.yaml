@@ -1,0 +1,22 @@
+# Sources checked on 2026-12-12:
+# https://beiluoxi.xyz/home (brand, supported model families, usage-based gateway)
+# GET https://beiluoxi.xyz/v1/models returns HTTP 401 API_KEY_REQUIRED and
+# documents Authorization: Bearer, x-api-key and x-goog-api-key authentication.
+# No authenticated inference request or performance test was performed.
+id: beiluo-api
+name: "北洛API (Beiluo API)"
+description: >-
+  Third-party multi-model API gateway at https://beiluoxi.xyz/.
+  Its public website advertises access to Claude, GPT and Gemini through a
+  platform-issued API key, usage-based billing and usage management.
+  This is a gateway, not the original developer of those models.
+  Model availability and pricing depend on the selected account and route.
+  No independent inference, uptime, latency or data-retention verification is
+  implied by this provider record.
+api_base_url: https://beiluoxi.xyz/v1
+auth_type: bearer
+# Deployment locations are not publicly documented.
+regions: []
+compatibility: openai
+created_at: "2026-12-12T00:00:00.000Z"
+updated_at: "2026-12-12T00:00:00.000Z"
