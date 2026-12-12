@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.28.0] - 2026-12-12
+
+### Added
+
+- [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra), with the direct OpenAI API route and standard text pricing.
+- [Muse Ember 1.1](https://dev.meta.ai/docs/muse-ember), with the Meta Model API route and published standard prices rather than the temporary launch promotion.
+- [Kakao Kanana-2-o-1.3B](https://huggingface.co/kakaocorp/kanana-2-o-1.3b), with downloadable weights and the custom Kanana license. No hosted inference route is listed.
+
 ## [1.27.0] - 2026-12-08
 
 ### Added
