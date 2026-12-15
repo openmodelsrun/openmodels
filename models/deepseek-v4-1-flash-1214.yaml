@@ -1,0 +1,68 @@
+# Sources checked 2026-12-15:
+# https://api-docs.deepseek.com/news/news261214/
+# https://api-docs.deepseek.com/quick_start/pricing/
+# https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+id: deepseek-v4-1-flash-1214
+name: DeepSeek V4.1 Flash 1214
+description: >-
+  DeepSeek's December 14, 2026 update to V4.1 Flash for coding agents and
+  computer use. It accepts text and images and can call independent tools in
+  parallel. DeepSeek serves this checkpoint as deepseek-flash. Direct API peak
+  rates are $0.30 input, $1.20 output and $0.006 cached input per million
+  tokens; off-peak rates are $0.15, $0.60 and $0.003, respectively.
+capabilities:
+  - chat
+  - completion
+  - function-calling
+  - vision
+  - code-generation
+  - reasoning
+modalities:
+  - text
+  - image
+  - code
+context_window: 1048576
+licensing: mit
+openness_status: open_weights
+weights_available: true
+weights_url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+local_deployment_support: true
+country: cn
+release_date: "2026-12-14"
+lifecycle_status: active
+created_at: "2026-12-14T00:00:00.000Z"
+updated_at: "2026-12-15T00:00:00.000Z"
+benchmarks:
+  - benchmark: terminal-bench
+    name: Terminal-Bench
+    version: "4.1"
+    category: coding
+    score: 61.1
+    unit: "%"
+    reported_by: vendor
+    source_name: DeepSeek
+    source_url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+    published_at: "2026-12-14"
+    notes: "Evaluated with the Claude Code harness."
+  - benchmark: terminal-bench-science
+    name: Terminal-Bench-Science
+    version: "0.1"
+    category: agentic
+    score: 46.5
+    unit: "%"
+    reported_by: vendor
+    source_name: DeepSeek
+    source_url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+    published_at: "2026-12-14"
+    notes: "Evaluated with the Claude Code harness."
+  - benchmark: osworld
+    name: OSWorld
+    version: "2.1"
+    category: agentic
+    score: 83.3
+    unit: "%"
+    reported_by: vendor
+    source_name: DeepSeek
+    source_url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+    published_at: "2026-12-14"
+    notes: "Official offline subset only (82 tasks without internet access)."
