@@ -1,0 +1,14 @@
+# Source: https://iteracompute.com/models/ and https://api.iteracompute.com/v1/models (checked 2026-12-16)
+id: iteracompute
+name: IteraCompute
+description: Unified OpenAI- and Anthropic-compatible LLM gateway (https://iteracompute.com)
+  serving 72 live frontier, reasoning, vision, audio, and video models through a single
+  API key across US and Singapore edge infrastructure with prompt caching and pay-as-you-go
+  billing.
+api_base_url: https://api.iteracompute.com/v1
+auth_type: bearer
+regions:
+- global
+compatibility: openai
+created_at: '2026-12-16T00:00:00.000Z'
+updated_at: '2026-12-16T00:00:00.000Z'
