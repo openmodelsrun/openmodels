@@ -1,0 +1,18 @@
+# Prepaid pay-as-you-go rates: https://kunavo.com/models/claude-haiku-4-5
+# https://kunavo.com/pricing.json (2026-12-18, models[].id = claude-haiku-4-5)
+model_id: claude-haiku-4-5
+provider_id: kunavo
+provider_model_name: claude-haiku-4-5
+pricing:
+  input_per_million: 0.70
+  output_per_million: 3.50
+  cache_read_per_million: 0.07
+  cache_write_per_million: 0.875
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+available_regions: []
+created_at: "2026-12-18T00:00:00.000Z"
+updated_at: "2026-12-18T00:00:00.000Z"
