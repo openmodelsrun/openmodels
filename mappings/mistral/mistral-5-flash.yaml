@@ -1,0 +1,19 @@
+# Checked 2026-12-19:
+# https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview
+# https://docs.mistral.ai/inference/pricing?currency=usd
+model_id: mistral-5-flash
+provider_id: mistral
+provider_model_name: mistral-5-flash
+pricing:
+  input_per_million: 0.21
+  output_per_million: 0.6
+  cache_read_per_million: 0.025
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+available_regions:
+  - global
+created_at: "2026-12-17T00:00:00.000Z"
+updated_at: "2026-12-19T00:00:00.000Z"

@@ -1,0 +1,19 @@
+# Checked 2026-12-19:
+# https://openrouter.ai/api/v1/models
+# https://openrouter.ai/meta/muse-glimmer-1.5
+# Standard catalog rates converted from USD per token. Upstream regions vary.
+model_id: muse-glimmer-1-5
+provider_id: openrouter
+provider_model_name: meta/muse-glimmer-1.5
+pricing:
+  input_per_million: 0.3
+  output_per_million: 1.2
+  cache_read_per_million: 0.04
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+available_regions: []
+created_at: "2026-12-18T00:00:00.000Z"
+updated_at: "2026-12-19T00:00:00.000Z"
