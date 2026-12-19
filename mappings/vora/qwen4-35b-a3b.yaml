@@ -6,16 +6,18 @@
 #   with input_per_m_tokens 0 and output_per_m_tokens 0, usage_limits
 #   requestsPerMinute null.
 # https://inference.voracompute.com/docs/models (Models, Limits, Qwen context and
-#   concurrency): new individual subscriptions started by 2026-12-31 (CET) cost
-#   9.90 EUR/month
-#   for 12 months or 99 EUR for the first year. The standard rate is 29.90 EUR/month
-#   or 299 EUR/year. All prices are per person, plus applicable tax. Tokens
-#   and requests have no per-unit charge. Individual accounts can run up to
-#   4 requests at a time. Each paid Teams seat adds up to 4 concurrent requests
-#   to the shared limit (https://inference.voracompute.com/docs/teams). Each
-#   account can run up to 2 long requests (over 262,144 input and reserved
-#   output tokens combined). Fair-use limits apply. No per-minute request
-#   or token limits are published, so rate_limits are null.
+#   concurrency): eligible individual Standard subscriptions started by
+#   2026-12-31 (CET) cost 9.90 EUR/month for 12 months or 99 EUR for the first
+#   year, then 29.90 EUR/month or 299 EUR/year per person, plus applicable tax.
+#   Tokens and requests have no per-unit charge. No per-minute request or
+#   token limits are published, so rate_limits are null.
+# https://inference.voracompute.com/docs/teams (checked 2026-12-19):
+#   On Qwen4, individual Standard allows up to 4 concurrent requests across
+#   Chat and the API, including up to 2 long requests. Each paid Standard
+#   seat adds the same capacity to the shared team limit. Two Standard seats
+#   can share up to 8 concurrent requests, including up to 4 long requests.
+#   A request is long if its input and reserved output together exceed
+#   262,144 tokens. Fair-use limits apply.
 # context_window_override: 1000000 because upstream models/qwen4-35b-a3b.yaml
 # declares 1048576 while Vora serves a 1,000,000-token context window.
 # Prices are 0 because the model is included in the flat plan with no per-token
@@ -35,4 +37,4 @@ context_window_override: 1000000
 available_regions:
   - eu
 created_at: "2026-12-04T00:00:00.000Z"
-updated_at: "2026-12-16T00:00:00.000Z"
+updated_at: "2026-12-19T00:00:00.000Z"
