@@ -1,0 +1,19 @@
+# Checked 2026-12-19:
+# https://router.huggingface.co/v1/models/meta-models/Muse-Glimmer-1.5-30B
+# Pinned partner: inworld. Prices are in USD per million tokens.
+model_id: muse-glimmer-1-5
+provider_id: hugging-face
+provider_model_name: meta-models/Muse-Glimmer-1.5-30B:inworld
+pricing:
+  input_per_million: 0.3
+  output_per_million: 1.2
+  cache_read_per_million: 0.04
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 1048576
+available_regions:
+  - global
+created_at: "2026-12-19T00:00:00.000Z"
+updated_at: "2026-12-19T00:00:00.000Z"

@@ -1,0 +1,34 @@
+# Sources checked 2026-12-19:
+# https://www.perplexity.ai/en-GB/hub/blog/hydra-multi-agent-rl-for-research
+# https://huggingface.co/perplexity-ai/hydra-1-flash/blob/main/config.json
+# https://github.com/perplexityai/hydra
+id: hydra-1-flash
+name: Hydra 1 Flash
+description: >-
+  Perplexity's 321B mixture-of-experts model for web research, post-trained
+  from GLM-5.3-Flash. A single agent can research a question or multiple
+  agents can share findings through a message board. The separate Hydra
+  harness provides web search and JavaScript execution. The FP8 weights
+  are available for self-hosting under the MIT license.
+capabilities:
+  - chat
+  - completion
+  - function-calling
+  - code-generation
+  - reasoning
+modalities:
+  - text
+  - code
+context_window: 1048576
+licensing: mit
+openness_status: open_weights
+license_url: https://huggingface.co/perplexity-ai/hydra-1-flash/blob/main/LICENSE
+weights_url: https://huggingface.co/perplexity-ai/hydra-1-flash
+weights_available: true
+local_deployment_support: true
+parameter_count: 321000000000
+country: us
+release_date: "2026-12-16"
+lifecycle_status: active
+created_at: "2026-12-16T00:00:00.000Z"
+updated_at: "2026-12-19T00:00:00.000Z"

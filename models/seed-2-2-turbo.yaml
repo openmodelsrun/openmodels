@@ -1,0 +1,34 @@
+# Sources checked 2026-12-19:
+# https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo?lang=zh
+# https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement
+id: seed-2-2-turbo
+name: Seed 2.2 Turbo
+description: >-
+  ByteDance Seed's multimodal reasoning model for coding, research, and
+  multi-step tasks using tools. It processes text, images, video, and audio
+  and generates text. Volcengine Ark lists it as doubao-seed-2-2-turbo-261215
+  with a 1,024K-token context window and up to 256K output tokens.
+capabilities:
+  - chat
+  - completion
+  - function-calling
+  - vision
+  - audio
+  - code-generation
+  - reasoning
+modalities:
+  - text
+  - image
+  - audio
+  - video
+  - code
+context_window: 1048576
+licensing: proprietary
+openness_status: proprietary
+weights_available: false
+local_deployment_support: false
+country: cn
+release_date: "2026-12-16"
+lifecycle_status: active
+created_at: "2026-12-16T00:00:00.000Z"
+updated_at: "2026-12-19T00:00:00.000Z"

@@ -1,0 +1,36 @@
+# Sources checked 2026-12-19:
+# https://docs.mistral.ai/models/mistral-5-nano
+# https://mistral.ai/news/mistral-5/
+id: mistral-5-nano
+name: Mistral 5 Nano Preview
+description: >-
+  Mistral AI's smaller NemoChonk mixture-of-experts model for high-volume
+  chat, coding, and tool use. Nano activates 6.7B of its 95.2B parameters
+  per token. It accepts text and images and supports structured outputs.
+  Available in public preview through the Mistral API and for self-hosting
+  under the Mistral 5 Ecosystem Open-Weight License.
+capabilities:
+  - chat
+  - completion
+  - function-calling
+  - vision
+  - code-generation
+  - reasoning
+modalities:
+  - text
+  - image
+  - code
+context_window: 1048576
+licensing: other
+openness_status: open_weights_restricted
+license_url: https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/main/LICENSE.md
+weights_url: https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
+weights_available: true
+local_deployment_support: true
+parameter_count: 95200000000
+active_parameter_count: 6700000000
+country: fr
+release_date: "2026-12-17"
+lifecycle_status: active
+created_at: "2026-12-17T00:00:00.000Z"
+updated_at: "2026-12-19T00:00:00.000Z"
