@@ -3,8 +3,8 @@
   "provider_id": "linkrra",
   "provider_model_name": "z-ai/glm-5.3-flash",
   "pricing": {
-    "input_per_million": 0.04389,
-    "output_per_million": 0.08624,
+    "input_per_million": 0.077,
+    "output_per_million": 0.275,
     "currency": "USD"
   },
   "rate_limits": {
@@ -14,5 +14,5 @@
   "context_window_override": 1048576,
   "available_regions": [],
   "created_at": "2026-12-10T13:58:52Z",
-  "updated_at": "2026-12-10T13:58:52Z"
+  "updated_at": "2026-12-18T00:00:00Z"
 }
