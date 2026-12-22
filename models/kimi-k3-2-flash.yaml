@@ -1,0 +1,33 @@
+# Sources checked 2026-12-22:
+# https://www.kimi.ai/blog/kimi-k3-2-flash
+# https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
+id: kimi-k3-2-flash
+name: Kimi K3.2 Flash
+description: >-
+  Moonshot AI's first Flash model for everyday work and parallel coding
+  tasks. It accepts text, images, and video, supports tool calls, and has
+  a 1M-token context window. At launch, Kimi K3.2 Flash is available in
+  Kimi Work, Kimi Code, and Kimi chat. Moonshot has announced public API
+  access and downloadable weights for a later date.
+capabilities:
+  - chat
+  - completion
+  - function-calling
+  - vision
+  - code-generation
+  - reasoning
+modalities:
+  - text
+  - image
+  - video
+  - code
+context_window: 1048576
+licensing: proprietary
+openness_status: proprietary
+weights_available: false
+local_deployment_support: false
+country: cn
+release_date: "2026-12-22"
+lifecycle_status: active
+created_at: "2026-12-22T00:00:00.000Z"
+updated_at: "2026-12-22T00:00:00.000Z"
