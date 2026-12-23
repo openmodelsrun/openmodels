@@ -5,8 +5,8 @@
 id: oaklm
 name: OakLM
 description: >-
-  Text-only inference API for DeepSeek and GLM models, including uncensored variants for code review
-  and security work. Accepts OpenAI Chat Completions and Responses at https://api.oaklm.com/v1 and
+  Text-only inference API for DeepSeek and GLM models, for code review, security questions
+  and writing. Accepts OpenAI Chat Completions and Responses at https://api.oaklm.com/v1 and
   Anthropic Messages at https://api.oaklm.com. Prepaid credit or 30-day plans. OakLM does not store
   prompts or replies. The model providers it uses may keep content under their own policies.
 api_base_url: https://api.oaklm.com/v1
