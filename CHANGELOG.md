@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- [OpenCode Go](providers/opencode-go.yaml) subscription access to [Kimi K3.2 Flash](mappings/opencode-go/kimi-k3-2-flash.yaml). [Nemotron-Labs Dory 2.0 4B](models/nemotron-labs-dory-2-0-4b.yaml) is available for self-hosting without a hosted API mapping.
 - [DeepSeek V4.1 Flash 1214](https://api-docs.deepseek.com/news/news261214/) with a separate model ID, reported benchmarks and an OpenRouter route. The direct `deepseek-flash` alias now serves 1214. The [1017 checkpoint](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) keeps its original registry ID and third-party mappings.
 
 ## [1.28.0] - 2026-12-12

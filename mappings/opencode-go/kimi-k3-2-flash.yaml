@@ -1,0 +1,20 @@
+# Sources checked 2026-12-24:
+# https://opencode.ai/inference/go/v1/models (id, limit.output and api.chat-completions)
+# https://opencode.ai/docs/console/go/ (subscription allowance and optional overages)
+# The 0/0 pair denotes included subscription usage, not free inference.
+# Catalog cost rates measure allowance consumption, not the subscription price.
+model_id: kimi-k3-2-flash
+provider_id: opencode-go
+provider_model_name: kimi-k3.2-flash
+pricing:
+  input_per_million: 0
+  output_per_million: 0
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+maximum_output_tokens: 1048576
+available_regions: []
+created_at: "2026-12-24T00:00:00.000Z"
+updated_at: "2026-12-24T00:00:00.000Z"

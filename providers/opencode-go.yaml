@@ -1,0 +1,17 @@
+# Sources checked 2026-12-24:
+# https://opencode.ai/console/go
+# https://opencode.ai/docs/console/go/
+# https://opencode.ai/inference/go/v1/models (Chat Completions base URL)
+id: opencode-go
+name: OpenCode Go
+description: >-
+  OpenCode Go is a paid subscription for model access through OpenCode
+  and compatible API clients. Use an OpenCode API key with an active Go
+  plan. Models share a monthly allowance with weekly and five-hour limits.
+  If you enable Use balance, requests beyond those limits can incur extra charges.
+api_base_url: https://opencode.ai/inference/go/openai/v1
+auth_type: bearer
+regions: []
+compatibility: openai
+created_at: "2026-12-24T00:00:00.000Z"
+updated_at: "2026-12-24T00:00:00.000Z"
