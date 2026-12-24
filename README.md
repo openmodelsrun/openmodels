@@ -4,7 +4,7 @@ OpenModels is an open registry of AI models and inference providers. The communi
 
 **Registry on `main` · December 24, 2026**
 
-[268 models](models/) · [62 providers](providers/) · [410 mappings](mappings/)
+[268 models](models/) · [63 providers](providers/) · [411 mappings](mappings/)
 
 [Browse models](https://openmodels.run/models) · [Compare models](https://openmodels.run/compare) · [Explore providers](https://openmodels.run/providers) · [Contribute](#contributing)
 
@@ -94,7 +94,7 @@ The mappings connect 226 models to 60 providers. A model can appear in the regis
 
 ### Providers
 
-01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · Featherless · Fireworks · Google AI Studio · Google Cloud Vertex AI · Groq · Hetzner Inference API · Hugging Face Inference Providers · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Kunavo · Lambda · Meta AI · MiniMax · Mistral AI · Modal · Moonshot AI · Nebius · NLP Cloud · Novita · NVIDIA NIM · OakLM · OpenAI · OpenRouter · OVHcloud AI Endpoints · Perplexity · RainDragon · Reka AI · Replicate · Runcrate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · SiliconFlow · Snowflake Cortex AI · Straitly · Synap by Linkrra · Tinker · Together AI · Upstage · Vora Compute · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
+01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · Featherless · Fireworks · Google AI Studio · Google Cloud Vertex AI · Groq · Hetzner Inference API · Hugging Face Inference Providers · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Kunavo · Lambda · Meta AI · MiniMax · Mistral AI · Modal · Moonshot AI · Nebius · NLP Cloud · Novita · NVIDIA NIM · OakLM · OpenAI · OpenCode Go · OpenRouter · OVHcloud AI Endpoints · Perplexity · RainDragon · Reka AI · Replicate · Runcrate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · SiliconFlow · Snowflake Cortex AI · Straitly · Synap by Linkrra · Tinker · Together AI · Upstage · Vora Compute · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
 
 ## Structure
 
@@ -234,7 +234,7 @@ The [mapping schema](schemas/mapping.schema.json) requires `model_id`, `provider
 
 ### Extensible Pricing Model
 
-For subscription services such as [Vora Compute](providers/vora.yaml) and [Featherless](providers/featherless.yaml), a zero per-token rate can mean that the plan includes usage. Document the subscription in the provider record.
+For subscription services such as [OpenCode Go](providers/opencode-go.yaml), [Vora Compute](providers/vora.yaml) and [Featherless](providers/featherless.yaml), zero input and output rates denote usage included in the plan, not free API access. Document the subscription in the provider record.
 
 The registry lists six [Hugging Face mappings](mappings/hugging-face/). For Hugging Face, put the publisher's Hub link in the model's `weights_url`.
 Only add an API mapping when the exact repository and named serving partner
@@ -282,12 +282,12 @@ python3 validate_registry.py
 python3 -m unittest discover -v
 ```
 
-For the December 24 snapshot, the validator checks **741 files**. This includes 268 model records, 62 provider records, 410 mappings, and one [extended pricing example](mappings/.example-extended-pricing.yaml). The mapping count excludes this example.
+For the December 24 snapshot, the validator checks **743 files**. This includes 268 model records, 63 provider records, 411 mappings, and one [extended pricing example](mappings/.example-extended-pricing.yaml). The mapping count excludes this example.
 
 ```text
 ✅ **Validation Passed**
 
-Validated 741 files successfully.
+Validated 743 files successfully.
 ```
 
 If validation fails, the report identifies the file, field, and rejected value. For example, a `context_window` of `-1000` violates the minimum of 1. Correct the YAML and run the validator again.
