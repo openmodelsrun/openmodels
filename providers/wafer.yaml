@@ -1,0 +1,17 @@
+# Operator: Wafer, San Francisco, https://www.wafer.ai/ai-info
+# Request data policy: zero data retention by default, https://docs.wafer.ai/serverless/zero-data-retention
+# OpenAI-compatible base URL and Bearer header: https://docs.wafer.ai/serverless
+# Prices: https://www.wafer.ai/pricing.json
+id: wafer
+name: Wafer
+description: >-
+  Wafer runs open models itself and serves them through a serverless API billed per token, with
+  OpenAI-compatible and Anthropic-compatible endpoints. Every serverless request has zero data retention
+  by default; the policy is at https://docs.wafer.ai/serverless/zero-data-retention. Reserved Throughput
+  commits capacity for a model in tokens per minute on the same API.
+api_base_url: https://pass.wafer.ai/v1
+auth_type: bearer
+regions: []
+compatibility: openai
+created_at: "2026-12-23T00:00:00.000Z"
+updated_at: "2026-12-24T00:00:00.000Z"
