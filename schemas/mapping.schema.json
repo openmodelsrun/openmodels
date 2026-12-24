@@ -126,6 +126,54 @@
       "minimum": 1,
       "maximum": 10000000
     },
+    "route_restrictions": {
+      "type": ["object", "null"],
+      "description": "Dated evidence for this provider and API model ID only. Omit or set to null to clear. Missing facts are unknown.",
+      "additionalProperties": false,
+      "required": ["source_url", "checked_at"],
+      "minProperties": 3,
+      "properties": {
+        "routing": {
+          "type": "string",
+          "enum": ["partner", "provider_with_partner_fallback"],
+          "description": "A partner normally serves requests, or the provider normally serves them and a partner takes over at the same base price when capacity runs out."
+        },
+        "text_only": {
+          "type": "boolean",
+          "const": true,
+          "description": "Both input and output are limited to text."
+        },
+        "tool_calling": {
+          "type": "string",
+          "enum": ["not_advertised", "unsupported"],
+          "description": "Use unsupported only when the provider explicitly rules out tool calling."
+        },
+        "provider_cache_read_per_million": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Cache read price in the mapping currency on provider hardware only. The partner receives no cache discount."
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://[A-Za-z0-9][A-Za-z0-9.-]*\\.[A-Za-z0-9-]+(?:[/?#][^\\s\\\\]*)?$",
+          "maxLength": 2048,
+          "description": "Public HTTPS evidence for the route."
+        },
+        "checked_at": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "description": "Calendar day the evidence was checked (YYYY-MM-DD). Quote this value in YAML."
+        }
+      },
+      "dependencies": {
+        "provider_cache_read_per_million": {
+          "required": ["routing"],
+          "properties": { "routing": { "const": "provider_with_partner_fallback" } }
+        }
+      }
+    },
     "available_regions": {
       "type": "array",
       "description": "Published regions where this model is available, covered by the provider's regions. An empty array indicates unpublished regions for this mapping.",
