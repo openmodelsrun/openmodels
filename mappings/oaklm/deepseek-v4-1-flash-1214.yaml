@@ -1,5 +1,6 @@
 # Source: https://oaklm.com/models/deepseek-v4.1-flash-1214 (checked 2026-12-23).
-# Text input and output only. One reply can have up to 8,192 output tokens.
+# Output limit: https://oaklm.com/terms (checked 2026-12-24).
+# Text input and output only.
 model_id: deepseek-v4-1-flash-1214
 provider_id: oaklm
 provider_model_name: deepseek-v4.1-flash-1214
@@ -12,6 +13,7 @@ rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 context_window_override: 1000000
+maximum_output_tokens: 8192
 available_regions: []
 created_at: "2026-12-23T00:00:00.000Z"
-updated_at: "2026-12-23T00:00:00.000Z"
+updated_at: "2026-12-24T00:00:00.000Z"

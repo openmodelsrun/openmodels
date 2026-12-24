@@ -207,6 +207,7 @@ rate_limits:
   requests_per_minute: 600
   tokens_per_minute: 1000000
 context_window_override: null   # Override model's default (or null)
+maximum_output_tokens: null     # Optional per-response output limit
 available_regions:              # Subset of provider's regions
   - us-east-1
 created_at: "2025-01-01T00:00:00.000Z"
@@ -216,6 +217,8 @@ updated_at: "2025-01-01T00:00:00.000Z"
 **Required fields:** model_id, provider_id, provider_model_name, pricing, rate_limits, available_regions, created_at, updated_at
 
 Use `available_regions: []` when deployment regions for this mapping are unpublished.
+
+Use `maximum_output_tokens` for the provider's published output limit per response on this model. Enter a positive integer and cite the source in a YAML comment. If the limit is unknown, omit the field or set it to `null`. The context window and tokens per minute are separate limits.
 
 `rate_limits.requests_per_minute` and `rate_limits.tokens_per_minute` are positive integers or `null` when no model-wide limit is published. `null` means unknown or account-specific, not zero or unlimited.
 

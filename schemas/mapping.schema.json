@@ -120,6 +120,12 @@
       "minimum": 1,
       "maximum": 10000000
     },
+    "maximum_output_tokens": {
+      "type": ["integer", "null"],
+      "description": "Maximum output tokens per response published by this provider for this model. Omit or set to null if unpublished.",
+      "minimum": 1,
+      "maximum": 10000000
+    },
     "available_regions": {
       "type": "array",
       "description": "Published regions where this model is available, covered by the provider's regions. An empty array indicates unpublished regions for this mapping.",
