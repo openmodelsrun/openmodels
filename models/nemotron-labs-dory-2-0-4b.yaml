@@ -1,0 +1,34 @@
+# Sources checked 2026-12-24:
+# https://research.nvidia.com/labs/nemotron/dory2.0/
+# https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16/blob/main/config.json
+# https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
+id: nemotron-labs-dory-2-0-4b
+name: Nemotron-Labs Dory 2.0 4B
+description: >-
+  NVIDIA's 4B language model can run the same layers multiple times
+  per token to spend more compute on reasoning and coding tasks.
+  It supports a 262,144-token context and can draft and verify tokens
+  using the same checkpoint. NVIDIA publishes BF16 weights in
+  Safetensors and GGUF formats under the OpenMDW 1.1 license.
+capabilities:
+  - chat
+  - completion
+  - function-calling
+  - code-generation
+  - reasoning
+modalities:
+  - text
+  - code
+context_window: 262144
+licensing: other
+openness_status: open_weights
+license_url: https://openmdw.ai/license/1-1/
+weights_url: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16
+weights_available: true
+local_deployment_support: true
+parameter_count: 4116202816
+country: us
+release_date: "2026-12-22"
+lifecycle_status: active
+created_at: "2026-12-22T00:00:00.000Z"
+updated_at: "2026-12-24T00:00:00.000Z"
