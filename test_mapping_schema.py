@@ -40,6 +40,7 @@ class RouteRestrictionsTest(unittest.TestCase):
         self.assertTrue(self.valid(None))
         for facts in (
             {"routing": "partner"}, {"text_only": True},
+            {"routing": "partner", "partner_name": "Venice", "text_only": True},
             {"tool_calling": "not_advertised"}, {"tool_calling": "unsupported"},
             {"routing": "provider_with_partner_fallback", "provider_cache_read_per_million": 0},
         ):
@@ -51,6 +52,10 @@ class RouteRestrictionsTest(unittest.TestCase):
             {}, self.proof, {"routing": "partner"}, {"text_only": True, "checked_at": "2026-12-24"},
             {**self.proof, "text_only": False}, {**self.proof, "text_only": "true"},
             {**self.proof, "routing": "unknown"}, {**self.proof, "tool_calling": False},
+            {**self.proof, "partner_name": "Venice"},
+            {**self.proof, "routing": "provider_with_partner_fallback", "partner_name": "Venice"},
+            *({**self.proof, "routing": "partner", "partner_name": name}
+              for name in ["", "  ", " Venice", "A\nB", "x" * 81, True]),
             {**self.proof, "tools": "not_advertised"},
             {**self.proof, "provider_cache_read_per_million": 1},
             {**self.proof, "routing": "partner", "provider_cache_read_per_million": 1},

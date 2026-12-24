@@ -248,6 +248,7 @@ route_restrictions:
 Include a public HTTPS source, the quoted verification date and at least one documented fact. Omit unknown facts. On the next registry import, the block replaces the previous declaration in full. Remove it or set it to `null` to clear all restrictions. Recheck the evidence when the API ID changes.
 
 - `partner` means a partner normally serves requests. Use `provider_with_partner_fallback` when a partner handles capacity overflow at the same base price.
+- With `routing: partner`, include `partner_name` if the public source identifies the serving partner, as in [Dolphin on Linkrra](mappings/linkrra/dolphin-mistral-24b-venice-edition.yaml). Otherwise omit the name.
 - For that fallback, put a provider-only cached input price in `provider_cache_read_per_million` in the mapping currency. Reserve `pricing.cache_read_per_million` for rates that also apply on the partner route.
 - Set `text_only: true` only if both input and output are text only.
 - Use `tool_calling: not_advertised` for an unlisted capability and `unsupported` for an explicit exclusion. Both exclude the route from searches requiring tools. Remove the restriction when the provider advertises support.
