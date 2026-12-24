@@ -1,73 +1,74 @@
 # OpenModels Registry
 
-The open-source registry of LLM models, inference providers, and provider-model mappings. Community-maintained, schema-validated, and machine-readable.
+OpenModels is an open registry of AI models and inference providers. The community maintains the data in YAML files and validates them against [JSON schemas](#schemas). Each **mapping** connects a model to a provider and records its API model ID, prices, and limits.
 
-**Registry snapshot on December 12, 2026:** 253 models, 60 providers, 380 published mappings. [Live registry statistics](https://api.openmodels.run/api/stats)
+**Registry on `main` · December 24, 2026**
 
-Registry 1.28.0 adds GPT-6.3 Astra, Muse Ember 1.1, and Kakao Kanana-2-o-1.3B.
+[268 models](models/) · [62 providers](providers/) · [410 mappings](mappings/)
 
-Registry 1.27.0 adds Hetzner Inference API and three Cloudflare Workers AI routes.
-
-Registry 1.26.2 separates Hugging Face model files from hosted inference.
-AlemLLM and ISSAI KazLLM 1.0 70B have weight links but no confirmed Hugging Face
-API offer. Three partner-pinned routes retain their published prices. See the
-[changelog](CHANGELOG.md) for the exact routes and previous updates.
-
-Sber's GigaChat 3.1 open-weight entries are retained as models, but their unverified hosted endpoints and USD rates are no longer listed as provider mappings. Current API access and RUB tariffs are described in the provider record and linked release notes.
+[Browse models](https://openmodels.run/models) · [Compare models](https://openmodels.run/compare) · [Explore providers](https://openmodels.run/providers) · [Contribute](#contributing)
 
 ## Overview
 
-OpenModels is a structured, version-controlled registry that serves as the single source of truth for LLM model metadata, inference provider details, and provider-model mappings (including pricing and rate limits). All data is stored as human-readable YAML files and validated against JSON Schemas on every pull request.
+Since [release 1.28.0](https://github.com/openmodelsrun/openmodels/releases/tag/v1.28.0), contributors have added 15 models, 30 mappings, and two providers, [Kunavo](providers/kunavo.yaml) and [OakLM](providers/oaklm.yaml).
+
+Recent updates include [Hy4.1 Flash on OpenRouter](mappings/openrouter/hy4-1-flash.yaml), [Nemotron-Labs Dory 2.0 4B](models/nemotron-labs-dory-2-0-4b.yaml), and a link to the weights for [GLM-5.4](models/glm-5-4.yaml). [Compare the release with `main`](https://github.com/openmodelsrun/openmodels/compare/v1.28.0...main) or read the [changelog](CHANGELOG.md).
+
+Provider limits can vary for the same model. [DeepSeek V4.1 Flash 1214](models/deepseek-v4-1-flash-1214.yaml) has a 1,048,576-token context window. Its [OakLM mapping](mappings/oaklm/deepseek-v4-1-flash-1214.yaml) lists a 1,000,000-token context window and an 8,192-token response limit. Compare limits and prices [on the model page](https://openmodels.run/models/deepseek-v4-1-flash-1214#route-oaklm) or [in the API](https://api.openmodels.run/api/models/deepseek-v4-1-flash-1214/providers).
 
 ## Coverage
+
+The counts above reflect the files on `main`. [Live API statistics](https://api.openmodels.run/api/stats) can lag behind until the next import. Models are counted by ID, so the two records named Gemma 4 31B each count once.
+
+The mappings connect 226 models to 60 providers. A model can appear in the registry before a provider confirms API access. For example, [Sber](providers/sber.yaml) has published weights for [GigaChat 3.1 Ultra](models/gigachat-3-1-ultra.yaml), but a hosted endpoint for that checkpoint is still unconfirmed.
 
 | Vendor | Models |
 |--------|--------|
 | Amazon | Amazon Ergo 1.0 |
 | OpenAI | GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Sol, GPT-6 Luna, GPT-6 Astra, GPT-5.6 Terra, GPT-5.6 Sol, GPT-5.6 Luna, GPT-5.5, GPT-5.4 Mini, GPT-OSS 120B, GPT-OSS 20B, GPT-5.4, GPT-5.5 Pro, GPT-5, GPT-4 |
-| Anthropic | Claude Fable 5.2, Claude Haiku 5.5, Claude Sonnet 5.5, Claude Opus 5.5, Claude Fable 5.1, Claude Opus 5, Claude Sonnet 5, Claude Mythos 5, Claude Fable 5, Claude Opus 4.8, Claude Opus 4.7, Claude Sonnet 4.6, Claude Opus 4.6, Claude Sonnet 4.5, Claude Haiku 4.5, Claude 3 Opus |
-| Google | Gemini 4 Neon, Gemini 4 Hydrogen, Gemini 4 Carbon, Gemini 4 Argon, Gemini 3.8 Flash, Gemini 3.7 Flash, Gemini 3.6 Flash, Gemini 3.5 Flash-Lite, Gemini 3.5 Flash Cyber, Gemini 3.5 Pro, DiffusionGemma, Gemma 4 12B, Gemini 3 Flash, Gemini 3.5 Flash, Gemini 3.1 Flash-Lite, Gemma 4 (E2B/E4B/26B/31B), Gemini 3.1 Pro, Gemini 2.5 Pro, Gemini 2.5 Flash, Gemma 3 (1B/4B/12B/27B) |
+| Anthropic | Claude Opus 5.6, Claude Sonnet 5.6, Claude Fable 5.2, Claude Haiku 5.5, Claude Sonnet 5.5, Claude Opus 5.5, Claude Fable 5.1, Claude Opus 5, Claude Sonnet 5, Claude Mythos 5, Claude Fable 5, Claude Opus 4.8, Claude Opus 4.7, Claude Sonnet 4.6, Claude Opus 4.6, Claude Sonnet 4.5, Claude Haiku 4.5, Claude 3 Opus |
+| Google | Gemini Helium, Gemini 4 Neon, Gemini 4 Hydrogen, Gemini 4 Carbon, Gemini 4 Argon, Gemini 3.8 Flash, Gemini 3.7 Flash, Gemini 3.6 Flash, Gemini 3.5 Flash-Lite, Gemini 3.5 Flash Cyber, Gemini 3.5 Pro, Gemini 3.5 Flash, Gemini 3.1 Pro, Gemini 3.1 Flash-Lite, Gemini 3 Flash, Gemini 2.5 Pro, Gemini 2.5 Flash, DiffusionGemma, Gemma 4 E2B, Gemma 4 E4B, Gemma 4 12B, Gemma 4 26B, Gemma 4 31B ([`gemma-4`](models/gemma-4.yaml), [`gemma-4-31b`](models/gemma-4-31b.yaml)), Gemma 3 1B, Gemma 3 4B, Gemma 3 12B, Gemma 3 27B |
 | xAI | Grok 4.7, Grok 4.6, Grok 4.5, Grok 4.3, Grok 4.20, Grok 4.1 Fast, Grok 4 |
-| DeepSeek | DeepSeek V4.1 Flash 1017, DeepSeek V4 Flash Vision Exp, DeepSeek V4 Pro, DeepSeek V4 Flash, DeepSeek V4, DeepSeek R1, DeepSeek V3 |
-| Meta | Muse Ember 1.1, Muse Ember, Muse Spark 1.3, Muse Spark 1.2, Muse Glimmer 30B, Muse Spark 1.1, Muse Spark, Llama 4 Scout, Llama 4 Maverick, Llama 3.3 70B, Llama 3.2 (3B/11B/90B), Llama 3.1 8B |
+| DeepSeek | DeepSeek V4.1 Flash 1214, DeepSeek V4.1 Flash 1017, DeepSeek V4 Flash 0731, DeepSeek V4 Flash Vision Exp, DeepSeek V4 Pro, DeepSeek V4 Flash, DeepSeek V4, DeepSeek R1, DeepSeek V3 |
+| Meta | Muse Ember 1.1, Muse Ember, Muse Glimmer 1.5, Muse Glimmer 30B, Muse Spark 1.3, Muse Spark 1.2, Muse Spark 1.1, Muse Spark Open, Muse Spark, Muse Wonder Full, Muse Wonder, Llama 4 Scout, Llama 4 Maverick, Llama 3.3 70B Instruct, Llama 3.2 3B Instruct, Llama 3.2 11B Vision Instruct, Llama 3.2 90B Vision Instruct, Llama 3.1 8B Instruct |
 | Kakao | Kanana-2-o-1.3B |
-| Mistral | Mistral Large 4, Mistral Small 4, Mistral Medium 3.5, Mistral Large 3, Devstral 2, Mistral Small 3.1, Codestral |
-| Alibaba | Qwen4-Max, Qwen4-35B-A3B, Qwen 3.8 Max Prime, Qwen 3.8 Omni Flash, Qwen 3.8 Flash, Qwen3.8-Flash-Next, Qwen 3.8 Max, Qwen 3.8 2.4T-A95B, Qwen 3.8 27B, Qwen Flash Character, Qwen 3.7 Flash, Qwen 3.7 Plus, Qwen 3.7 Max, Qwen 3.6 (27B, 35B-A3B, Plus), Qwen 3.6, Qwen3 Coder, Qwen3 Coder 30B A3B Instruct, Qwen3 235B, Qwen3 32B, QwQ-32B |
-| Moonshot | Kimi K3.1 Pro, Kimi K3, Kimi K2.7 Code, Kimi K2.6 |
+| Mistral | Mistral 5 Flash Preview, Mistral 5 Nano Preview, Mistral Large 4, Mistral Small 4, Mistral Medium 3.5, Mistral Large 3, Devstral 2, Mistral Small 3.1, Codestral |
+| Alibaba | Qwen4-Max, Qwen4-35B-A3B, Qwen 3.8 Max Prime, Qwen 3.8 Omni Flash, Qwen 3.8 Flash, Qwen3.8-Flash-Next, Qwen 3.8 Max, Qwen 3.8 2.4T-A95B, Qwen 3.8 27B, Qwen Flash Character, Qwen 3.7 Flash, Qwen 3.7 Plus, Qwen 3.7 Max, Qwen 3.6 27B, Qwen 3.6 35B-A3B, Qwen 3.6 Plus, Qwen 3.6, Qwen3 Coder, Qwen3 Coder 30B A3B Instruct, Qwen3 Embedding 0.6B, Qwen3 VL 30B A3B Instruct, Qwen3 235B, Qwen3 32B, Qwen3 30B A3B Instruct 2507, QwQ 32B |
+| Moonshot | Kimi K3.2 Flash, Kimi K3.1 Pro, Kimi K3, Kimi K2.7 Code, Kimi K2.6 |
 | Cohere | Command A+, Command A, Command R7B |
 | Cohere For AI | Tiny Aya, Aya Expanse 32B |
 | Zhipu | GLM-5.4, GLM-5.3-Prime, GLM-5.3-FlashX, GLM-5.3-Flash, GLM-5.3, GLM-5.2, GLM-5.1, GLM-4.7 |
-| MiniMax | M4, M3.1 Flash, M3, M2.7 |
+| MiniMax | MiniMax M4, MiniMax M3.1 Flash, MiniMax M3, MiniMax M2.7 |
 | China Telecom (TeleAI) | Xing4.1 Preview, Xing4.0-29B-A4B |
 | Sarvam AI | Sarvam-M, Sarvam-105B, Sarvam-30B, Sarvam-1 |
 | Sakana AI | Sakana Fugu Ultra v2, Sakana Fugu Max, Sakana Namazu, Sakana Fugu Ultra, Sakana Fugu |
 | Motif Technologies | Motif 3 Beta |
 | Thinking Machines Lab | Inkling 2 Mini, Inkling 2 Small, Inkling, Inkling Small |
 | OpenBMB | MiniCPM-V 4.6 |
-| NVIDIA | Nemotron 3.5 Lightning, Nemotron 3 Ultra, Nemotron 3 Super 120B, Nemotron Nano 9B |
+| NVIDIA | Nemotron-Labs Dory 2.0 4B, Nemotron-Labs Cascade-3 30B-A3B, Nemotron 3.5 Bolt 74B-A9B 24GB, Nemotron 3.5 Lightning, Nemotron 3.5 Super VL, Nemotron 3 Ultra, Nemotron 3 Super 120B, Nemotron Nano 9B v2 |
 | Microsoft | MAI Code 2, MAI Code 2 Flash, Aion 1.0 Instruct 2.3B, Phi-4 Mini, Phi-4 |
 | OVHai LLM | Olala v1.0 mini 7A1B |
 | Yandex | YandexGPT 5 Lite |
 | Sber | GigaChat 3.1 Ultra, GigaChat 3.1 Lightning |
-| ISSAI | KazLLM 1.0 70B |
+| ISSAI | ISSAI KazLLM 1.0 70B |
 | Astana Hub | AlemLLM |
-| IBM | Granite 4.2 30B, Granite 4.2 8B, Granite 4.2 3B, Granite Speech 5.0 TurboCTC, Granite 4.1 30B, Granite 4.1 8B |
+| IBM | Granite 4.2 30B, Granite 4.2 8B, Granite 4.2 3B, Granite Speech 5.0 470M TurboCTC, Granite Speech 5.0 470M TurboCTC NC, Granite 4.1 30B, Granite 4.1 8B |
 | Xiaomi | MiMo-V2.6-Pro, MiMo-V2.6-Flash, MiMo-V2.5-Pro |
 | MTS AI | Cotype Nano |
-| Tencent | Hy4, Hy4 Flash, WeVisOne-VL 2B, WeVisOne-VL 4B, Hy4 Preview, Hy3, Hy3 Preview, Hy-MT2 (1.8B/7B/30B-A3B) |
-| Recursive | Flint |
+| Tencent | Hy4.1 Flash, Hy4, Hy4 Flash, WeVisOne-VL 2B, WeVisOne-VL 4B, Hy4 Preview, Hy3, Hy3 Preview, Hy-MT2-1.8B, Hy-MT2-7B, Hy-MT2-30B-A3B |
+| Recursive | Recursive Flint |
 | Poolside | Laguna S 2.1, Laguna XS 2.1, Laguna M.1 |
 | AI21 Labs | Jamba Large 1.7 |
 | TII | Falcon-H1, Falcon 3 10B |
 | 01.AI | Yi-Lightning |
 | Writer | Palmyra X5 |
 | Databricks | DBRX |
-| Snowflake | Arctic |
+| Snowflake | Snowflake Arctic |
 | Stability AI | StableLM 2 12B |
 | Uzbek LLM Lab | Alloma 8B Instruct |
 | InclusionAI | Ling 3.1 Flash, Ling 3.0 Flash Sante, Ling 3.0 Flash VL, Ling 3.0 Flash Fin, Ling 3.0 Flash, Ring-2.6-1T |
 | Aleph Alpha | Kolibri 1 |
-| ByteDance Seed | Seed 2.1 Turbo, Seed 2.0 Code |
+| ByteDance Seed | Seed 2.2 Turbo, Seed 2.1 Turbo, Seed 2.0 Code |
 | Meituan | LongCat 2.0 |
 | Kwaipilot | KAT-Coder-Pro V2.5 |
 | Fireworks Research | Ember-1 |
@@ -86,155 +87,166 @@ OpenModels is a structured, version-controlled registry that serves as the singl
 | VNGRS | Kumru 7B |
 | Trendyol | Trendyol LLM 8B T1 |
 | WiroAI | WiroAI Turkish LLM 9B |
+| Perplexity | Hydra 1 Flash |
+| Moondream | Moondream 3.1 9B-A2B |
+| Cognitive Computations & Venice | Dolphin Mistral 24B Venice Edition |
+| huihui-ai | Huihui Qwen 3.8 27B Abliterated |
 
 ### Providers
 
-01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · Featherless · Fireworks · Google AI Studio · Google Cloud Vertex AI · Groq · Hetzner Inference API · Hugging Face Inference Providers · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Lambda · Meta AI · MiniMax · Mistral AI · Modal · Moonshot AI · Nebius · NLP Cloud · Novita · NVIDIA NIM · OpenAI · OpenRouter · OVHcloud AI Endpoints · Perplexity · RainDragon · Reka AI · Replicate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · SiliconFlow · Snowflake Cortex AI · Straitly · Synap by Linkrra · Tinker · Together AI · Upstage · Vora Compute · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
+01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · Featherless · Fireworks · Google AI Studio · Google Cloud Vertex AI · Groq · Hetzner Inference API · Hugging Face Inference Providers · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Kunavo · Lambda · Meta AI · MiniMax · Mistral AI · Modal · Moonshot AI · Nebius · NLP Cloud · Novita · NVIDIA NIM · OakLM · OpenAI · OpenRouter · OVHcloud AI Endpoints · Perplexity · RainDragon · Reka AI · Replicate · Runcrate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · SiliconFlow · Snowflake Cortex AI · Straitly · Synap by Linkrra · Tinker · Together AI · Upstage · Vora Compute · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
 
 ## Structure
 
 ```
 openmodels/
-├── models/               # Canonical model definitions (YAML)
-├── providers/            # Inference provider definitions (YAML)
-├── mappings/             # Provider-model mappings with pricing (YAML)
+├── models/                       # Canonical model definitions (YAML)
+├── providers/                    # Inference provider definitions (YAML)
+├── mappings/                     # Provider-model mappings with pricing (YAML)
 │   ├── anthropic/
 │   ├── openai/
 │   ├── together-ai/
 │   └── ...
-├── schemas/              # JSON Schema definitions for validation
+├── schemas/                      # JSON Schema definitions for validation
 │   ├── model.schema.json
 │   ├── provider.schema.json
 │   └── mapping.schema.json
-├── validate_registry.py  # Validation script
-└── requirements.txt      # Python dependencies
+├── validate_registry.py          # Validate YAML, schemas, IDs, and references
+├── check_hugging_face_routes.py  # Check provider routes against the public router
+├── check_pricing_freshness.py    # Flag mappings due for review
+├── test_hugging_face_routes.py   # Tests for provider and pricing checks
+├── test_mapping_schema.py        # Tests for output token limits
+└── requirements.txt              # Python dependencies
 ```
 
 ## Contributing
 
-We welcome contributions from the community. You can add new models, providers, or mappings by opening a pull request.
+You can add or update models, providers, and mappings in a pull request. The examples below follow one model from its registry entry to a provider's API. Reuse existing model and provider IDs when adding a new mapping.
 
 ### Quick Start
 
 1. Fork this repository
 2. Create a new branch for your changes
-3. Add or update YAML files (see templates below)
-4. Run validation locally to check your changes
+3. Add or update YAML files and cite public sources for the values you change
+4. [Run validation locally](#running-validation-locally)
 5. Open a pull request
 
 ### Adding a Model
 
-Create a new file at `models/{model-id}.yaml`:
+Create `models/{model-id}.yaml`. This abridged example uses the [DeepSeek V4.1 Flash 1214 record](models/deepseek-v4-1-flash-1214.yaml) and the [release announcement](https://api-docs.deepseek.com/news/news261214/).
 
 ```yaml
-id: my-new-model           # Unique ID (kebab-case, lowercase)
-name: My New Model          # Display name
-description: A brief description of the model and its capabilities.
-capabilities:               # What the model can do
-  - chat
-  - completion
-  - function-calling
-  - code-generation
-modalities:                 # Input/output modalities
-  - text
-  - code
-context_window: 128000      # Max context window in tokens
-licensing: apache-2.0       # License (e.g., proprietary, apache-2.0, mit)
-created_at: "2025-01-01T00:00:00.000Z"
-updated_at: "2025-01-01T00:00:00.000Z"
+# https://api-docs.deepseek.com/news/news261214/
+id: deepseek-v4-1-flash-1214
+name: DeepSeek V4.1 Flash 1214
+description: DeepSeek's December 2026 checkpoint for coding agents and computer use.
+capabilities: [chat, completion, function-calling, vision, code-generation, reasoning]
+modalities: [text, image, code]
+context_window: 1048576
+licensing: mit
+release_date: "2026-12-14"
+created_at: "2026-12-14T00:00:00.000Z"
+updated_at: "2026-12-15T00:00:00.000Z"
 ```
 
-**Required fields:** id, name, description, capabilities, modalities, context_window, licensing, created_at, updated_at
+The [model schema](schemas/model.schema.json) requires `id`, `name`, `description`, `capabilities`, `modalities`, `context_window`, `licensing`, `created_at`, and `updated_at`.
 
-Record a documented launch or public availability date for the listed model or checkpoint in `release_date` (YYYY-MM-DD), citing the developer's announcement or model card in a YAML comment. If there was an earlier private preview, specify which release the date covers. Radar reads this field; `created_at` and `updated_at` describe the registry entry and are not substitutes. Leave the date unset when it cannot be verified.
+Radar reads `release_date` (YYYY-MM-DD). Cite the developer's announcement or model card in a YAML comment and identify the checkpoint or preview the date covers. Omit the field when the date is unknown. Use `created_at` and `updated_at` for the registry entry's timestamps.
 
-When documented, also record lifecycle, openness, weight availability, license URL, self-hosting support, or parameter counts using the optional [model schema](schemas/model.schema.json) fields. A custom weight license should not be labeled Apache or MIT.
+When documented, also record lifecycle, openness, weight availability, license URL, self-hosting support, or parameter counts using the optional model fields. Use `licensing: other` and `license_url` for a custom license.
 
 #### Benchmark results (optional)
 
-A model file may list published benchmark scores. Copy the score from the cited source and say who reported it; do not add estimates.
+Add `benchmarks` to the model file when scores are published. Include the source, who reported the result, and any settings that affect the score. This example uses the [DeepSeek model card](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214).
 
 ```yaml
 benchmarks:
-  - benchmark: terminal-bench    # Slug (kebab-case)
-    name: "Terminal-Bench"
-    version: "4.0"               # Optional
-    category: coding             # coding, agentic, reasoning, knowledge, math, multimodal, security, general
-    score: 66.4
+  - benchmark: terminal-bench
+    name: Terminal-Bench
+    version: "4.1"
+    category: coding
+    score: 61.1
     unit: "%"
     reported_by: vendor          # vendor or independent
-    source_name: "Anthropic"
-    source_url: https://www.anthropic.com/claude-opus-5-5
-    published_at: "2026-09-22"   # Optional
-    notes: "max effort"          # Optional evaluation settings
+    source_name: DeepSeek
+    source_url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+    published_at: "2026-12-14"
+    notes: "Evaluated with the Claude Code harness."
 ```
 
 ### Adding a Provider
 
-Create a new file at `providers/{provider-id}.yaml`:
+Create `providers/{provider-id}.yaml`. This abridged [OakLM record](providers/oaklm.yaml) uses the provider's [API documentation](https://oaklm.com/docs) and [privacy policy](https://oaklm.com/privacy).
 
 ```yaml
-id: my-provider             # Unique ID (kebab-case, lowercase)
-name: My Provider           # Display name
-description: Description of the inference provider.
-api_base_url: https://api.myprovider.com/v1
-auth_type: api-key          # One of: bearer, api-key, oauth2
-regions:                    # Deployment regions
-  - us-east-1
-  - eu-west-1
-compatibility: openai       # API compatibility (openai, anthropic, custom)
-created_at: "2025-01-01T00:00:00.000Z"
-updated_at: "2025-01-01T00:00:00.000Z"
+id: oaklm
+name: OakLM
+description: >-
+  Text-only inference API for DeepSeek and GLM models.
+  See the OakLM Privacy Policy at https://oaklm.com/privacy.
+api_base_url: https://api.oaklm.com/v1
+auth_type: bearer
+regions: []
+compatibility: openai
+created_at: "2026-12-23T00:00:00.000Z"
+updated_at: "2026-12-23T00:00:00.000Z"
 ```
 
-**Required fields:** id, name, description, api_base_url, auth_type, regions, compatibility, created_at, updated_at
+The [provider schema](schemas/provider.schema.json) requires `id`, `name`, `description`, `api_base_url`, `auth_type`, `regions`, `compatibility`, `created_at`, and `updated_at`.
 
-Use `regions: []` when the provider's deployment regions are unpublished.
+- `auth_type` accepts `bearer`, `api-key`, `oauth2`, `basic`, or `none`.
+- `compatibility` accepts `openai`, `anthropic`, `google`, `cohere`, or `custom`.
+- Use `regions: []` when the provider's deployment regions are unpublished. Use `global` only for documented global availability.
 
 ### Adding a Mapping
 
-Create a new file at `mappings/{provider-id}/{model-id}.yaml`:
+Create `mappings/{provider-id}/{model-id}.yaml`. The [OakLM mapping](mappings/oaklm/deepseek-v4-1-flash-1214.yaml) records the provider's [prepaid rates](https://oaklm.com/models/deepseek-v4.1-flash-1214) and [output limit](https://oaklm.com/terms).
 
 ```yaml
-model_id: deepseek-v3           # Must reference an existing model
-provider_id: together-ai        # Must reference an existing provider
-provider_model_name: deepseek-ai/DeepSeek-V3  # Provider's internal model name
+# Source: https://oaklm.com/models/deepseek-v4.1-flash-1214 (checked 2026-12-23).
+# Output limit: https://oaklm.com/terms (checked 2026-12-24).
+# Text input and output only.
+model_id: deepseek-v4-1-flash-1214
+provider_id: oaklm
+provider_model_name: deepseek-v4.1-flash-1214
 pricing:
-  input_per_million: 0.90       # Price per 1M input tokens (required)
-  output_per_million: 0.90      # Price per 1M output tokens (required)
-  currency: USD                 # ISO 4217 currency code (required)
+  input_per_million: 0.05
+  output_per_million: 0.10
+  cache_read_per_million: 0.002
+  currency: USD
 rate_limits:
-  requests_per_minute: 600
-  tokens_per_minute: 1000000
-context_window_override: null   # Override model's default (or null)
-maximum_output_tokens: null     # Optional per-response output limit
-available_regions:              # Subset of provider's regions
-  - us-east-1
-created_at: "2025-01-01T00:00:00.000Z"
-updated_at: "2025-01-01T00:00:00.000Z"
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 1000000
+maximum_output_tokens: 8192
+available_regions: []
+created_at: "2026-12-23T00:00:00.000Z"
+updated_at: "2026-12-24T00:00:00.000Z"
 ```
 
-**Required fields:** model_id, provider_id, provider_model_name, pricing, rate_limits, available_regions, created_at, updated_at
+The [mapping schema](schemas/mapping.schema.json) requires `model_id`, `provider_id`, `provider_model_name`, `pricing`, `rate_limits`, `available_regions`, `created_at`, and `updated_at`.
 
-Use `available_regions: []` when deployment regions for this mapping are unpublished.
-
-Use `maximum_output_tokens` for the provider's published output limit per response on this model. Enter a positive integer and cite the source in a YAML comment. If the limit is unknown, omit the field or set it to `null`. The context window and tokens per minute are separate limits.
-
-`rate_limits.requests_per_minute` and `rate_limits.tokens_per_minute` are positive integers or `null` when no model-wide limit is published. `null` means unknown or account-specific, not zero or unlimited.
+- Copy `provider_model_name` exactly as the provider expects it in API requests. It can differ from the registry's `model_id`.
+- Use `context_window_override` for a provider-specific context limit. Omit it or set it to `null` to use the model's default.
+- Use `maximum_output_tokens` for the provider's published per-response limit. Cite the source and enter a positive integer up to 10,000,000. Omit the field or set it to `null` when unknown.
+- Both `requests_per_minute` and `tokens_per_minute` are required under `rate_limits`. Use positive integers or `null` for unpublished or account-specific limits.
+- List only regions covered by the provider's `regions`. Use `available_regions: []` when the deployment regions for this model are unpublished.
 
 ### Extensible Pricing Model
 
-For Hugging Face, put the publisher's Hub link in the model's `weights_url`.
+For subscription services such as [Vora Compute](providers/vora.yaml) and [Featherless](providers/featherless.yaml), a zero per-token rate can mean that the plan includes usage. Document the subscription in the provider record.
+
+The registry lists six [Hugging Face mappings](mappings/hugging-face/). For Hugging Face, put the publisher's Hub link in the model's `weights_url`.
 Only add an API mapping when the exact repository and named serving partner
 are live in the [router catalog](https://router.huggingface.co/v1/models).
 Use the partner-pinned ID (`org/model:provider`), its USD prices per million
 tokens and its served context. Downloadable files, account credits and a
 dedicated endpoint that users must provision are not free shared inference.
 See the [Hub API fields](https://huggingface.co/docs/inference-providers/en/hub-api).
-Run `python check_hugging_face_routes.py` to check these mappings against the
+Run `python3 check_hugging_face_routes.py` to check these mappings against the
 live catalog. It does not make authenticated or billable inference requests.
 
-The pricing structure supports optional fields for specialized pricing dimensions:
+The `pricing` object contains three required fields and six optional rates.
 
 | Field | Description |
 |-------|-------------|
@@ -248,85 +260,66 @@ The pricing structure supports optional fields for specialized pricing dimension
 | `reasoning_tokens_per_million` | Price per 1M reasoning tokens |
 | `search_grounding_per_query` | Price per search grounding query |
 
-See the [extended pricing example](mappings/.example-extended-pricing.yaml) for a complete record.
+See the [extended pricing example](mappings/.example-extended-pricing.yaml) for additional fields.
 
 ### ID Format Rules
 
 - Use **kebab-case** (lowercase letters, numbers, and hyphens only)
 - Must be unique across all files of the same type
-- Examples: `deepseek-v3`, `together-ai`, `gpt-5-4-mini`
+- Valid IDs include `deepseek-v3`, `together-ai`, and `gpt-5-4-mini`
 
 ### Validation
 
-All pull requests are automatically validated by GitHub Actions. The validation checks:
-
-- **YAML Syntax** — All YAML files must be parseable
-- **Schema Validation** — Files must conform to their JSON Schema (`schemas/`)
-- **Duplicate IDs** — Model and provider IDs must be unique
-- **Referential Integrity** — Mappings must reference existing models and providers
+[Registry validation](validate_registry.py) checks YAML syntax, conformance to the JSON schemas, duplicate model and provider IDs, and references from mappings to models and providers.
 
 ### Running Validation Locally
 
+Run these commands from the repository root with Python 3.11, the version used in CI.
+
 ```bash
-# Install dependencies
-pip install -r requirements.txt
-
-# Run the validation script
-python validate_registry.py
+python3 -m pip install -r requirements.txt
+python3 validate_registry.py
+python3 -m unittest discover -v
 ```
 
-Example output on success:
-```
-✅ Validation Passed
-Validated 657 files successfully.
+For the December 24 snapshot, the validator checks **741 files**. This includes 268 model records, 62 provider records, 410 mappings, and one [extended pricing example](mappings/.example-extended-pricing.yaml). The mapping count excludes this example.
+
+```text
+✅ **Validation Passed**
+
+Validated 741 files successfully.
 ```
 
-The validation total also includes the [extended pricing example](mappings/.example-extended-pricing.yaml).
+If validation fails, the report identifies the file, field, and rejected value. For example, a `context_window` of `-1000` violates the minimum of 1. Correct the YAML and run the validator again.
 
-Example output on failure:
-```
-❌ Validation Failed
-
-Summary: 2 of 657 files failed validation.
-
-Schema Validation Errors:
-  models/invalid-model.yaml
-  - context_window: -1000 is less than the minimum of 1
-```
+To find prices that may need review, run `python3 check_pricing_freshness.py --all-models`. This checks the age of registry records. Verify the rates against provider sources before updating them.
 
 ## Schemas
 
-JSON Schema definitions in `schemas/` enforce the structure of all YAML files:
-
-- `model.schema.json` — Model definition schema
-- `provider.schema.json` — Provider definition schema
-- `mapping.schema.json` — Mapping definition schema
+- [Model schema](schemas/model.schema.json) covers capabilities, context, licensing, lifecycle, and benchmarks.
+- [Provider schema](schemas/provider.schema.json) covers API access, authentication, compatibility, and regions.
+- [Mapping schema](schemas/mapping.schema.json) covers provider model IDs, prices, limits, and availability.
 
 ## GitHub Actions
 
-The validation workflow triggers on pull requests that modify:
-- `models/**`, `providers/**`, `mappings/**`
-- `schemas/**`
-- `validate_registry.py`, `requirements.txt`
+The [Validate Registry workflow](.github/workflows/validate-registry.yml) runs on pull requests that change `models/**`, `providers/**`, `mappings/**`, `schemas/**`, `validate_registry.py`, or `requirements.txt`.
 
-The workflow will:
-1. Install Python dependencies
-2. Run the validation script
-3. Post validation results as a PR comment
-4. Block the PR if validation fails
+The workflow installs the Python dependencies and runs `validate_registry.py`. The result appears in the GitHub Actions job summary. For branches in this repository, the workflow also posts or updates a PR comment when permissions allow. Validation errors fail the check.
 
-On merge to `main`, the ingestion workflow automatically loads updated data into the platform database.
+After a merge, the platform imports the registry in a separate step. Check the [live statistics](https://api.openmodels.run/api/stats) and the relevant model or provider page to confirm publication.
 
 ## API & Platform
 
-The OpenModels platform provides a REST API and web interface for querying registry data, comparing providers, and viewing telemetry (health, latency, uptime).
+Use the [OpenModels website](https://openmodels.run/) or REST API to compare providers and check latency and uptime where measurements are available.
 
-- **API documentation.** [Swagger UI](https://api.openmodels.run/api/docs) · [OpenAPI specification](https://api.openmodels.run/api/docs/openapi.json)
-- **Web interface.** [OpenModels](https://openmodels.run/) · [Model catalog](https://openmodels.run/models) · [Model comparison](https://openmodels.run/compare) · [Provider status](https://openmodels.run/status)
-- **Registry repository.** [openmodelsrun/openmodels](https://github.com/openmodelsrun/openmodels)
-- **Documentation site.** [OpenModels Docs](https://docs.openmodels.run/) · [Documentation source](https://github.com/openmodelsrun/docs)
-- **Contribution guide.** [Contribute to OpenModels](https://openmodels.run/contribute)
+| Task | Links |
+|------|-------|
+| Query the registry | [Swagger UI](https://api.openmodels.run/api/docs) · [OpenAPI specification](https://api.openmodels.run/api/docs/openapi.json) · [Live statistics](https://api.openmodels.run/api/stats) |
+| Explore the catalog | [Models](https://openmodels.run/models) · [Providers](https://openmodels.run/providers) · [Compare models](https://openmodels.run/compare) |
+| Track changes and availability | [Radar](https://openmodels.run/radar) · [Provider status](https://openmodels.run/status) · [Insights](https://openmodels.run/insights) |
+| Read the documentation | [OpenModels Docs](https://docs.openmodels.run/) · [Documentation source](https://github.com/openmodelsrun/docs) |
+| Contribute | [Registry repository](https://github.com/openmodelsrun/openmodels) · [Contribution guide](https://openmodels.run/contribute) |
 
 ## License
 
-This registry is open source. See the repository for license details.
+The `licensing` and optional `license_url` fields describe each model's license. See the publisher's terms for the specific model. This repository currently has no separate `LICENSE` file.
