@@ -11,6 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - [Additional billed input](README.md#additional-billed-input) per request for individual routes. OakLM declares a single estimate for Nemotron 3 Super 120B and an upper bound for Qwen 3.8 Flash.
 
+### Changed
+
+- Corrected the DeepInfra ID and standard rates for [Gemma 4 31B](mappings/deepinfra/gemma-4.yaml). Updated the paid OpenRouter IDs, rates and context limits for [Nemotron 3 Ultra](mappings/openrouter/nemotron-3-ultra.yaml) and [MiniMax M3.1 Flash](mappings/openrouter/minimax-m3-1-flash.yaml). MiniMax estimates use list rates. The model page explains its off-peak discount.
+
+### Removed
+
+- Removed 37 obsolete API mappings after checking public catalogs and provider notices on December 24. These covered 32 OpenRouter routes, two each on Cerebras and DeepInfra, and one on Novita. All 268 model records and 65 provider records remain, with 404 mappings.
+
 ## [1.29.0] - 2026-12-24
 
 The registry now contains **268 models, 65 providers, and 438 mappings**. Compared with v1.28.0, that is 15 more models, five more providers, and 58 more mappings.

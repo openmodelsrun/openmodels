@@ -3,7 +3,7 @@
 # Context is the published OpenRouter serving limit, not a claimed training limit.
 id: moondream-3-1-9b-a2b
 name: Moondream 3.1 9B-A2B
-description: Moondream's vision-language mixture-of-experts model with 9B total and 2B active parameters for visual question answering, captioning, object detection, and pointing. Released July 7, 2026 under the Moondream Model License 1.0, with local inference through Photon and hosted access. The listed 32,000-token context reflects the OpenRouter endpoint.
+description: Moondream's vision-language mixture-of-experts model with 9B total and 2B active parameters for visual question answering, captioning, object detection, and pointing. Released July 7, 2026 under the Moondream Model License 1.0, with local inference through Photon and hosted access. The former OpenRouter endpoint offered a 32,000-token context.
 capabilities:
   - chat
   - completion
@@ -15,4 +15,4 @@ modalities:
 context_window: 32000
 licensing: other
 created_at: "2026-07-07T00:00:00.000Z"
-updated_at: "2026-10-16T00:00:00.000Z"
+updated_at: "2026-12-24T15:53:54.000Z"

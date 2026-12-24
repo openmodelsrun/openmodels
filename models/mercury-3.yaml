@@ -3,7 +3,7 @@
 # https://openrouter.ai/api/v1/models
 id: mercury-3
 name: Mercury 3
-description: "Inception's diffusion-based language model for low-latency reasoning, coding, and tool-using agents, with a 1,000,000-token context. Current launch pricing is $0.10 input and $0.35 output per million tokens, with $0.01 cached input. Announced standard pricing is $0.20 input and $0.70 output; no end date for the launch discount is published."
+description: "Inception's diffusion-based language model for low-latency reasoning, coding, and tool-using agents, with a 1,000,000-token context."
 capabilities:
   - chat
   - completion
@@ -17,4 +17,4 @@ context_window: 1000000
 licensing: proprietary
 country: us
 created_at: "2026-10-19T00:00:00.000Z"
-updated_at: "2026-10-20T00:00:00.000Z"
+updated_at: "2026-12-24T15:53:54.000Z"

@@ -1,9 +1,10 @@
+# OpenRouter pricing checked 2026-12-24 at https://openrouter.ai/api/v1/model/minimax/minimax-m3.1-flash
 # Sources checked 2026-10-20:
 # https://www.minimax.io/blog/minimax-m31f
 # https://platform.minimax.io/docs/api-reference/text-openai-api
 id: minimax-m3-1-flash
 name: MiniMax M3.1 Flash
-description: "MiniMax's multimodal reasoning model for coding, tool use, and long-running agents, with a 1,000,000-token context and text, image, and video input. Available through the MiniMax API; downloadable weights are announced but not yet released. OpenRouter currently offers a free endpoint, subject to its availability and usage limits."
+description: "MiniMax's multimodal reasoning model for coding, tool use, and long-running agents, with a 1,000,000-token context and text, image, and video input. OpenRouter no longer offers the free launch route. OpenModels estimates use the full list price. On the MiniMax route through OpenRouter, input, output, and cached input cost 50% less from 15:00 to 01:00 UTC. Other routes may have different rates."
 capabilities:
   - chat
   - completion
@@ -20,4 +21,4 @@ context_window: 1000000
 licensing: proprietary
 country: cn
 created_at: "2026-10-19T00:00:00.000Z"
-updated_at: "2026-10-20T00:00:00.000Z"
+updated_at: "2026-12-24T15:53:54.000Z"
