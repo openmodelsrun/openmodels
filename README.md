@@ -203,16 +203,16 @@ The [provider schema](schemas/provider.schema.json) requires `id`, `name`, `desc
 Create `mappings/{provider-id}/{model-id}.yaml`. The [OakLM mapping](mappings/oaklm/deepseek-v4-1-flash-1214.yaml) records the provider's [prepaid rates](https://oaklm.com/models/deepseek-v4.1-flash-1214) and [output limit](https://oaklm.com/terms).
 
 ```yaml
-# Source: https://oaklm.com/models/deepseek-v4.1-flash-1214 (checked 2026-12-23).
+# Source: https://oaklm.com/models/deepseek-v4.1-flash-1214 (checked 2026-12-24).
 # Output limit: https://oaklm.com/terms (checked 2026-12-24).
 # Text input and output only.
 model_id: deepseek-v4-1-flash-1214
 provider_id: oaklm
 provider_model_name: deepseek-v4.1-flash-1214
 pricing:
-  input_per_million: 0.05
-  output_per_million: 0.10
-  cache_read_per_million: 0.002
+  input_per_million: 0.019
+  output_per_million: 0.09
+  cache_read_per_million: 0.001
   currency: USD
 rate_limits:
   requests_per_minute: null
