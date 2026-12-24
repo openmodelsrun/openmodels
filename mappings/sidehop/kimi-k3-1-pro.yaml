@@ -1,0 +1,15 @@
+# Source: https://api.sidehop.com/v1/models (public, no login; checked 2026-12-24).
+model_id: kimi-k3-1-pro
+provider_id: sidehop
+provider_model_name: kimi-k3.1-pro
+pricing:
+  input_per_million: 0.81
+  output_per_million: 4.01
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+available_regions: []
+created_at: "2026-12-21T00:00:00.000Z"
+updated_at: "2026-12-24T00:00:00.000Z"
