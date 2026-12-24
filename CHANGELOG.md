@@ -7,10 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.29.0] - 2026-12-24
+
+The registry now contains **268 models, 65 providers, and 438 mappings**. Compared with v1.28.0, that is 15 more models, five more providers, and 58 more mappings.
+
 ### Added
 
-- [OpenCode Go](providers/opencode-go.yaml) subscription access to [Kimi K3.2 Flash](mappings/opencode-go/kimi-k3-2-flash.yaml). [Nemotron-Labs Dory 2.0 4B](models/nemotron-labs-dory-2-0-4b.yaml) is available for self-hosting without a hosted API mapping.
-- [DeepSeek V4.1 Flash 1214](https://api-docs.deepseek.com/news/news261214/) with a separate model ID, reported benchmarks and an OpenRouter route. The direct `deepseek-flash` alias now serves 1214. The [1017 checkpoint](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) keeps its original registry ID and third-party mappings.
+- Five providers with 31 mappings between them. [Sidehop](mappings/sidehop/) adds 17, [Wafer](mappings/wafer/) nine, and [Kunavo](mappings/kunavo/) three. [OakLM](mappings/oaklm/deepseek-v4-1-flash-1214.yaml) serves DeepSeek V4.1 Flash 1214. [OpenCode Go](mappings/opencode-go/kimi-k3-2-flash.yaml) offers Kimi K3.2 Flash by subscription.
+- Claude Opus 5.6, Claude Sonnet 5.6, Gemini Helium, Kimi K3.2 Flash, Mistral 5 Flash Preview, Mistral 5 Nano Preview, Muse Glimmer 1.5, Hy4.1 Flash, Hydra 1 Flash, and Seed 2.2 Turbo.
+- [DeepSeek V4.1 Flash 1214](https://api-docs.deepseek.com/news/news261214/) with a separate model ID and reported benchmarks, plus [DeepSeek V4 Flash 0731](models/deepseek-v4-flash-0731.yaml).
+- [Qwen3 Embedding 0.6B](models/qwen3-embedding-0-6b.yaml) with a 16,384-token input limit on [Synap by Linkrra](mappings/linkrra/qwen3-embedding-0-6b.yaml).
+- [Nemotron-Labs Cascade-3 30B-A3B](models/nemotron-labs-cascade-3-30b-a3b.yaml) and [Nemotron-Labs Dory 2.0 4B](models/nemotron-labs-dory-2-0-4b.yaml). Dory has downloadable weights for self-hosting and no hosted API mapping.
+- Two optional fields in the [mapping schema](schemas/mapping.schema.json). `maximum_output_tokens` records the provider's response limit. [`route_restrictions`](README.md#route-restrictions) records partner routing, text-only access, tool availability, and provider-only cache pricing with a dated source. Eight Synap mappings include these restrictions.
+
+### Changed
+
+- DeepSeek's [direct `deepseek-flash` route](mappings/deepseek/deepseek-v4-1-flash-1214.yaml) now points to 1214. The [1017 checkpoint](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) keeps its original registry ID and third-party mappings.
+- Updated [OakLM's prepaid rates](mappings/oaklm/deepseek-v4-1-flash-1214.yaml) and recorded the 8,192-token response limit. Updated [Synap pricing](mappings/linkrra/) and clarified how [Vora Compute](mappings/vora/qwen4-35b-a3b.yaml) applies Standard concurrency limits to individual accounts and Teams.
+- Linked the published weights for [GLM-5.4](models/glm-5-4.yaml).
 
 ## [1.28.0] - 2026-12-12
 
@@ -689,7 +703,9 @@ First stable release of the OpenModels Registry. The schema, file layout, and va
 - Initial project setup
 - Base JSON schemas (model.schema.json, provider.schema.json, mapping.schema.json)
 
-[Unreleased]: https://github.com/openmodels/openmodels/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/openmodelsrun/openmodels/compare/v1.29.0...main
+[1.29.0]: https://github.com/openmodelsrun/openmodels/compare/v1.28.0...v1.29.0
+[1.28.0]: https://github.com/openmodelsrun/openmodels/releases/tag/v1.28.0
 [1.2.0]: https://github.com/openmodels/openmodels/compare/v1.0.0...v1.2.0
 [1.0.0]: https://github.com/openmodels/openmodels/compare/v0.9.0...v1.0.0
 [0.9.0]: https://github.com/openmodels/openmodels/compare/v0.8.8...v0.9.0

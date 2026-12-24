@@ -2,25 +2,25 @@
 
 OpenModels is an open registry of AI models and inference providers. The community maintains the data in YAML files and validates them against [JSON schemas](#schemas). Each **mapping** connects a model to a provider and records its API model ID, prices, and limits.
 
-**Registry on `main` · December 24, 2026**
+**[Registry v1.29.0](https://github.com/openmodelsrun/openmodels/releases/tag/v1.29.0) · December 24, 2026**
 
-[268 models](models/) · [63 providers](providers/) · [411 mappings](mappings/)
+[268 models](models/) · [65 providers](providers/) · [438 mappings](mappings/)
 
 [Browse models](https://openmodels.run/models) · [Compare models](https://openmodels.run/compare) · [Explore providers](https://openmodels.run/providers) · [Contribute](#contributing)
 
 ## Overview
 
-Since [release 1.28.0](https://github.com/openmodelsrun/openmodels/releases/tag/v1.28.0), contributors have added 15 models, 30 mappings, and two providers, [Kunavo](providers/kunavo.yaml) and [OakLM](providers/oaklm.yaml).
+Version 1.29.0 adds 15 models and five providers. [Sidehop](mappings/sidehop/) offers 17 models, [Wafer](mappings/wafer/) offers nine, and [Kunavo](mappings/kunavo/) offers three Claude models. [OakLM](mappings/oaklm/) serves DeepSeek V4.1 Flash 1214, and [OpenCode Go](mappings/opencode-go/) includes Kimi K3.2 Flash in its subscription.
 
-Recent updates include [Hy4.1 Flash on OpenRouter](mappings/openrouter/hy4-1-flash.yaml), [Nemotron-Labs Dory 2.0 4B](models/nemotron-labs-dory-2-0-4b.yaml), and a link to the weights for [GLM-5.4](models/glm-5-4.yaml). [Compare the release with `main`](https://github.com/openmodelsrun/openmodels/compare/v1.28.0...main) or read the [changelog](CHANGELOG.md).
+The registry now has 58 more mappings than [v1.28.0](https://github.com/openmodelsrun/openmodels/compare/v1.28.0...v1.29.0). Mappings can record [route restrictions](#route-restrictions), including partner routing, text-only access, and limits on tool calling. See the [changelog](CHANGELOG.md) for details.
 
 Provider limits can vary for the same model. [DeepSeek V4.1 Flash 1214](models/deepseek-v4-1-flash-1214.yaml) has a 1,048,576-token context window. Its [OakLM mapping](mappings/oaklm/deepseek-v4-1-flash-1214.yaml) lists a 1,000,000-token context window and an 8,192-token response limit. Compare limits and prices [on the model page](https://openmodels.run/models/deepseek-v4-1-flash-1214#route-oaklm) or [in the API](https://api.openmodels.run/api/models/deepseek-v4-1-flash-1214/providers).
 
 ## Coverage
 
-The counts above reflect the files on `main`. [Live API statistics](https://api.openmodels.run/api/stats) can lag behind until the next import. Models are counted by ID, so the two records named Gemma 4 31B each count once.
+The counts above reflect the [tagged release](https://github.com/openmodelsrun/openmodels/tree/v1.29.0). [Live API statistics](https://api.openmodels.run/api/stats) reflect the most recent import. Models are counted by ID, so the two records named Gemma 4 31B each count once.
 
-The mappings connect 226 models to 60 providers. A model can appear in the registry before a provider confirms API access. For example, [Sber](providers/sber.yaml) has published weights for [GigaChat 3.1 Ultra](models/gigachat-3-1-ultra.yaml), but a hosted endpoint for that checkpoint is still unconfirmed.
+The 438 mappings connect 227 distinct models to 63 providers. A model can appear in the registry before a provider confirms API access. For example, [Sber](providers/sber.yaml) has published weights for [GigaChat 3.1 Ultra](models/gigachat-3-1-ultra.yaml), but a hosted endpoint for that checkpoint is still unconfirmed.
 
 | Vendor | Models |
 |--------|--------|
@@ -94,7 +94,7 @@ The mappings connect 226 models to 60 providers. A model can appear in the regis
 
 ### Providers
 
-01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · Featherless · Fireworks · Google AI Studio · Google Cloud Vertex AI · Groq · Hetzner Inference API · Hugging Face Inference Providers · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Kunavo · Lambda · Meta AI · MiniMax · Mistral AI · Modal · Moonshot AI · Nebius · NLP Cloud · Novita · NVIDIA NIM · OakLM · OpenAI · OpenCode Go · OpenRouter · OVHcloud AI Endpoints · Perplexity · RainDragon · Reka AI · Replicate · Runcrate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · SiliconFlow · Snowflake Cortex AI · Straitly · Synap by Linkrra · Tinker · Together AI · Upstage · Vora Compute · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
+01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · Featherless · Fireworks · Google AI Studio · Google Cloud Vertex AI · Groq · Hetzner Inference API · Hugging Face Inference Providers · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Kunavo · Lambda · Meta AI · MiniMax · Mistral AI · Modal · Moonshot AI · Nebius · NLP Cloud · Novita · NVIDIA NIM · OakLM · OpenAI · OpenCode Go · OpenRouter · OVHcloud AI Endpoints · Perplexity · RainDragon · Reka AI · Replicate · Runcrate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · Sidehop · SiliconFlow · Snowflake Cortex AI · Straitly · Synap by Linkrra · Tinker · Together AI · Upstage · Vora Compute · Wafer · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
 
 ## Structure
 
@@ -302,12 +302,12 @@ python3 validate_registry.py
 python3 -m unittest discover -v
 ```
 
-For the December 24 snapshot, the validator checks **743 files**. This includes 268 model records, 63 provider records, 411 mappings, and one [extended pricing example](mappings/.example-extended-pricing.yaml). The mapping count excludes this example.
+For v1.29.0, the validator checks **772 files**. This includes 268 model records, 65 provider records, 438 mappings, and one [extended pricing example](mappings/.example-extended-pricing.yaml). The mapping count excludes this example.
 
 ```text
 ✅ **Validation Passed**
 
-Validated 743 files successfully.
+Validated 772 files successfully.
 ```
 
 If validation fails, the report identifies the file, field, and rejected value. For example, a `context_window` of `-1000` violates the minimum of 1. Correct the YAML and run the validator again.
