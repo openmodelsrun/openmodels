@@ -1,0 +1,17 @@
+# Prices: https://www.wafer.ai/pricing.json (public, no login; checked 2026-12-23).
+# Model id and context window: https://pass.wafer.ai/v1/models (public, no login; checked 2026-12-23).
+model_id: deepseek-v4-1-flash-1214
+provider_id: wafer
+provider_model_name: DeepSeek-V4.1-Flash-1214
+pricing:
+  input_per_million: 0.066
+  output_per_million: 0.5
+  cache_read_per_million: 0.0065
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 1048576
+available_regions: []
+created_at: "2026-12-23T00:00:00.000Z"
+updated_at: "2026-12-23T00:00:00.000Z"
