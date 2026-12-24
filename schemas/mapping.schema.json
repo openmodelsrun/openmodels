@@ -138,6 +138,13 @@
           "enum": ["partner", "provider_with_partner_fallback"],
           "description": "A partner normally serves requests, or the provider normally serves them and a partner takes over at the same base price when capacity runs out."
         },
+        "partner_name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^(?!.*[\\u0000-\\u001f\\u007f])\\S(?:.*\\S)?$",
+          "description": "Published name of the partner that normally serves this route. Omit when unnamed."
+        },
         "text_only": {
           "type": "boolean",
           "const": true,
@@ -168,6 +175,10 @@
         }
       },
       "dependencies": {
+        "partner_name": {
+          "required": ["routing"],
+          "properties": { "routing": { "const": "partner" } }
+        },
         "provider_cache_read_per_million": {
           "required": ["routing"],
           "properties": { "routing": { "const": "provider_with_partner_fallback" } }

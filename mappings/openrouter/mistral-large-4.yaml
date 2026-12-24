@@ -1,5 +1,5 @@
 # Source checked 2026-11-24: https://openrouter.ai/api/v1/models
-# OpenRouter lists 1,048,576 context and up to 262,144 output tokens.
+# Output limit: https://openrouter.ai/api/v1/models/mistralai/mistral-large-4-0/endpoints (checked 2026-12-24).
 model_id: "mistral-large-4"
 provider_id: "openrouter"
 provider_model_name: "mistralai/mistral-large-4-0"
@@ -9,10 +9,11 @@ pricing:
   currency: "USD"
   cache_read_per_million: 0.07
 context_window_override: 1048576
+maximum_output_tokens: 262144
 available_regions:
   - us-east-1
 rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 created_at: "2026-10-06T00:00:00.000Z"
-updated_at: "2026-11-24T00:00:00.000Z"
+updated_at: "2026-12-24T09:36:38.000Z"

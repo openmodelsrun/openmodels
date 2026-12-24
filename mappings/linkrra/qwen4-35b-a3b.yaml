@@ -2,7 +2,7 @@
 # Route: Linkrra-operated GPUs; if no node is free, a zero-data-retention partner serves it at the same input/output price.
 # No cache_read_per_million here: the cached-input rate applies only on Linkrra nodes, not on the partner route,
 # so it is stated in providers/linkrra.yaml instead (a mapping-level rate would understate partner-route cost).
-# Tools and tool_choice none/auto are advertised. The feed's max_completion_tokens is 32,768.
+# Tools and tool_choice none/auto are advertised. Output limit checked 2026-12-24 in top_provider.max_completion_tokens.
 model_id: qwen4-35b-a3b
 provider_id: linkrra
 provider_model_name: qwen/qwen4-35b-a3b
@@ -20,7 +20,8 @@ rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 context_window_override: 32768
+maximum_output_tokens: 32768
 available_regions:
   - global
 created_at: "2026-12-08T00:00:00.000Z"
-updated_at: "2026-12-24T08:04:44.000Z"
+updated_at: "2026-12-24T09:36:38.000Z"
