@@ -167,6 +167,24 @@
           "minimum": 0,
           "description": "Cache read price in the mapping currency on provider hardware only. The partner receives no cache discount."
         },
+        "extra_input_tokens_per_request": {
+          "type": "object",
+          "description": "Provider-added tokens billed once per request at the regular input rate, regardless of prompt caching. Omit when unpublished or no longer charged.",
+          "additionalProperties": false,
+          "required": ["mode", "tokens"],
+          "properties": {
+            "mode": {
+              "type": "string",
+              "enum": ["estimate", "up_to"],
+              "description": "Use estimate for a single per-request estimate or up_to for a range from zero to the stated amount."
+            },
+            "tokens": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10000000
+            }
+          }
+        },
         "source_url": {
           "type": "string",
           "format": "uri",

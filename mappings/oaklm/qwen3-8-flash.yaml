@@ -1,12 +1,14 @@
 # Source: https://oaklm.com/models/qwen3.8-flash (checked 2026-12-24).
 # Output limit: https://oaklm.com/terms (checked 2026-12-24).
-# This route can add up to about 2,000 input tokens of its own to a request, billed as input. It answers
-# without thinking unless the request sets reasoning_effort (same page).
+# This route answers without thinking unless the request sets reasoning_effort (same page).
 model_id: qwen3-8-flash
 provider_id: oaklm
 provider_model_name: qwen3.8-flash
 route_restrictions:
   text_only: true
+  extra_input_tokens_per_request:
+    mode: up_to
+    tokens: 2000
   source_url: https://oaklm.com/models/qwen3.8-flash
   checked_at: "2026-12-24"
 pricing:
@@ -21,4 +23,4 @@ context_window_override: 1000000
 maximum_output_tokens: 8192
 available_regions: []
 created_at: "2026-12-24T00:00:00.000Z"
-updated_at: "2026-12-24T00:00:00.000Z"
+updated_at: "2026-12-24T13:59:00.000Z"

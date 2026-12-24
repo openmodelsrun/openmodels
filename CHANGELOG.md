@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- [Additional billed input](README.md#additional-billed-input) per request for individual routes. OakLM declares a single estimate for Nemotron 3 Super 120B and an upper bound for Qwen 3.8 Flash.
+
 ## [1.29.0] - 2026-12-24
 
 The registry now contains **268 models, 65 providers, and 438 mappings**. Compared with v1.28.0, that is 15 more models, five more providers, and 58 more mappings.
