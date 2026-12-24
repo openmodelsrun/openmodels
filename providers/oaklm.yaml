@@ -11,6 +11,8 @@ description: >-
   prompts or replies. The model providers it uses may keep content under their own policies. See
   the OakLM Privacy Policy at https://oaklm.com/privacy. DeepSeek V4.1 Flash 1214,
   GLM-5.3 and Nemotron 3 Super 120B on OakLM support up to 8,192 output tokens per reply.
+  For each request to Nemotron 3 Super 120B, OakLM adds about 2,000 input tokens and bills them
+  at the input rate.
 api_base_url: https://api.oaklm.com/v1
 auth_type: bearer
 regions: []
