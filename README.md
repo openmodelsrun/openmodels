@@ -254,6 +254,17 @@ Include a public HTTPS source, the quoted verification date and at least one doc
 - For a route with its own endpoint, declare the exact HTTPS base URL in the provider’s `additional_api_base_urls` and select it with `route_restrictions.api_base_url`. See [GLM-5.4 on Mistral](mappings/mistral/glm-5-4.yaml). Other routes inherit the provider default. Access regions alone do not select an endpoint.
 - Use `tool_calling: not_advertised` for an unlisted capability and `unsupported` for an explicit exclusion. Both exclude the route from searches requiring tools. Remove the restriction when the provider advertises support.
 
+#### Additional billed input
+
+Use `route_restrictions.extra_input_tokens_per_request` when a provider adds its own tokens and bills them at the regular input rate. Cite the public source and verification date in the same block. Enter a positive integer up to 10,000,000 in `tokens`. Choose the mode that matches the provider's wording.
+
+| Mode | Example | Cost estimate |
+| --- | --- | --- |
+| `estimate` | [Nemotron 3 Super 120B on OakLM](mappings/oaklm/nemotron-3-super-120b.yaml) | Add about 2,000 tokens per request. |
+| `up_to` | [Qwen 3.8 Flash on OakLM](mappings/oaklm/qwen3-8-flash.yaml) | Show a range from 0 to about 2,000 extra tokens per request. |
+
+The calculator applies `pricing.input_per_million` to these tokens even when the entire prompt is cached. Budget searches use the upper estimate. Omit the field to remove the adjustment on the next import. Leave the per-million rates unchanged when only the token count changes.
+
 ### Extensible Pricing Model
 
 For subscription services such as [OpenCode Go](providers/opencode-go.yaml), [Vora Compute](providers/vora.yaml) and [Featherless](providers/featherless.yaml), zero input and output rates denote usage included in the plan, not free API access. Document the subscription in the provider record.

@@ -1,11 +1,13 @@
 # Source: https://oaklm.com/models/nemotron-3-super-120b (checked 2026-12-24).
 # Output limit: https://oaklm.com/terms (checked 2026-12-24).
-# This route adds about 2,000 input tokens of its own to every request, billed as input (same page).
 model_id: nemotron-3-super-120b
 provider_id: oaklm
 provider_model_name: nemotron-3-super-120b
 route_restrictions:
   text_only: true
+  extra_input_tokens_per_request:
+    mode: estimate
+    tokens: 2000
   source_url: https://oaklm.com/models/nemotron-3-super-120b
   checked_at: "2026-12-24"
 pricing:
@@ -20,4 +22,4 @@ context_window_override: 262144
 maximum_output_tokens: 8192
 available_regions: []
 created_at: "2026-12-24T00:00:00.000Z"
-updated_at: "2026-12-24T00:00:00.000Z"
+updated_at: "2026-12-24T13:59:00.000Z"

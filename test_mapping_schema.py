@@ -70,6 +70,24 @@ class RouteRestrictionsTest(unittest.TestCase):
             with self.subTest(facts=facts):
                 self.assertTrue(self.valid({**self.proof, **facts}))
 
+    def test_extra_input_tokens_require_a_mode_count_and_evidence(self):
+        def valid(charge, proof):
+            return self.valid({**proof, "extra_input_tokens_per_request": charge})
+
+        for mode in ("estimate", "up_to"):
+            for tokens in (1, 2000, 10_000_000):
+                charge = {"mode": mode, "tokens": tokens}
+                self.assertTrue(valid(charge, self.proof))
+                self.assertFalse(valid(charge, {}))
+        for charge in (
+            None, 2000, {}, {"tokens": 2000}, {"mode": "up_to"},
+            {"mode": "unknown", "tokens": 2000},
+            {"mode": "estimate", "tokens": 2000, "cached": True},
+            *({"mode": "up_to", "tokens": n} for n in (0, -1, 1.5, True, "2000", None, 10_000_001)),
+        ):
+            with self.subTest(charge=charge):
+                self.assertFalse(valid(charge, self.proof))
+
     def test_incomplete_unverified_and_contradictory_facts(self):
         for limits in (
             {}, self.proof, {"routing": "partner"}, {"text_only": True, "checked_at": "2026-12-24"},
