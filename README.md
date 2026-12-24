@@ -115,7 +115,7 @@ openmodels/
 ├── check_hugging_face_routes.py  # Check provider routes against the public router
 ├── check_pricing_freshness.py    # Flag mappings due for review
 ├── test_hugging_face_routes.py   # Tests for provider and pricing checks
-├── test_mapping_schema.py        # Tests for output token limits
+├── test_mapping_schema.py        # Tests for mapping limits and route restrictions
 └── requirements.txt              # Python dependencies
 ```
 
@@ -231,6 +231,26 @@ The [mapping schema](schemas/mapping.schema.json) requires `model_id`, `provider
 - Use `maximum_output_tokens` for the provider's published per-response limit. Cite the source and enter a positive integer up to 10,000,000. Omit the field or set it to `null` when unknown.
 - Both `requests_per_minute` and `tokens_per_minute` are required under `rate_limits`. Use positive integers or `null` for unpublished or account-specific limits.
 - List only regions covered by the provider's `regions`. Use `available_regions: []` when the deployment regions for this model are unpublished.
+
+#### Route restrictions
+
+Use the optional `route_restrictions` block for facts about a specific provider and API model ID. For example, [Synap by Linkrra](mappings/linkrra/deepseek-v4-1-flash-1214.yaml) lists the following [route](https://synap402.com/v1/models).
+
+```yaml
+route_restrictions:
+  routing: partner
+  text_only: true
+  tool_calling: not_advertised
+  source_url: https://synap402.com/v1/models
+  checked_at: "2026-12-24"
+```
+
+Include a public HTTPS source, the quoted verification date and at least one documented fact. Omit unknown facts. On the next registry import, the block replaces the previous declaration in full. Remove it or set it to `null` to clear all restrictions. Recheck the evidence when the API ID changes.
+
+- `partner` means a partner normally serves requests. Use `provider_with_partner_fallback` when a partner handles capacity overflow at the same base price.
+- For that fallback, put a provider-only cached input price in `provider_cache_read_per_million` in the mapping currency. Reserve `pricing.cache_read_per_million` for rates that also apply on the partner route.
+- Set `text_only: true` only if both input and output are text only.
+- Use `tool_calling: not_advertised` for an unlisted capability and `unsupported` for an explicit exclusion. Both exclude the route from searches requiring tools. Remove the restriction when the provider advertises support.
 
 ### Extensible Pricing Model
 

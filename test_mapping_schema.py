@@ -23,3 +23,41 @@ class MappingOutputLimitTest(unittest.TestCase):
         for limit in (0, -1, 1.5, "8192", True, 10_000_001):
             with self.subTest(limit=limit):
                 self.assertFalse(self.validator.is_valid({**self.mapping, "maximum_output_tokens": limit}))
+
+
+class RouteRestrictionsTest(unittest.TestCase):
+    def setUp(self):
+        root = Path(__file__).resolve().parent
+        self.validator = RegistryValidator(root).mapping_validator
+        self.mapping = yaml.safe_load((root / "mappings/linkrra/deepseek-v4-1-flash-1214.yaml").read_text())
+        self.proof = {"source_url": "https://example.org/models", "checked_at": "2026-12-24"}
+
+    def valid(self, facts):
+        return self.validator.is_valid({**self.mapping, "route_restrictions": facts})
+
+    def test_partial_declarations_and_removal(self):
+        self.validator.validate(self.mapping)
+        self.assertTrue(self.valid(None))
+        for facts in (
+            {"routing": "partner"}, {"text_only": True},
+            {"tool_calling": "not_advertised"}, {"tool_calling": "unsupported"},
+            {"routing": "provider_with_partner_fallback", "provider_cache_read_per_million": 0},
+        ):
+            with self.subTest(facts=facts):
+                self.assertTrue(self.valid({**self.proof, **facts}))
+
+    def test_incomplete_unverified_and_contradictory_facts(self):
+        for limits in (
+            {}, self.proof, {"routing": "partner"}, {"text_only": True, "checked_at": "2026-12-24"},
+            {**self.proof, "text_only": False}, {**self.proof, "text_only": "true"},
+            {**self.proof, "routing": "unknown"}, {**self.proof, "tool_calling": False},
+            {**self.proof, "tools": "not_advertised"},
+            {**self.proof, "provider_cache_read_per_million": 1},
+            {**self.proof, "routing": "partner", "provider_cache_read_per_million": 1},
+            {**self.proof, "routing": "provider_with_partner_fallback", "provider_cache_read_per_million": -1},
+            {**self.proof, "text_only": True, "checked_at": "2026-02-30"},
+            *({**self.proof, "routing": "partner", "source_url": url}
+              for url in ["http://example.org", "javascript:alert(1)", "https://", "https://user@example.org"]),
+        ):
+            with self.subTest(limits=limits):
+                self.assertFalse(self.valid(limits))

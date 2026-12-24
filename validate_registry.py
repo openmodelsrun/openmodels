@@ -12,7 +12,7 @@ import yaml
 from pathlib import Path
 from typing import List, Dict, Any, Optional
 from dataclasses import dataclass, field
-from jsonschema import validate, ValidationError as JsonSchemaValidationError, Draft7Validator
+from jsonschema import validate, ValidationError as JsonSchemaValidationError, Draft7Validator, FormatChecker
 
 
 @dataclass
@@ -64,7 +64,7 @@ class RegistryValidator:
         # Create validators
         self.model_validator = Draft7Validator(self.model_schema)
         self.provider_validator = Draft7Validator(self.provider_schema)
-        self.mapping_validator = Draft7Validator(self.mapping_schema)
+        self.mapping_validator = Draft7Validator(self.mapping_schema, format_checker=FormatChecker(["date"]))
     
     def _load_schema(self, schema_filename: str) -> Dict[str, Any]:
         """Load a JSON schema from file"""
