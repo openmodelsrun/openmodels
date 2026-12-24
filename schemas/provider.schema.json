@@ -42,6 +42,17 @@
       "minLength": 8,
       "maxLength": 500
     },
+    "additional_api_base_urls": {
+      "type": "array",
+      "description": "Approved HTTPS base URLs for individual routes. The provider default remains api_base_url.",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://[a-z0-9-]+(?:\\.[a-z0-9-]+)+(?:/[a-zA-Z0-9._~-]+)*$",
+        "maxLength": 500
+      }
+    },
     "auth_type": {
       "type": "string",
       "description": "Authentication method required by the provider's API",

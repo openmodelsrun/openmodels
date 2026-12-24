@@ -251,6 +251,7 @@ Include a public HTTPS source, the quoted verification date and at least one doc
 - With `routing: partner`, include `partner_name` if the public source identifies the serving partner, as in [Dolphin on Linkrra](mappings/linkrra/dolphin-mistral-24b-venice-edition.yaml). Otherwise omit the name.
 - For that fallback, put a provider-only cached input price in `provider_cache_read_per_million` in the mapping currency. Reserve `pricing.cache_read_per_million` for rates that also apply on the partner route.
 - Set `text_only: true` only if both input and output are text only.
+- For a route with its own endpoint, declare the exact HTTPS base URL in the provider’s `additional_api_base_urls` and select it with `route_restrictions.api_base_url`. See [GLM-5.4 on Mistral](mappings/mistral/glm-5-4.yaml). Other routes inherit the provider default. Access regions alone do not select an endpoint.
 - Use `tool_calling: not_advertised` for an unlisted capability and `unsupported` for an explicit exclusion. Both exclude the route from searches requiring tools. Remove the restriction when the provider advertises support.
 
 ### Extensible Pricing Model

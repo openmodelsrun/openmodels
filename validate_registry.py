@@ -262,6 +262,7 @@ class RegistryValidator:
         # Collect all valid provider IDs and their declared regions
         provider_ids = set()
         provider_regions = {}
+        provider_endpoints = {}
         providers_dir = self.registry_path / 'providers'
         if providers_dir.exists():
             for yaml_file in providers_dir.glob('*.yaml'):
@@ -272,6 +273,7 @@ class RegistryValidator:
                             provider_id = data['id']
                             provider_ids.add(provider_id)
                             provider_regions[provider_id] = set(data.get('regions', []))
+                            provider_endpoints[provider_id] = set(data.get('additional_api_base_urls', []))
                 except Exception as e:
                     print(f"Error reading {yaml_file}: {e}")
         
@@ -294,7 +296,14 @@ class RegistryValidator:
                                 provider_id = data['provider_id']
                                 if provider_id not in provider_ids:
                                     errors.append(f"Mapping {yaml_file} references non-existent provider_id: {provider_id}")
-                                elif 'available_regions' in data:
+                                    continue
+                                route = data.get('route_restrictions')
+                                endpoint = route.get('api_base_url') if isinstance(route, dict) else None
+                                if isinstance(endpoint, str) and endpoint not in provider_endpoints[provider_id]:
+                                    errors.append(
+                                        f"Mapping {yaml_file} uses an API base URL not declared by provider {provider_id}"
+                                    )
+                                if 'available_regions' in data:
                                     available_regions = set(data['available_regions'])
                                     invalid_regions = available_regions - provider_regions[provider_id]
                                     if invalid_regions and 'global' not in provider_regions[provider_id]:
