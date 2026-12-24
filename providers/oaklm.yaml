@@ -1,4 +1,4 @@
-# Sources checked 2026-12-23:
+# Sources checked 2026-12-24:
 # https://oaklm.com/docs (address, key and request formats)
 # https://oaklm.com/models (prices)
 # https://oaklm.com/privacy (data handling)
@@ -9,11 +9,11 @@ description: >-
   and writing. Accepts OpenAI Chat Completions and Responses at https://api.oaklm.com/v1 and
   Anthropic Messages at https://api.oaklm.com. Prepaid credit or 30-day plans. OakLM does not store
   prompts or replies. The model providers it uses may keep content under their own policies. See
-  the OakLM Privacy Policy at https://oaklm.com/privacy. DeepSeek V4.1 Flash 1214 on OakLM
-  supports up to 8,192 output tokens per reply.
+  the OakLM Privacy Policy at https://oaklm.com/privacy. DeepSeek V4.1 Flash 1214 and
+  GLM-5.3 on OakLM support up to 8,192 output tokens per reply.
 api_base_url: https://api.oaklm.com/v1
 auth_type: bearer
 regions: []
 compatibility: openai
 created_at: "2026-12-23T00:00:00.000Z"
-updated_at: "2026-12-23T00:00:00.000Z"
+updated_at: "2026-12-24T00:00:00.000Z"
