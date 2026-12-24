@@ -5,10 +5,11 @@ description: >-
   tool calling and JSON schema output. Prices are per million tokens in USD.
   Prices, context limits and tool support are published in the public model feed at https://api.sidehop.com/v1/models.
   Docs: https://sidehop.com/docs/. Pricing: https://sidehop.com/pricing/.
+  Privacy Policy: https://sidehop.com/privacy/.
 api_base_url: https://api.sidehop.com/v1
 auth_type: bearer
 # Deployment regions are not published.
 regions: []
 compatibility: openai
 created_at: "2026-12-21T00:00:00.000Z"
-updated_at: "2026-12-21T00:00:00.000Z"
+updated_at: "2026-12-24T00:00:00.000Z"

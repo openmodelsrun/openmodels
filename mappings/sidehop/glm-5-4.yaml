@@ -1,10 +1,10 @@
-# Source: https://api.sidehop.com/v1/models (public, no login; checked 2026-12-21).
+# Source: https://api.sidehop.com/v1/models (public, no login; checked 2026-12-24).
 model_id: glm-5-4
 provider_id: sidehop
 provider_model_name: glm-5.4
 pricing:
-  input_per_million: 0.5
-  output_per_million: 1.6
+  input_per_million: 0.69
+  output_per_million: 2.14
   currency: USD
 rate_limits:
   requests_per_minute: null
@@ -12,4 +12,4 @@ rate_limits:
 context_window_override: null
 available_regions: []
 created_at: "2026-12-21T00:00:00.000Z"
-updated_at: "2026-12-21T00:00:00.000Z"
+updated_at: "2026-12-24T00:00:00.000Z"
