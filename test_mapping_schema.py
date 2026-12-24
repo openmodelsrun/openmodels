@@ -1,4 +1,5 @@
 import unittest
+from tempfile import TemporaryDirectory
 from pathlib import Path
 
 import yaml
@@ -34,6 +35,28 @@ class RouteRestrictionsTest(unittest.TestCase):
 
     def valid(self, facts):
         return self.validator.is_valid({**self.mapping, "route_restrictions": facts})
+
+    def test_route_endpoint_must_be_approved_by_its_provider(self):
+        endpoint = "https://api.eu.example.org/v1"
+        facts = {**self.proof, "api_base_url": endpoint}
+        self.assertTrue(self.valid(facts))
+        for bad in ("http://api.example.org", "https://key@example.org", endpoint + "?x=1", endpoint + " \n"):
+            self.assertFalse(self.valid({**facts, "api_base_url": bad}))
+        with TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            for folder in ("providers", "models", "mappings"):
+                (base / folder).mkdir()
+            (base / "models/m.yaml").write_text("id: m\n")
+            (base / "providers/p.yaml").write_text(yaml.safe_dump({"id": "p", "additional_api_base_urls": [endpoint]}))
+            validator = RegistryValidator(Path(__file__).resolve().parent)
+            validator.registry_path = base
+            path = base / "mappings/m.yaml"
+            mapping = {"provider_id": "p", "model_id": "m", "route_restrictions": facts}
+            path.write_text(yaml.safe_dump(mapping))
+            self.assertEqual(validator.check_referential_integrity(), [])
+            facts["api_base_url"] = "https://unlisted.example.org/v1"
+            path.write_text(yaml.safe_dump(mapping))
+            self.assertIn("not declared by provider p", validator.check_referential_integrity()[0])
 
     def test_partial_declarations_and_removal(self):
         self.validator.validate(self.mapping)

@@ -138,6 +138,13 @@
           "enum": ["partner", "provider_with_partner_fallback"],
           "description": "A partner normally serves requests, or the provider normally serves them and a partner takes over at the same base price when capacity runs out."
         },
+        "api_base_url": {
+          "type": "string",
+          "description": "HTTPS endpoint specific to this mapping. Must appear in the provider's additional_api_base_urls.",
+          "format": "uri",
+          "pattern": "^https://[a-z0-9-]+(?:\\.[a-z0-9-]+)+(?:/[a-zA-Z0-9._~-]+)*$",
+          "maxLength": 500
+        },
         "partner_name": {
           "type": "string",
           "minLength": 1,
