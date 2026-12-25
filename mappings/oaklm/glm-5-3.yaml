@@ -1,4 +1,4 @@
-# Source: https://oaklm.com/models/glm-5.3 (checked 2026-12-24).
+# Source: https://oaklm.com/models/glm-5.3 (checked 2026-12-25).
 # Output limit: https://oaklm.com/terms (checked 2026-12-24).
 model_id: glm-5-3
 provider_id: oaklm
@@ -6,10 +6,10 @@ provider_model_name: glm-5.3
 route_restrictions:
   text_only: true
   source_url: https://oaklm.com/models/glm-5.3
-  checked_at: "2026-12-24"
+  checked_at: "2026-12-25"
 pricing:
   input_per_million: 0.065
-  output_per_million: 0.55
+  output_per_million: 0.47
   cache_read_per_million: 0.015
   currency: USD
 rate_limits:
@@ -19,4 +19,4 @@ context_window_override: 1000000
 maximum_output_tokens: 8192
 available_regions: []
 created_at: "2026-12-24T00:00:00.000Z"
-updated_at: "2026-12-24T09:16:22.000Z"
+updated_at: "2026-12-25T12:20:02.000Z"
