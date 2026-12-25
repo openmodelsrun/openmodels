@@ -1,0 +1,26 @@
+# Source: https://oaklm.com/models/oak-flash (checked 2026-12-25).
+# Output limit: https://oaklm.com/terms (checked 2026-12-25).
+# OakLM sells gpt-oss-20b under the name Oak Flash (same page).
+model_id: gpt-oss-20b
+provider_id: oaklm
+provider_model_name: oak-flash
+route_restrictions:
+  text_only: true
+  extra_input_tokens_per_request:
+    mode: estimate
+    tokens: 2000
+  source_url: https://oaklm.com/models/oak-flash
+  checked_at: "2026-12-25"
+pricing:
+  input_per_million: 0.008
+  output_per_million: 0.04
+  cache_read_per_million: 0.003
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 131072
+maximum_output_tokens: 8192
+available_regions: []
+created_at: "2026-12-25T00:00:00.000Z"
+updated_at: "2026-12-25T15:50:00.000Z"
