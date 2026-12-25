@@ -1,0 +1,16 @@
+# Source: https://api.trustedrouter.com/v1/models/google/gemini-4-neon/endpoints (checked 2026-12-25).
+model_id: gemini-4-neon
+provider_id: trustedrouter
+provider_model_name: google/gemini-4-neon
+pricing:
+  input_per_million: 3.165
+  output_per_million: 15.825
+  currency: USD
+  cache_read_per_million: 0.15825
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+available_regions: []
+created_at: "2026-12-25T00:00:00.000Z"
+updated_at: "2026-12-25T00:00:00.000Z"

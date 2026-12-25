@@ -1,0 +1,16 @@
+# Source: https://api.trustedrouter.com/v1/models/mistralai/mistral-5-flash/endpoints (checked 2026-12-25).
+model_id: mistral-5-flash
+provider_id: trustedrouter
+provider_model_name: mistralai/mistral-5-flash
+pricing:
+  input_per_million: 0.22155
+  output_per_million: 0.633
+  currency: USD
+  cache_read_per_million: 0.026375
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+available_regions: []
+created_at: "2026-12-25T00:00:00.000Z"
+updated_at: "2026-12-25T00:00:00.000Z"

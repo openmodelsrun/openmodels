@@ -1,0 +1,16 @@
+# Source: https://api.trustedrouter.com/v1/models/anthropic/claude-opus-5.6/endpoints (checked 2026-12-25).
+model_id: claude-opus-5-6
+provider_id: trustedrouter
+provider_model_name: anthropic/claude-opus-5.6
+pricing:
+  input_per_million: 4.22
+  output_per_million: 21.1
+  currency: USD
+  cache_read_per_million: 0.211
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+available_regions: []
+created_at: "2026-12-25T00:00:00.000Z"
+updated_at: "2026-12-25T00:00:00.000Z"

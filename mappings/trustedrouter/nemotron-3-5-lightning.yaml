@@ -1,0 +1,18 @@
+# Source: https://api.trustedrouter.com/v1/models/nvidia/nemotron-3.5-lightning/endpoints (checked 2026-12-25).
+# Rates are for the cheapest prepaid route by input plus output price (IO Intelligence).
+# Other upstream routes have their own rates. Each request is charged at the rates of the route that serves it.
+model_id: nemotron-3-5-lightning
+provider_id: trustedrouter
+provider_model_name: nvidia/nemotron-3.5-lightning
+pricing:
+  input_per_million: 0.043255
+  output_per_million: 0.151076
+  currency: USD
+  cache_read_per_million: 0.021628
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+available_regions: []
+created_at: "2026-12-25T00:00:00.000Z"
+updated_at: "2026-12-25T00:00:00.000Z"
