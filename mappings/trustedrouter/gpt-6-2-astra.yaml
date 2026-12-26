@@ -1,4 +1,4 @@
-# Source: https://api.trustedrouter.com/v1/models/openai/gpt-6.2-astra/endpoints (checked 2026-12-25).
+# Source: https://api.trustedrouter.com/v1/models/openai/gpt-6.2-astra/endpoints (checked 2026-12-26).
 # Rates apply to prompts up to 272,000 tokens; longer prompts cost more.
 model_id: gpt-6-2-astra
 provider_id: trustedrouter
@@ -12,6 +12,7 @@ rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 context_window_override: null
+maximum_output_tokens: 128000
 available_regions: []
 created_at: "2026-12-25T00:00:00.000Z"
-updated_at: "2026-12-25T00:00:00.000Z"
+updated_at: "2026-12-26T00:00:00.000Z"

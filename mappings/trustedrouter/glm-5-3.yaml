@@ -1,6 +1,7 @@
-# Source: https://api.trustedrouter.com/v1/models/z-ai/glm-5.3/endpoints (checked 2026-12-25).
+# Source: https://api.trustedrouter.com/v1/models/z-ai/glm-5.3/endpoints (checked 2026-12-26).
 # Rates are for the cheapest prepaid route by input plus output price (Wafer).
 # Other upstream routes have their own rates. Each request is charged at the rates of the route that serves it.
+# Output limit: left empty. The only figure for the Wafer route, 943718, is 90% of the context window and not confirmed as a published cap.
 model_id: glm-5-3
 provider_id: trustedrouter
 provider_model_name: z-ai/glm-5.3
@@ -13,6 +14,7 @@ rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 context_window_override: 1048576
+maximum_output_tokens: null
 available_regions: []
 created_at: "2026-12-25T00:00:00.000Z"
-updated_at: "2026-12-25T00:00:00.000Z"
+updated_at: "2026-12-26T00:00:00.000Z"

@@ -1,6 +1,7 @@
-# Source: https://api.trustedrouter.com/v1/models/tencent/hy4/endpoints (checked 2026-12-25).
+# Source: https://api.trustedrouter.com/v1/models/tencent/hy4/endpoints (checked 2026-12-26).
 # Rates are for the cheapest prepaid route by input plus output price (Novita AI).
 # Other upstream routes have their own rates. Each request is charged at the rates of the route that serves it.
+# Output limit: Novita AI's own limit in TrustedRouter's route catalog. The model feed lists 65536 for the model as a whole.
 model_id: hy4
 provider_id: trustedrouter
 provider_model_name: tencent/hy4
@@ -13,6 +14,7 @@ rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 context_window_override: 1000000
+maximum_output_tokens: 64000
 available_regions: []
 created_at: "2026-12-25T00:00:00.000Z"
-updated_at: "2026-12-25T00:00:00.000Z"
+updated_at: "2026-12-26T00:00:00.000Z"

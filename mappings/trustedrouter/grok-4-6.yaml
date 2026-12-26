@@ -1,5 +1,6 @@
-# Source: https://api.trustedrouter.com/v1/models/x-ai/grok-4.6/endpoints (checked 2026-12-25).
+# Source: https://api.trustedrouter.com/v1/models/x-ai/grok-4.6/endpoints (checked 2026-12-26).
 # Rates apply to prompts up to 199,999 tokens; longer prompts cost more.
+# Output limit: left empty. The only figure for the xAI Grok route, 450000, is 90% of the context window and not confirmed as a published cap.
 model_id: grok-4-6
 provider_id: trustedrouter
 provider_model_name: x-ai/grok-4.6
@@ -12,6 +13,7 @@ rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 context_window_override: null
+maximum_output_tokens: null
 available_regions: []
 created_at: "2026-12-25T00:00:00.000Z"
-updated_at: "2026-12-25T00:00:00.000Z"
+updated_at: "2026-12-26T00:00:00.000Z"

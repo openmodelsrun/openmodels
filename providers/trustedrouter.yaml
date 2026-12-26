@@ -1,11 +1,14 @@
 # Sources: https://trustedrouter.com/docs?utm_source=openmodels, https://trustedrouter.com/pricing?utm_source=openmodels,
-# https://trustedrouter.com/terms?utm_source=openmodels and https://api.trustedrouter.com/v1/models (checked 2026-12-25).
+# https://trustedrouter.com/terms?utm_source=openmodels and https://api.trustedrouter.com/v1/models (checked 2026-12-26).
 id: trustedrouter
 name: TrustedRouter
 description: >-
   OpenAI-compatible API gateway operated by Lore Hex Corp, with one key for models from labs including Anthropic, OpenAI, Google, xAI and DeepSeek.
   Inference requests pass through an attested confidential-computing gateway: https://trustedrouter.com/trust?utm_source=openmodels.
   Billing is per token from prepaid credits, with no subscription. Listed prices include the 5.5% markup over the upstream provider's price.
+  Listed prices are reference rates for a single prepaid route, chosen by the lowest combined input and output price.
+  The actual charge depends on the route that serves the request, and longer prompts can cost more where price tiers apply.
+  Gateway attestation does not guarantee zero retention by the upstream model provider: upstream processing and retention depend on the selected route and that provider's terms.
   Privacy Policy: https://trustedrouter.com/privacy?utm_source=openmodels.
 api_base_url: https://api.trustedrouter.com/v1
 auth_type: bearer
@@ -13,4 +16,4 @@ auth_type: bearer
 regions: []
 compatibility: openai
 created_at: "2026-12-25T00:00:00.000Z"
-updated_at: "2026-12-25T00:00:00.000Z"
+updated_at: "2026-12-26T00:00:00.000Z"
