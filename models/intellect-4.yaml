@@ -1,0 +1,35 @@
+# Sources checked 2026-12-26:
+# https://www.primeintellect.ai/blog/intellect-4
+# https://huggingface.co/PrimeIntellect/INTELLECT-4
+# https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/main/config.json
+id: intellect-4
+name: INTELLECT-4
+description: >-
+  Prime Intellect trained this mixture-of-experts model on DeepSeek-V4-Flash-Base
+  for long-running agent tasks. With Prime Agent, it writes Python in a
+  persistent session, calls tools, and delegates subtasks to other agents.
+  It activates 13B of its 284B parameters per token and supports a
+  1,048,576-token context. The weights are available under the MIT license.
+capabilities:
+  - chat
+  - completion
+  - function-calling
+  - code-generation
+  - reasoning
+modalities:
+  - text
+  - code
+context_window: 1048576
+licensing: mit
+openness_status: open_weights
+license_url: https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/main/LICENSE
+weights_url: https://huggingface.co/PrimeIntellect/INTELLECT-4
+weights_available: true
+local_deployment_support: true
+parameter_count: 284000000000
+active_parameter_count: 13000000000
+country: us
+release_date: "2026-12-18"
+lifecycle_status: active
+created_at: "2026-12-18T00:00:00.000Z"
+updated_at: "2026-12-26T00:00:00.000Z"
