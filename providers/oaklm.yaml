@@ -1,8 +1,7 @@
-# Sources checked 2026-12-25:
+# Sources checked 2026-12-27:
 # https://oaklm.com/docs (address, key and request formats)
 # https://oaklm.com/models (model IDs and prices)
 # https://oaklm.com/terms (output limit and payment options)
-# https://oaklm.com/models/oak-flash (GPT-OSS 20B alias and extra input)
 # https://oaklm.com/models/nemotron-3-super-120b (extra input)
 # https://oaklm.com/models/mimo-v2.6-flash (extra input)
 # https://oaklm.com/models/glm-5.3-flash (extra input and reasoning)
@@ -12,12 +11,11 @@ id: oaklm
 name: OakLM
 description: >-
   OakLM provides text-only access to DeepSeek V4.1 Flash 1214, GLM-5.3, GLM-5.3-Flash,
-  MiMo-V2.6-Flash, Nemotron 3 Super 120B, Qwen 3.8 Flash and GPT-OSS 20B.
-  To use GPT-OSS 20B, select Oak Flash (model ID oak-flash).
-  Each reply is limited to 8,192 tokens, including reasoning.
-  GLM-5.3-Flash and Qwen 3.8 Flash have reasoning off by default. Set reasoning_effort to high to enable it.
-  OakLM bills extra tokens at the regular input rate on each request.
-  Nemotron 3 Super 120B and Oak Flash add about 2,000 input tokens.
+  MiMo-V2.6-Pro, MiMo-V2.6-Flash, Nemotron 3 Super 120B, Qwen 3.8 Max and Qwen 3.8 Flash.
+  Each reply is limited to 8,192 or 16,384 tokens, depending on the model, including reasoning.
+  GLM-5.3-Flash, MiMo-V2.6-Pro and Qwen 3.8 Flash have reasoning off by default. Set reasoning_effort to enable it.
+  On some models OakLM bills extra tokens at the regular input rate on each request.
+  Nemotron 3 Super 120B adds about 2,000 input tokens.
   GLM-5.3-Flash, MiMo-V2.6-Flash and Qwen 3.8 Flash can add up to about 2,000.
   Use https://api.oaklm.com/v1 for OpenAI Chat Completions and Responses,
   or https://api.oaklm.com for Anthropic Messages. OakLM offers prepaid credit and 30-day plans.
@@ -28,4 +26,4 @@ auth_type: bearer
 regions: []
 compatibility: openai
 created_at: "2026-12-23T00:00:00.000Z"
-updated_at: "2026-12-25T16:41:45.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"

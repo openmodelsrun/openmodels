@@ -1,5 +1,5 @@
 # Source: https://oaklm.com/models/nemotron-3-super-120b (checked 2026-12-25).
-# Output limit: https://oaklm.com/terms (checked 2026-12-24).
+# Output limit: https://oaklm.com/terms (checked 2026-12-27).
 model_id: nemotron-3-super-120b
 provider_id: oaklm
 provider_model_name: nemotron-3-super-120b
@@ -19,7 +19,7 @@ rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 context_window_override: 262144
-maximum_output_tokens: 8192
+maximum_output_tokens: 16384
 available_regions: []
 created_at: "2026-12-24T00:00:00.000Z"
-updated_at: "2026-12-25T12:20:02.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"

@@ -1,0 +1,23 @@
+# Source: https://oaklm.com/models/mimo-v2.6-pro (checked 2026-12-27).
+# Output limit: https://oaklm.com/terms (checked 2026-12-27).
+# This route answers without thinking unless the request sets reasoning_effort (same page).
+model_id: mimo-v2-6-pro
+provider_id: oaklm
+provider_model_name: mimo-v2.6-pro
+route_restrictions:
+  text_only: true
+  source_url: https://oaklm.com/models/mimo-v2.6-pro
+  checked_at: "2026-12-27"
+pricing:
+  input_per_million: 0.21
+  output_per_million: 0.43
+  cache_read_per_million: 0.0018
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 1000000
+maximum_output_tokens: 8192
+available_regions: []
+created_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"
