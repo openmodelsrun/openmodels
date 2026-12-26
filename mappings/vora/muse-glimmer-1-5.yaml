@@ -21,7 +21,7 @@ pricing:
 rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
-context_window_override: null
+context_window_override: 1048576
 maximum_output_tokens: 32768
 available_regions:
   - eu
