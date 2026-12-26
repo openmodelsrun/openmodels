@@ -1,0 +1,29 @@
+# Checked 2026-12-26
+# https://api.voracompute.com/v1/models
+#   The live EU endpoint uses the model's 1,048,576-token context window.
+#   Reasoning and the final answer share the 32,768-token output limit.
+# https://inference.voracompute.com/docs/glimmer
+#   This endpoint accepts text and inline images only. Video is unsupported.
+#   Reasoning is always on and defaults to xhigh.
+# https://inference.voracompute.com/docs/models
+#   Zero token rates denote usage included in the paid subscription.
+#   Limits depend on concurrency and fair use. No fixed RPM or TPM is published.
+# https://inference.voracompute.com/docs/teams
+#   Each Standard seat contributes up to 2 Glimmer requests within the
+#   total of 4. Each login can run up to 1 long Glimmer request at once.
+model_id: muse-glimmer-1-5
+provider_id: vora
+provider_model_name: muse-glimmer-1.5-30b
+pricing:
+  input_per_million: 0
+  output_per_million: 0
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+maximum_output_tokens: 32768
+available_regions:
+  - eu
+created_at: "2026-12-26T00:00:00.000Z"
+updated_at: "2026-12-26T00:00:00.000Z"
