@@ -1,0 +1,17 @@
+# Source: https://api.trustedrouter.com/v1/models/google/gemini-3.8-flash/endpoints (checked 2026-12-26).
+model_id: gemini-3-8-flash
+provider_id: trustedrouter
+provider_model_name: google/gemini-3.8-flash
+pricing:
+  input_per_million: 0.79125
+  output_per_million: 3.95625
+  currency: USD
+  cache_read_per_million: 0.079125
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 1048576
+maximum_output_tokens: 65536
+available_regions: []
+created_at: "2026-12-25T00:00:00.000Z"
+updated_at: "2026-12-26T00:00:00.000Z"

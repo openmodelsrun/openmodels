@@ -1,0 +1,20 @@
+# Source: https://api.trustedrouter.com/v1/models/openai/gpt-oss-120b/endpoints (checked 2026-12-26).
+# Rates are for the cheapest prepaid route by input plus output price (CoreWeave).
+# Other upstream routes have their own rates. Each request is charged at the rates of the route that serves it.
+# Output limit: left empty. The only figure for the CoreWeave route, 117964, is 90% of the context window and not confirmed as a published cap.
+model_id: gpt-oss-120b
+provider_id: trustedrouter
+provider_model_name: openai/gpt-oss-120b
+pricing:
+  input_per_million: 0.03165
+  output_per_million: 0.17935
+  currency: USD
+  cache_read_per_million: 0.03165
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+maximum_output_tokens: null
+available_regions: []
+created_at: "2026-12-25T00:00:00.000Z"
+updated_at: "2026-12-26T00:00:00.000Z"
