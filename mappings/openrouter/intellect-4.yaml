@@ -1,0 +1,18 @@
+# Checked 2026-12-26: https://openrouter.ai/api/v1/models/prime-intellect/intellect-4/endpoints
+# Standard metered route, not the separate :free alias.
+model_id: intellect-4
+provider_id: openrouter
+provider_model_name: prime-intellect/intellect-4
+pricing:
+  input_per_million: 0.10
+  output_per_million: 0.40
+  cache_read_per_million: 0.01
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+maximum_output_tokens: 131072
+available_regions: []
+created_at: "2026-12-26T00:00:00.000Z"
+updated_at: "2026-12-26T00:00:00.000Z"

@@ -1,0 +1,38 @@
+# Sources checked 2026-12-26:
+# https://huggingface.co/inclusionAI/Ling-3.3-flash
+# https://huggingface.co/inclusionAI/Ling-3.3-flash/blob/main/config.json
+# https://deepinfra.com/inclusionAI/Ling-3.3-flash
+id: ling-3-3-flash
+name: Ling 3.3 Flash
+description: >-
+  InclusionAI's multimodal mixture-of-experts model reads text, images, and
+  video. It can analyze long documents, write code, and call tools. It
+  activates 25B of its 560B parameters per token. The downloadable MIT
+  weights support a 1,048,576-token context, while DeepInfra serves a
+  262,144-token window.
+capabilities:
+  - chat
+  - completion
+  - function-calling
+  - vision
+  - code-generation
+  - reasoning
+modalities:
+  - text
+  - image
+  - video
+  - code
+context_window: 1048576
+licensing: mit
+openness_status: open_weights
+license_url: https://opensource.org/license/mit
+weights_url: https://huggingface.co/inclusionAI/Ling-3.3-flash
+weights_available: true
+local_deployment_support: true
+parameter_count: 560000000000
+active_parameter_count: 25000000000
+country: cn
+release_date: "2026-12-25"
+lifecycle_status: active
+created_at: "2026-12-25T00:00:00.000Z"
+updated_at: "2026-12-26T00:00:00.000Z"

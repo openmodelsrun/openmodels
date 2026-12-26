@@ -1,0 +1,17 @@
+# Checked 2026-12-26: https://api.deepinfra.com/v1/openai/models
+# https://deepinfra.com/inclusionAI/Ling-3.3-flash
+model_id: ling-3-3-flash
+provider_id: deepinfra
+provider_model_name: inclusionAI/Ling-3.3-flash
+pricing:
+  input_per_million: 0.30
+  output_per_million: 0.90
+  cache_read_per_million: 0.06
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 262144
+available_regions: []
+created_at: "2026-12-26T00:00:00.000Z"
+updated_at: "2026-12-26T00:00:00.000Z"
