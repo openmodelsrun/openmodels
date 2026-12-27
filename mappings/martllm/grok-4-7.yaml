@@ -1,17 +1,23 @@
-# Source: https://api.martllm.com/v1/models/x-ai/grok-4.7 (checked 2026-12-27).
-# Rates are the cheapest live offer at read time (price_basis: offers_now), USD per 1M tokens.
+# Source: https://api.martllm.com/v1/models/x-ai/grok-4.7 (captured 2026-12-27T16:59Z).
+# Rates are the cheapest live offer at capture time (price_basis: offers_now), USD per 1M tokens.
 model_id: grok-4-7
 provider_id: martllm
 provider_model_name: x-ai/grok-4.7
+route_restrictions:
+  routing: partner
+  source_url: https://api.martllm.com/v1/models/x-ai/grok-4.7
+  checked_at: "2026-12-27"
 pricing:
-  input_per_million: 0.195779
-  output_per_million: 0.587336
-  cache_read_per_million: 0.048945
-  cache_write_per_million: 0.222209
+  input_per_million: 0.203579
+  output_per_million: 0.610736
+  cache_read_per_million: 0.050895
+  cache_write_per_million: 0.231062
   currency: USD
 rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
+context_window_override: 500000
+maximum_output_tokens: 250000
 available_regions: []
 created_at: "2026-12-27T00:00:00.000Z"
 updated_at: "2026-12-27T00:00:00.000Z"

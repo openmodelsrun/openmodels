@@ -1,17 +1,23 @@
-# Source: https://api.martllm.com/v1/models/openai/gpt-6.3-astra (checked 2026-12-27).
-# Rates are the cheapest live offer at read time (price_basis: offers_now), USD per 1M tokens.
+# Source: https://api.martllm.com/v1/models/openai/gpt-6.3-astra (captured 2026-12-27T16:59Z).
+# Rates are the cheapest live offer at capture time (price_basis: offers_now), USD per 1M tokens.
 model_id: gpt-6-3-astra
 provider_id: martllm
 provider_model_name: openai/gpt-6.3-astra
+route_restrictions:
+  routing: partner
+  source_url: https://api.martllm.com/v1/models/openai/gpt-6.3-astra
+  checked_at: "2026-12-27"
 pricing:
-  input_per_million: 1.15662
-  output_per_million: 5.783102
-  cache_read_per_million: 0.057831
-  cache_write_per_million: 1.445777
+  input_per_million: 1.028331
+  output_per_million: 5.141656
+  cache_read_per_million: 0.051416
+  cache_write_per_million: 1.285414
   currency: USD
 rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
+context_window_override: 1050000
+maximum_output_tokens: 128000
 available_regions: []
 created_at: "2026-12-27T00:00:00.000Z"
 updated_at: "2026-12-27T00:00:00.000Z"
