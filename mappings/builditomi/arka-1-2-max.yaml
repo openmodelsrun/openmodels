@@ -1,4 +1,5 @@
-# https://arka.builditomi.com/docs
+# https://arka.builditomi.com/docs#limits (checked 2026-12-27)
+# The 262,144-token window includes both the request and the response.
 model_id: arka-1-2-max
 provider_id: builditomi
 provider_model_name: arka-1.2-max
@@ -9,7 +10,7 @@ pricing:
 rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
-context_window_override: null
+context_window_override: 262144
 maximum_output_tokens: 65536
 available_regions: []
 created_at: "2026-12-27T00:00:00.000Z"
