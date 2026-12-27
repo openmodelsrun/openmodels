@@ -1,0 +1,10 @@
+# https://arka.builditomi.com/docs
+id: builditomi
+name: BuildItOmi
+description: BuildItOmi, a SahooTek company from India, makes and serves the Arka models through an OpenAI-compatible chat-completions API with streaming, tool calling, JSON mode, image input and zero data retention. One key, prices in US dollars, no per-minute limit.
+api_base_url: https://api.builditomi.com/v1
+auth_type: bearer
+regions: []
+compatibility: openai
+created_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"
