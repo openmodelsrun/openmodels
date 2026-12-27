@@ -1,0 +1,17 @@
+# Base URLs, billing and routing: https://droprouter.com/docs and https://droprouter.com/llms.txt (checked 2026-12-27)
+# Models, prices, context and output limits: https://droprouter.com/v1/models (checked 2026-12-27)
+id: droprouter
+name: DropRouter
+description: >-
+  Independent prepaid reseller with one API key for text, image and video models.
+  Requests go through third-party suppliers. DropRouter is not affiliated with the model makers.
+  Prices move with the market. The public feed at https://droprouter.com/v1/models lists current rates
+  and the higher fallback rate that applies when a model uses its standard route.
+  Docs: https://droprouter.com/docs.
+api_base_url: https://droprouter.com/v1
+auth_type: bearer
+# Deployment regions are not published.
+regions: []
+compatibility: openai
+created_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"
