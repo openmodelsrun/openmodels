@@ -1,0 +1,19 @@
+# https://arka.builditomi.com/docs
+id: arka-1-2-max
+name: Arka 1.2 Max
+description: A high-performance AI model designed for reasoning, software engineering and autonomous execution. It reads text and images, calls tools, returns JSON and streams, through a chat-completions API with a 262,144-token context window.
+capabilities:
+  - chat
+  - function-calling
+  - vision
+  - code-generation
+  - reasoning
+modalities:
+  - text
+  - image
+  - code
+context_window: 262144
+licensing: proprietary
+country: in
+created_at: "2026-12-26T00:00:00.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"
