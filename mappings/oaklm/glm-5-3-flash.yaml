@@ -1,4 +1,4 @@
-# Source: https://oaklm.com/models/glm-5.3-flash (checked 2026-12-25).
+# Source: https://oaklm.com/models/glm-5.3-flash (checked 2026-12-27).
 # Output limit: https://oaklm.com/terms (checked 2026-12-27).
 # This route answers without thinking unless the request sets reasoning_effort (same page).
 model_id: glm-5-3-flash
@@ -10,11 +10,11 @@ route_restrictions:
     mode: up_to
     tokens: 2000
   source_url: https://oaklm.com/models/glm-5.3-flash
-  checked_at: "2026-12-25"
+  checked_at: "2026-12-27"
 pricing:
-  input_per_million: 0.01
-  output_per_million: 0.05
-  cache_read_per_million: 0.002
+  input_per_million: 0.018
+  output_per_million: 0.09
+  cache_read_per_million: 0.0036
   currency: USD
 rate_limits:
   requests_per_minute: null
