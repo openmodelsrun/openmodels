@@ -1,0 +1,19 @@
+# Source: https://api.trustedrouter.com/v1/models/meta/muse-ember/endpoints (checked 2026-12-26).
+# Rates apply to prompts up to 200,000 tokens; longer prompts cost more.
+# Output limit: left empty. The only figure for the Meta route, 943718, is 90% of the context window and not confirmed as a published cap.
+model_id: muse-ember
+provider_id: trustedrouter
+provider_model_name: meta/muse-ember
+pricing:
+  input_per_million: 0.1055
+  output_per_million: 0.5275
+  currency: USD
+  cache_read_per_million: 0.01
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+maximum_output_tokens: null
+available_regions: []
+created_at: "2026-12-25T00:00:00.000Z"
+updated_at: "2026-12-26T00:00:00.000Z"
