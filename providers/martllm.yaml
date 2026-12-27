@@ -1,0 +1,14 @@
+# Sources: https://martllm.com, https://martllm.com/docs, https://martllm.com/privacy, https://api.martllm.com/v1/models (checked 2026-12-27).
+id: martllm
+name: MartLLM
+description: >-
+  OpenAI-compatible marketplace with one key and a prepaid balance for text, image, video, music and speech
+  models. Several providers sell each model; a request is billed at the price of the offer that served it and a
+  failed request costs nothing. Rates are per million tokens, shown before a request runs, with no monthly
+  minimum. Pricing catalogue: https://api.martllm.com/v1/models. Data handling policy: https://martllm.com/privacy.
+api_base_url: https://api.martllm.com/v1
+auth_type: bearer
+regions: []
+compatibility: openai
+created_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"

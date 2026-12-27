@@ -1,0 +1,17 @@
+# Source: https://api.martllm.com/v1/models/google/gemini-3.8-flash (checked 2026-12-27).
+# Rates are the cheapest live offer at read time (price_basis: offers_now), USD per 1M tokens.
+model_id: gemini-3-8-flash
+provider_id: martllm
+provider_model_name: google/gemini-3.8-flash
+pricing:
+  input_per_million: 0.06825
+  output_per_million: 0.34125
+  cache_read_per_million: 0.006825
+  cache_write_per_million: 0.003795
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+available_regions: []
+created_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"

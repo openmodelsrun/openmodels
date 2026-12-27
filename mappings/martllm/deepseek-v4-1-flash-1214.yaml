@@ -1,0 +1,17 @@
+# Source: https://api.martllm.com/v1/models/deepseek/deepseek-v4.1-flash-1214 (checked 2026-12-27).
+# Rates are the cheapest live offer at read time (price_basis: offers_now), USD per 1M tokens.
+model_id: deepseek-v4-1-flash-1214
+provider_id: martllm
+provider_model_name: deepseek/deepseek-v4.1-flash-1214
+pricing:
+  input_per_million: 0.01755
+  output_per_million: 0.0702
+  cache_read_per_million: 0.000351
+  cache_write_per_million: 0.01755
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+available_regions: []
+created_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"
