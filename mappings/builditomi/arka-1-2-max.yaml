@@ -1,0 +1,16 @@
+# https://arka.builditomi.com/docs
+model_id: arka-1-2-max
+provider_id: builditomi
+provider_model_name: arka-1.2-max
+pricing:
+  input_per_million: 0.10
+  output_per_million: 0.40
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+maximum_output_tokens: 65536
+available_regions: []
+created_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"
