@@ -1,0 +1,23 @@
+# Source: https://api.martllm.com/v1/models/moonshotai/kimi-k3.2-flash (captured 2026-12-27T16:59Z).
+# Rates are the cheapest live offer at capture time (price_basis: offers_now), USD per 1M tokens.
+model_id: kimi-k3-2-flash
+provider_id: martllm
+provider_model_name: moonshotai/kimi-k3.2-flash
+route_restrictions:
+  routing: partner
+  source_url: https://api.martllm.com/v1/models/moonshotai/kimi-k3.2-flash
+  checked_at: "2026-12-27"
+pricing:
+  input_per_million: 0.021574
+  output_per_million: 0.086294
+  cache_read_per_million: 0.000432
+  cache_write_per_million: 0.028046
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 1048576
+maximum_output_tokens: 524288
+available_regions: []
+created_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"

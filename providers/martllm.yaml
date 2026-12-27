@@ -1,0 +1,34 @@
+# Sources checked 2026-12-27:
+# https://martllm.com/docs (address, key and request formats)
+# https://martllm.com/docs/models-and-routing (automatic model switching, allow_fallbacks, mid-stream failures)
+# https://martllm.com/docs/price-api (price_basis paid_7d / offers_now)
+# https://api.martllm.com/v1/models (model IDs, prices, context and output limits; captured 2026-12-27T16:59Z)
+# https://martllm.com/terms (failed requests)
+# https://martllm.com/privacy (data handling)
+id: martllm
+name: MartLLM
+description: >-
+  OpenAI-compatible marketplace with one key and a prepaid balance for text, image, video, music and speech
+  models. Third-party providers serve every request; several sellers offer each model, and a request is billed
+  at the price of the offer that served it. No monthly minimum.
+  The rates listed here were captured on 2026-12-27 at 16:59 UTC with price_basis offers_now: the cheapest offer
+  on the market at that moment, in USD per million tokens. They change often, and automatic routing can serve a
+  request from a more expensive offer. Current prices: https://api.martllm.com/v1/models (basis explained at
+  https://martllm.com/docs/price-api).
+  On Chat Completions, when the requested model is unavailable or cannot handle the tools or context in the
+  request, MartLLM can automatically switch to another model that is not more expensive
+  (https://martllm.com/docs/models-and-routing); the reply's model field names the model that answered.
+  Send provider.allow_fallbacks: false to keep the request on the selected model; it is then refused instead
+  of switched, and nothing is charged.
+  A request that fails before the provider starts answering is not billed (https://martllm.com/terms). Once
+  streaming has started nothing is retried: if the stream breaks mid-response, the part already generated is
+  billed.
+  Requests and their content go to the third-party provider that serves them, under its own terms, and the
+  seller that serves a request may be able to read what it receives. Data handling policy:
+  https://martllm.com/privacy.
+api_base_url: https://api.martllm.com/v1
+auth_type: bearer
+regions: []
+compatibility: openai
+created_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"
