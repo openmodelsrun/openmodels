@@ -1,22 +1,22 @@
-# Source: https://oaklm.com/models/deepseek-v4.1-flash-1214 (checked 2026-12-25).
-# Output limit: https://oaklm.com/terms (checked 2026-12-24).
+# Source: https://oaklm.com/models/deepseek-v4.1-flash-1214 (checked 2026-12-27).
+# Output limit: https://oaklm.com/terms (checked 2026-12-27).
 model_id: deepseek-v4-1-flash-1214
 provider_id: oaklm
 provider_model_name: deepseek-v4.1-flash-1214
 route_restrictions:
   text_only: true
   source_url: https://oaklm.com/models/deepseek-v4.1-flash-1214
-  checked_at: "2026-12-25"
+  checked_at: "2026-12-27"
 pricing:
-  input_per_million: 0.012
+  input_per_million: 0.016
   output_per_million: 0.09
-  cache_read_per_million: 0.001
+  cache_read_per_million: 0.0013
   currency: USD
 rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 context_window_override: 1000000
-maximum_output_tokens: 8192
+maximum_output_tokens: 16384
 available_regions: []
 created_at: "2026-12-23T00:00:00.000Z"
-updated_at: "2026-12-25T12:20:02.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"
