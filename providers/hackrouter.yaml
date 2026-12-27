@@ -1,0 +1,21 @@
+# API formats and base URLs: https://hackrouter.ai/docs
+# Authentication: https://hackrouter.ai/docs/authentication
+# Billing and account tiers: https://hackrouter.ai/docs/billing and https://hackrouter.ai/docs/rate-limits
+# Catalog: https://hackrouter.ai/models and https://api.hackrouter.ai/v1/models (checked 2026-12-27).
+# The unversioned deepseek-v4.1-flash ID does not identify checkpoint 1017 or 1214.
+# The four -uncensored IDs are distinct variants, including the only Qwen offering.
+id: hackrouter
+name: Hackrouter
+description: >-
+  Hackrouter provides a single API for DeepSeek, GLM, Kimi and a modified version of Qwen.
+  It supports OpenAI Chat Completions and Responses.
+  For Anthropic Messages, set the SDK base URL to https://api.hackrouter.ai.
+  Usage is billed per token from a prepaid balance.
+  All API keys on an account share the same rate limits.
+api_base_url: https://api.hackrouter.ai/v1
+auth_type: bearer
+# Hackrouter does not publish inference regions.
+regions: []
+compatibility: openai
+created_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"
