@@ -2,25 +2,23 @@
 
 OpenModels is an open registry of AI models and inference providers. The community maintains the data in YAML files and validates them against [JSON schemas](#schemas). Each **mapping** connects a model to a provider and records its API model ID, prices, and limits.
 
-**[Registry v1.29.0](https://github.com/openmodelsrun/openmodels/releases/tag/v1.29.0) · December 24, 2026**
+**[Registry v1.30.0](https://github.com/openmodelsrun/openmodels/releases/tag/v1.30.0) · December 27, 2026**
 
-[268 models](models/) · [65 providers](providers/) · [438 mappings](mappings/)
+[271 models](models/) · [68 providers](providers/) · [463 mappings](mappings/)
 
 [Browse models](https://openmodels.run/models) · [Compare models](https://openmodels.run/compare) · [Explore providers](https://openmodels.run/providers) · [Contribute](#contributing)
 
 ## Overview
 
-Version 1.29.0 adds 15 models and five providers. [Sidehop](mappings/sidehop/) offers 17 models, [Wafer](mappings/wafer/) offers nine, and [Kunavo](mappings/kunavo/) offers three Claude models. [OakLM](mappings/oaklm/) serves DeepSeek V4.1 Flash 1214, and [OpenCode Go](mappings/opencode-go/) includes Kimi K3.2 Flash in its subscription.
+Version 1.30.0 adds [Arka 1.2 Max](models/arka-1-2-max.yaml), [INTELLECT-4](models/intellect-4.yaml), and [Ling 3.3 Flash](models/ling-3-3-flash.yaml). Three providers joined the registry. [TrustedRouter](mappings/trustedrouter/) lists 48 mappings, [Hackrouter](mappings/hackrouter/) lists two, and [BuildItOmi](mappings/builditomi/) serves Arka 1.2 Max.
 
-The registry now has 58 more mappings than [v1.28.0](https://github.com/openmodelsrun/openmodels/compare/v1.28.0...v1.29.0). Mappings can record [route restrictions](#route-restrictions), including partner routing, text-only access, and limits on tool calling. See the [changelog](CHANGELOG.md) for details.
-
-Provider limits can vary for the same model. [DeepSeek V4.1 Flash 1214](models/deepseek-v4-1-flash-1214.yaml) has a 1,048,576-token context window. Its [OakLM mapping](mappings/oaklm/deepseek-v4-1-flash-1214.yaml) lists a 1,000,000-token context window and an 8,192-token response limit. Compare limits and prices [on the model page](https://openmodels.run/models/deepseek-v4-1-flash-1214#route-oaklm) or [in the API](https://api.openmodels.run/api/models/deepseek-v4-1-flash-1214/providers).
+[BuildItOmi confirms](https://arka.builditomi.com/docs#limits) a **262,144-token context window** for Arka 1.2 Max. The request and response share that window, and the response alone can use up to **65,536 tokens**. Compare the [mapping](mappings/builditomi/arka-1-2-max.yaml) with the [limits shown on OpenModels](https://openmodels.run/models/arka-1-2-max#route-builditomi).
 
 ## Coverage
 
-The counts above reflect the [tagged release](https://github.com/openmodelsrun/openmodels/tree/v1.29.0). [Live API statistics](https://api.openmodels.run/api/stats) reflect the most recent import. Models are counted by ID, so the two records named Gemma 4 31B each count once.
+The [v1.30.0 release](https://github.com/openmodelsrun/openmodels/tree/v1.30.0) adds 62 mappings and removes 37 obsolete ones, a net increase of 25 since [v1.29.0](https://github.com/openmodelsrun/openmodels/compare/v1.29.0...v1.30.0). See the [changelog](CHANGELOG.md) for changes to prices, endpoints, and [additional billed input](#additional-billed-input).
 
-The 438 mappings connect 227 distinct models to 63 providers. A model can appear in the registry before a provider confirms API access. For example, [Sber](providers/sber.yaml) has published weights for [GigaChat 3.1 Ultra](models/gigachat-3-1-ultra.yaml), but a hosted endpoint for that checkpoint is still unconfirmed.
+The 463 mappings connect 206 distinct models to 66 providers. The [live statistics](https://api.openmodels.run/api/stats) count all imported records. On December 27, the [active catalog](https://api.openmodels.run/api/catalog/routes) listed 459 routes because it excludes four mappings for the deprecated [Gemini 4 Argon](models/gemini-4-argon.yaml). Model counts use registry IDs, so the two records named Gemma 4 31B each count once.
 
 | Vendor | Models |
 |--------|--------|
@@ -66,7 +64,9 @@ The 438 mappings connect 227 distinct models to 63 providers. A model can appear
 | Snowflake | Snowflake Arctic |
 | Stability AI | StableLM 2 12B |
 | Uzbek LLM Lab | Alloma 8B Instruct |
-| InclusionAI | Ling 3.1 Flash, Ling 3.0 Flash Sante, Ling 3.0 Flash VL, Ling 3.0 Flash Fin, Ling 3.0 Flash, Ring-2.6-1T |
+| BuildItOmi | Arka 1.2 Max |
+| Prime Intellect | INTELLECT-4 |
+| InclusionAI | Ling 3.3 Flash, Ling 3.1 Flash, Ling 3.0 Flash Sante, Ling 3.0 Flash VL, Ling 3.0 Flash Fin, Ling 3.0 Flash, Ring-2.6-1T |
 | Aleph Alpha | Kolibri 1 |
 | ByteDance Seed | Seed 2.2 Turbo, Seed 2.1 Turbo, Seed 2.0 Code |
 | Meituan | LongCat 2.0 |
@@ -94,7 +94,7 @@ The 438 mappings connect 227 distinct models to 63 providers. A model can appear
 
 ### Providers
 
-01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · Featherless · Fireworks · Google AI Studio · Google Cloud Vertex AI · Groq · Hetzner Inference API · Hugging Face Inference Providers · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Kunavo · Lambda · Meta AI · MiniMax · Mistral AI · Modal · Moonshot AI · Nebius · NLP Cloud · Novita · NVIDIA NIM · OakLM · OpenAI · OpenCode Go · OpenRouter · OVHcloud AI Endpoints · Perplexity · RainDragon · Reka AI · Replicate · Runcrate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · Sidehop · SiliconFlow · Snowflake Cortex AI · Straitly · Synap by Linkrra · Tinker · Together AI · Upstage · Vora Compute · Wafer · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
+01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · BuildItOmi · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · Featherless · Fireworks · Google AI Studio · Google Cloud Vertex AI · Groq · Hackrouter · Hetzner Inference API · Hugging Face Inference Providers · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Kunavo · Lambda · Meta AI · MiniMax · Mistral AI · Modal · Moonshot AI · Nebius · NLP Cloud · Novita · NVIDIA NIM · OakLM · OpenAI · OpenCode Go · OpenRouter · OVHcloud AI Endpoints · Perplexity · RainDragon · Reka AI · Replicate · Runcrate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · Sidehop · SiliconFlow · Snowflake Cortex AI · Straitly · Synap by Linkrra · Tinker · Together AI · TrustedRouter · Upstage · Vora Compute · Wafer · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
 
 ## Structure
 
@@ -182,14 +182,14 @@ Create `providers/{provider-id}.yaml`. This abridged [OakLM record](providers/oa
 id: oaklm
 name: OakLM
 description: >-
-  Text-only inference API for DeepSeek and GLM models.
+  Text-only inference API for DeepSeek, GLM, MiMo, Nemotron, and Qwen models.
   See the OakLM Privacy Policy at https://oaklm.com/privacy.
 api_base_url: https://api.oaklm.com/v1
 auth_type: bearer
 regions: []
 compatibility: openai
 created_at: "2026-12-23T00:00:00.000Z"
-updated_at: "2026-12-23T00:00:00.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"
 ```
 
 The [provider schema](schemas/provider.schema.json) requires `id`, `name`, `description`, `api_base_url`, `auth_type`, `regions`, `compatibility`, `created_at`, and `updated_at`.
@@ -203,31 +203,34 @@ The [provider schema](schemas/provider.schema.json) requires `id`, `name`, `desc
 Create `mappings/{provider-id}/{model-id}.yaml`. The [OakLM mapping](mappings/oaklm/deepseek-v4-1-flash-1214.yaml) records the provider's [prepaid rates](https://oaklm.com/models/deepseek-v4.1-flash-1214) and [output limit](https://oaklm.com/terms).
 
 ```yaml
-# Source: https://oaklm.com/models/deepseek-v4.1-flash-1214 (checked 2026-12-24).
-# Output limit: https://oaklm.com/terms (checked 2026-12-24).
-# Text input and output only.
+# Source: https://oaklm.com/models/deepseek-v4.1-flash-1214 (checked 2026-12-27).
+# Output limit: https://oaklm.com/terms (checked 2026-12-27).
 model_id: deepseek-v4-1-flash-1214
 provider_id: oaklm
 provider_model_name: deepseek-v4.1-flash-1214
+route_restrictions:
+  text_only: true
+  source_url: https://oaklm.com/models/deepseek-v4.1-flash-1214
+  checked_at: "2026-12-27"
 pricing:
-  input_per_million: 0.019
+  input_per_million: 0.016
   output_per_million: 0.09
-  cache_read_per_million: 0.001
+  cache_read_per_million: 0.0013
   currency: USD
 rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 context_window_override: 1000000
-maximum_output_tokens: 8192
+maximum_output_tokens: 16384
 available_regions: []
 created_at: "2026-12-23T00:00:00.000Z"
-updated_at: "2026-12-24T00:00:00.000Z"
+updated_at: "2026-12-27T00:00:00.000Z"
 ```
 
 The [mapping schema](schemas/mapping.schema.json) requires `model_id`, `provider_id`, `provider_model_name`, `pricing`, `rate_limits`, `available_regions`, `created_at`, and `updated_at`.
 
 - Copy `provider_model_name` exactly as the provider expects it in API requests. It can differ from the registry's `model_id`.
-- Use `context_window_override` for a provider-specific context limit. Omit it or set it to `null` to use the model's default.
+- Set `context_window_override` when the provider confirms the route's context window, even if it equals the model default. See [Arka 1.2 Max on BuildItOmi](mappings/builditomi/arka-1-2-max.yaml). When only the model default is known, omit the field or set it to `null`.
 - Use `maximum_output_tokens` for the provider's published per-response limit. Cite the source and enter a positive integer up to 10,000,000. Omit the field or set it to `null` when unknown.
 - Both `requests_per_minute` and `tokens_per_minute` are required under `rate_limits`. Use positive integers or `null` for unpublished or account-specific limits.
 - List only regions covered by the provider's `regions`. Use `available_regions: []` when the deployment regions for this model are unpublished.
@@ -269,7 +272,7 @@ The calculator applies `pricing.input_per_million` to these tokens even when the
 
 For subscription services such as [OpenCode Go](providers/opencode-go.yaml), [Vora Compute](providers/vora.yaml) and [Featherless](providers/featherless.yaml), zero input and output rates denote usage included in the plan, not free API access. Document the subscription in the provider record.
 
-The registry lists six [Hugging Face mappings](mappings/hugging-face/). For Hugging Face, put the publisher's Hub link in the model's `weights_url`.
+The registry lists seven [Hugging Face mappings](mappings/hugging-face/), including [INTELLECT-4 served by Prime Intellect](mappings/hugging-face/intellect-4.yaml). For Hugging Face, put the publisher's Hub link in the model's `weights_url`.
 Only add an API mapping when the exact repository and named serving partner
 are live in the [router catalog](https://router.huggingface.co/v1/models).
 Use the partner-pinned ID (`org/model:provider`), its USD prices per million
@@ -315,12 +318,12 @@ python3 validate_registry.py
 python3 -m unittest discover -v
 ```
 
-For v1.29.0, the validator checks **772 files**. This includes 268 model records, 65 provider records, 438 mappings, and one [extended pricing example](mappings/.example-extended-pricing.yaml). The mapping count excludes this example.
+For v1.30.0, the validator checks **803 files**. This includes 271 model records, 68 provider records, 463 mappings, and one [extended pricing example](mappings/.example-extended-pricing.yaml). The mapping count excludes this example.
 
 ```text
 ✅ **Validation Passed**
 
-Validated 772 files successfully.
+Validated 803 files successfully.
 ```
 
 If validation fails, the report identifies the file, field, and rejected value. For example, a `context_window` of `-1000` violates the minimum of 1. Correct the YAML and run the validator again.

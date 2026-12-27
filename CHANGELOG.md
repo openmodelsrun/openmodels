@@ -7,17 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.30.0] - 2026-12-27
+
+The registry contains **271 models, 68 providers, and 463 mappings**. Since v1.29.0, contributors added 62 mappings and removed 37, a net increase of 25.
+
 ### Added
 
-- [Additional billed input](README.md#additional-billed-input) per request for individual routes. OakLM declares a single estimate for Nemotron 3 Super 120B and an upper bound for Qwen 3.8 Flash.
+- [Arka 1.2 Max on BuildItOmi](mappings/builditomi/arka-1-2-max.yaml). The provider confirms a 262,144-token window shared by the request and response, with a separate limit of 65,536 output tokens.
+- [Ling 3.3 Flash on DeepInfra](mappings/deepinfra/ling-3-3-flash.yaml) and INTELLECT-4 on [Hugging Face](mappings/hugging-face/intellect-4.yaml) and [OpenRouter](mappings/openrouter/intellect-4.yaml).
+- [TrustedRouter](mappings/trustedrouter/) with 48 mappings and [Hackrouter](mappings/hackrouter/) with GLM-5.3-Flash and Kimi K3.1 Pro. The [DeepSeek V4 Pro rates on TrustedRouter](mappings/trustedrouter/deepseek-v4-pro.yaml) apply to DeepInfra. The DeepSeek route can return V4.1 Flash instead.
+- [Muse Glimmer 1.5 on Vora Compute](mappings/vora/muse-glimmer-1-5.yaml) with a 1,048,576-token context and 32,768-token output limit under the paid subscription.
+- Seven more [OakLM mappings](mappings/oaklm/) and [additional billed input](README.md#additional-billed-input) per request. OakLM bills about 2,000 extra tokens for Nemotron 3 Super 120B and up to about 2,000 for GLM-5.3-Flash, MiMo-V2.6-Flash, and Qwen 3.8 Flash.
 
 ### Changed
 
+- Updated prices and response limits on OakLM and the [OpenRouter rates for DeepSeek V4.1 Flash 1214](mappings/openrouter/deepseek-v4-1-flash-1214.yaml).
+- Recorded the European API endpoint for [GLM-5.4 on Mistral](mappings/mistral/glm-5-4.yaml) and identified Venice as the partner serving [Dolphin on Synap by Linkrra](mappings/linkrra/dolphin-mistral-24b-venice-edition.yaml) in text-only mode. Four mappings now expose their response limits in `maximum_output_tokens`.
 - Corrected the DeepInfra ID and standard rates for [Gemma 4 31B](mappings/deepinfra/gemma-4.yaml). Updated the paid OpenRouter IDs, rates and context limits for [Nemotron 3 Ultra](mappings/openrouter/nemotron-3-ultra.yaml) and [MiniMax M3.1 Flash](mappings/openrouter/minimax-m3-1-flash.yaml). MiniMax estimates use list rates. The model page explains its off-peak discount.
 
 ### Removed
 
-- Removed 37 obsolete API mappings after checking public catalogs and provider notices on December 24. These covered 32 OpenRouter routes, two each on Cerebras and DeepInfra, and one on Novita. All 268 model records and 65 provider records remain, with 404 mappings.
+- Removed 37 obsolete mappings after checking public catalogs and provider notices on December 24. These covered 32 OpenRouter routes, two each on Cerebras and DeepInfra, and one on Novita. All previous model and provider records remain available.
 
 ## [1.29.0] - 2026-12-24
 
@@ -715,7 +725,8 @@ First stable release of the OpenModels Registry. The schema, file layout, and va
 - Initial project setup
 - Base JSON schemas (model.schema.json, provider.schema.json, mapping.schema.json)
 
-[Unreleased]: https://github.com/openmodelsrun/openmodels/compare/v1.29.0...main
+[Unreleased]: https://github.com/openmodelsrun/openmodels/compare/v1.30.0...main
+[1.30.0]: https://github.com/openmodelsrun/openmodels/compare/v1.29.0...v1.30.0
 [1.29.0]: https://github.com/openmodelsrun/openmodels/compare/v1.28.0...v1.29.0
 [1.28.0]: https://github.com/openmodelsrun/openmodels/releases/tag/v1.28.0
 [1.2.0]: https://github.com/openmodels/openmodels/compare/v1.0.0...v1.2.0
