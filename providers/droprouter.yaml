@@ -10,6 +10,7 @@ description: >-
   Privacy: https://droprouter.com/#privacy. DropRouter says it does not store prompts or answers and
   deletes uploaded files within 30 minutes. The supplier that serves a request and the model provider
   receive its content, and their own data rules apply to it.
+  Backup billing, and how to turn backups off per request: https://droprouter.com/terms.
   Docs: https://droprouter.com/docs.
 api_base_url: https://droprouter.com/v1
 auth_type: bearer
