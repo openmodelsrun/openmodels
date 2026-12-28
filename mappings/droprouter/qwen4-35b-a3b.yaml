@@ -1,12 +1,12 @@
-# Source: https://droprouter.com/v1/models (checked 2026-12-27, data[].id = qwen4-35b-a3b).
+# Source: https://droprouter.com/v1/models (checked 2026-12-28T02:44:11Z, data[].id = qwen4-35b-a3b).
 # Current rate. If the request falls back to the standard route, the feed lists
 # USD 0.0233 input and USD 0.175 output per 1M tokens (fallback_pricing).
 model_id: qwen4-35b-a3b
 provider_id: droprouter
 provider_model_name: qwen4-35b-a3b
 pricing:
-  input_per_million: 0.01428649
-  output_per_million: 0.10714865
+  input_per_million: 0.01815136
+  output_per_million: 0.13613514
   currency: USD
 rate_limits:
   requests_per_minute: null
@@ -17,6 +17,6 @@ available_regions: []
 route_restrictions:
   routing: partner
   source_url: https://droprouter.com/llms.txt
-  checked_at: "2026-12-27"
+  checked_at: "2026-12-28"
 created_at: "2026-12-27T00:00:00.000Z"
-updated_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-28T02:44:11.000Z"

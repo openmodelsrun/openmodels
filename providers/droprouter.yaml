@@ -1,5 +1,5 @@
-# Base URLs, billing and routing: https://droprouter.com/docs and https://droprouter.com/llms.txt (checked 2026-12-27)
-# Models, prices, context and output limits: https://droprouter.com/v1/models (checked 2026-12-27)
+# Base URLs, billing and routing: https://droprouter.com/docs and https://droprouter.com/llms.txt (checked 2026-12-28)
+# Models, prices, context and output limits: https://droprouter.com/v1/models (checked 2026-12-28)
 id: droprouter
 name: DropRouter
 description: >-
@@ -7,6 +7,9 @@ description: >-
   Requests go through third-party suppliers. DropRouter is not affiliated with the model makers.
   Prices move with the market. The public feed at https://droprouter.com/v1/models lists current rates
   and the higher fallback rate that applies when a model uses its standard route.
+  Privacy: https://droprouter.com/#privacy. DropRouter says it does not store prompts or answers and
+  deletes uploaded files within 30 minutes. The supplier that serves a request and the model provider
+  receive its content, and their own data rules apply to it.
   Docs: https://droprouter.com/docs.
 api_base_url: https://droprouter.com/v1
 auth_type: bearer
@@ -14,4 +17,4 @@ auth_type: bearer
 regions: []
 compatibility: openai
 created_at: "2026-12-27T00:00:00.000Z"
-updated_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-28T02:44:11.000Z"
