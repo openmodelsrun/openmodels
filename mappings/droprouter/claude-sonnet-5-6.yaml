@@ -1,0 +1,23 @@
+# Source: https://droprouter.com/v1/models (checked 2026-12-28T02:44:11Z, data[].id = claude-sonnet-5-6).
+# Current rate. If the request falls back to the standard route, the feed lists
+# USD 2.33 input and USD 11.7 output per 1M tokens (fallback_pricing).
+model_id: claude-sonnet-5-6
+provider_id: droprouter
+provider_model_name: claude-sonnet-5-6
+pricing:
+  input_per_million: 0.67567568
+  output_per_million: 3.37837838
+  cache_read_per_million: 0.0337838
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 1000000
+maximum_output_tokens: 128000
+available_regions: []
+route_restrictions:
+  routing: partner
+  source_url: https://droprouter.com/llms.txt
+  checked_at: "2026-12-28"
+created_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-28T02:44:11.000Z"

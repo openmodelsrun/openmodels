@@ -1,0 +1,23 @@
+# Source: https://droprouter.com/v1/models (checked 2026-12-28T02:44:11Z, data[].id = gemini-4-hydrogen).
+# Current rate. If the request falls back to the standard route, the feed lists
+# USD 1.75 input and USD 8.73 output per 1M tokens (fallback_pricing).
+model_id: gemini-4-hydrogen
+provider_id: droprouter
+provider_model_name: gemini-4-hydrogen
+pricing:
+  input_per_million: 0.375
+  output_per_million: 1.875
+  cache_read_per_million: 0.01875
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 1048576
+maximum_output_tokens: 128000
+available_regions: []
+route_restrictions:
+  routing: partner
+  source_url: https://droprouter.com/llms.txt
+  checked_at: "2026-12-28"
+created_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-28T02:44:11.000Z"
