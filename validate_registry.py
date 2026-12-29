@@ -186,13 +186,17 @@ class RegistryValidator:
             ))
         
         if not errors and schema_type == "provider":
-            if data["website"].rstrip("/") == data["api_base_url"].rstrip("/"):
-                errors.append(ValidationError(
-                    field="website",
-                    message="Website must link to the public provider page.",
-                    expected="a website separate from api_base_url",
-                    actual=data["website"],
-                ))
+            endpoints = {url.rstrip("/") for url in (
+                data["api_base_url"], *data.get("additional_api_base_urls", [])
+            )}
+            for field in ("website", "api_documentation"):
+                if data[field].rstrip("/") in endpoints:
+                    errors.append(ValidationError(
+                        field=field,
+                        message=f"{field} must link to a public page.",
+                        expected="a link separate from the provider API endpoints",
+                        actual=data[field],
+                    ))
 
         return ValidationResult(
             valid=len(errors) == 0,

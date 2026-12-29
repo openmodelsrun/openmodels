@@ -8,6 +8,7 @@
     "name",
     "description",
     "website",
+    "api_documentation",
     "api_base_url",
     "auth_type",
     "regions",
@@ -38,6 +39,13 @@
     "website": {
       "type": "string",
       "description": "Public HTTPS page for the provider or inference product, separate from the API base URL.",
+      "format": "uri",
+      "pattern": "^https://(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\\.)+[a-z]{2,}(?:/[a-zA-Z0-9._~/-]*)?$",
+      "maxLength": 500
+    },
+    "api_documentation": {
+      "type": "string",
+      "description": "Official HTTPS API reference or quickstart for this provider.",
       "format": "uri",
       "pattern": "^https://(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\\.)+[a-z]{2,}(?:/[a-zA-Z0-9._~/-]*)?$",
       "maxLength": 500

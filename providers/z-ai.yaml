@@ -4,10 +4,11 @@ id: z-ai
 name: Z.AI
 description: International OpenAI-compatible GLM inference API with published USD token pricing, separate from Zhipu AI's BigModel API.
 website: https://z.ai/model-api
+api_documentation: https://docs.z.ai/guides/overview/quick-start
 api_base_url: https://api.z.ai/api/paas/v4
 auth_type: api-key
 regions:
   - global
 compatibility: openai
 created_at: "2026-12-02T00:00:00.000Z"
-updated_at: "2026-12-29T17:43:28.000Z"
+updated_at: "2026-12-29T18:23:16.000Z"

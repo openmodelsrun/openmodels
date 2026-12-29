@@ -2,6 +2,7 @@ id: minimax
 name: MiniMax
 description: Chinese AI company providing large language models with strong multilingual and multimodal capabilities. Known for competitive pricing and high-quality text generation.
 website: https://www.minimax.io
+api_documentation: https://platform.minimax.io/docs/api-reference/api-overview
 api_base_url: https://api.minimax.io/v1
 auth_type: api-key
 regions:
@@ -9,4 +10,4 @@ regions:
   - global
 compatibility: openai
 created_at: "2024-01-01T00:00:00.000Z"
-updated_at: "2026-12-29T17:43:28.000Z"
+updated_at: "2026-12-29T18:23:16.000Z"

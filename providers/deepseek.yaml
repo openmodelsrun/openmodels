@@ -2,6 +2,7 @@ id: deepseek
 name: DeepSeek
 description: Chinese AI research company providing direct API access to their DeepSeek family of models with competitive pricing and strong performance on coding and reasoning tasks.
 website: https://www.deepseek.com
+api_documentation: https://api-docs.deepseek.com/
 api_base_url: https://api.deepseek.com/v1
 auth_type: bearer
 regions:
@@ -9,4 +10,4 @@ regions:
   - global
 compatibility: openai
 created_at: "2024-12-01T00:00:00.000Z"
-updated_at: "2026-12-29T17:43:28.000Z"
+updated_at: "2026-12-29T18:23:16.000Z"

@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- All 72 providers now have a required `api_documentation` field linking to an official API reference or quickstart.
 - All 72 providers now include a required `website` link to their official public page, separate from `api_base_url`.
 
 ## [1.31.0] - 2026-12-29
