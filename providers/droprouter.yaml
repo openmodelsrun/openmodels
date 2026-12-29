@@ -12,10 +12,11 @@ description: >-
   receive its content, and their own data rules apply to it.
   Backup billing, and how to turn backups off per request: https://droprouter.com/terms.
   Docs: https://droprouter.com/docs.
+website: https://droprouter.com
 api_base_url: https://droprouter.com/v1
 auth_type: bearer
 # Deployment regions are not published.
 regions: []
 compatibility: openai
 created_at: "2026-12-27T00:00:00.000Z"
-updated_at: "2026-12-28T02:44:11.000Z"
+updated_at: "2026-12-29T17:43:28.000Z"

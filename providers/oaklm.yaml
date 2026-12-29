@@ -21,9 +21,10 @@ description: >-
   or https://api.oaklm.com for Anthropic Messages. OakLM offers prepaid credit and 30-day plans.
   OakLM does not store prompts or replies. Its inference providers may retain content
   under their own policies. See the OakLM Privacy Policy at https://oaklm.com/privacy.
+website: https://oaklm.com
 api_base_url: https://api.oaklm.com/v1
 auth_type: bearer
 regions: []
 compatibility: openai
 created_at: "2026-12-23T00:00:00.000Z"
-updated_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-29T17:43:28.000Z"

@@ -7,6 +7,7 @@
     "id",
     "name",
     "description",
+    "website",
     "api_base_url",
     "auth_type",
     "regions",
@@ -33,6 +34,13 @@
       "description": "Detailed description of the provider's services and offerings",
       "minLength": 10,
       "maxLength": 2000
+    },
+    "website": {
+      "type": "string",
+      "description": "Public HTTPS page for the provider or inference product, separate from the API base URL.",
+      "format": "uri",
+      "pattern": "^https://(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\\.)+[a-z]{2,}(?:/[a-zA-Z0-9._~/-]*)?$",
+      "maxLength": 500
     },
     "api_base_url": {
       "type": "string",

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- All 72 providers now include a required `website` link to their official public page, separate from `api_base_url`.
+
 ## [1.31.0] - 2026-12-29
 
 The registry contains **271 models, 71 providers, and 488 mappings**. This release adds three providers and 25 mappings for existing models. The active catalog lists 484 routes and excludes four mappings for the deprecated [Gemini 4 Argon](models/gemini-4-argon.yaml).
