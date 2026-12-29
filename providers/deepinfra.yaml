@@ -2,6 +2,7 @@ id: deepinfra
 name: Deep Infra
 description: Serverless inference platform offering fast and cost-effective access to popular open-weight models. OpenAI-compatible API with pay-per-token pricing and no minimum commitments.
 website: https://deepinfra.com
+api_documentation: https://docs.deepinfra.com/quickstart
 api_base_url: https://api.deepinfra.com/v1/openai
 auth_type: bearer
 regions:
@@ -9,4 +10,4 @@ regions:
   - eu-west-1
 compatibility: openai
 created_at: "2024-01-01T00:00:00.000Z"
-updated_at: "2026-12-29T17:43:28.000Z"
+updated_at: "2026-12-29T18:23:16.000Z"

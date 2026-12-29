@@ -5,10 +5,11 @@ description: >-
   the named serving partner, whose published rate and context limit apply.
   A Hub weights repository or a private dedicated endpoint is not a shared API route.
 website: https://huggingface.co/docs/inference-providers/en/index
+api_documentation: https://huggingface.co/docs/inference-providers/en/tasks/chat-completion
 api_base_url: https://router.huggingface.co/v1
 auth_type: bearer
 regions:
   - global
 compatibility: openai
 created_at: "2024-01-01T00:00:00.000Z"
-updated_at: "2026-12-29T17:43:28.000Z"
+updated_at: "2026-12-29T18:23:16.000Z"

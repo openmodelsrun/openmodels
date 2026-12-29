@@ -8,10 +8,11 @@ description: >-
   Requests may be served through third-party model providers, which handle them under their own terms.
   Privacy policy: https://www.runcrate.ai/privacy.
 website: https://www.runcrate.ai
+api_documentation: https://www.runcrate.ai/docs/models/chat-completions
 api_base_url: https://api.runcrate.ai/v1
 auth_type: bearer
 # Deployment regions are not published.
 regions: []
 compatibility: openai
 created_at: "2026-11-12T00:00:00.000Z"
-updated_at: "2026-12-29T17:43:28.000Z"
+updated_at: "2026-12-29T18:23:16.000Z"

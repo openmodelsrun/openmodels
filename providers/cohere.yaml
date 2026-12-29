@@ -2,6 +2,7 @@ id: cohere
 name: Cohere
 description: Enterprise AI platform specializing in language models for business applications including RAG, search, and text generation. Offers Command and Embed model families with strong multilingual support.
 website: https://cohere.com
+api_documentation: https://docs.cohere.com/reference/about
 api_base_url: https://api.cohere.com/v2
 auth_type: bearer
 regions:
@@ -10,4 +11,4 @@ regions:
   - global
 compatibility: cohere
 created_at: "2024-01-01T00:00:00.000Z"
-updated_at: "2026-12-29T17:43:28.000Z"
+updated_at: "2026-12-29T18:23:16.000Z"

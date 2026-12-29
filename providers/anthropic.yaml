@@ -2,6 +2,7 @@ id: anthropic
 name: Anthropic
 description: AI safety company providing API access to the Claude family of models, known for helpfulness, harmlessness, and honesty with strong reasoning and analysis capabilities.
 website: https://www.anthropic.com
+api_documentation: https://platform.claude.com/docs/en/api/overview
 api_base_url: https://api.anthropic.com/v1
 auth_type: api-key
 regions:
@@ -9,4 +10,4 @@ regions:
   - eu-west-1
 compatibility: anthropic
 created_at: "2024-01-01T00:00:00.000Z"
-updated_at: "2026-12-29T17:43:28.000Z"
+updated_at: "2026-12-29T18:23:16.000Z"

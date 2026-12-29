@@ -3,10 +3,11 @@ name: Meta AI
 # Source: https://dev.meta.ai/docs/quickstart (verified 2026-10-16)
 description: Meta Model API provides hosted Muse models through an authenticated OpenAI-compatible API. Meta also releases open-weight models for self-hosting and third-party inference providers. Availability is subject to Meta's geographic use policy.
 website: https://dev.meta.ai
+api_documentation: https://dev.meta.ai/docs/quickstart
 api_base_url: https://api.meta.ai/v1
 auth_type: api-key
 regions:
   - global
 compatibility: openai
 created_at: "2024-01-01T00:00:00.000Z"
-updated_at: "2026-12-29T17:43:28.000Z"
+updated_at: "2026-12-29T18:23:16.000Z"
