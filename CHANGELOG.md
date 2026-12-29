@@ -7,9 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.31.0] - 2026-12-29
+
+The registry contains **271 models, 71 providers, and 488 mappings**. This release adds three providers and 25 mappings for existing models. The active catalog lists 484 routes and excludes four mappings for the deprecated [Gemini 4 Argon](models/gemini-4-argon.yaml).
+
 ### Added
 
-- [Flatkey](providers/flatkey.yaml) with [11 mappings](mappings/flatkey/), [MartLLM](providers/martllm.yaml) with [nine](mappings/martllm/), and [DropRouter](providers/droprouter.yaml) with [five](mappings/droprouter/). All 25 mappings identify partner routing. See [GLM-5.4](README.md#overview) for a comparison of their API model IDs and context limits.
+- [Flatkey](providers/flatkey.yaml) with [11 mappings](mappings/flatkey/), [MartLLM](providers/martllm.yaml) with [9](mappings/martllm/), and [DropRouter](providers/droprouter.yaml) with [5](mappings/droprouter/). All 25 routes use partners. See [GLM-5.4](README.md#overview) for a comparison of their API model IDs and context limits.
 
 ### Changed
 
@@ -734,7 +738,8 @@ First stable release of the OpenModels Registry. The schema, file layout, and va
 - Initial project setup
 - Base JSON schemas (model.schema.json, provider.schema.json, mapping.schema.json)
 
-[Unreleased]: https://github.com/openmodelsrun/openmodels/compare/v1.30.0...main
+[Unreleased]: https://github.com/openmodelsrun/openmodels/compare/v1.31.0...main
+[1.31.0]: https://github.com/openmodelsrun/openmodels/compare/v1.30.0...v1.31.0
 [1.30.0]: https://github.com/openmodelsrun/openmodels/compare/v1.29.0...v1.30.0
 [1.29.0]: https://github.com/openmodelsrun/openmodels/compare/v1.28.0...v1.29.0
 [1.28.0]: https://github.com/openmodelsrun/openmodels/releases/tag/v1.28.0

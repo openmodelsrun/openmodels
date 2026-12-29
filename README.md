@@ -4,13 +4,13 @@ OpenModels is a community-maintained registry of AI models and inference provide
 
 **[271 models](models/) · [71 providers](providers/) · [488 mappings](mappings/)**
 
-Snapshot of `main` on December 29, 2026 · [Latest release, v1.30.0](https://github.com/openmodelsrun/openmodels/releases/tag/v1.30.0) · [Changes since the release](https://github.com/openmodelsrun/openmodels/compare/v1.30.0...main)
+[Registry v1.31.0](https://github.com/openmodelsrun/openmodels/releases/tag/v1.31.0) · December 29, 2026 · [Compare with v1.30.0](https://github.com/openmodelsrun/openmodels/compare/v1.30.0...v1.31.0)
 
 [Browse models](https://openmodels.run/models) · [Compare models](https://openmodels.run/compare) · [Explore providers](https://openmodels.run/providers) · [Contribute](#contributing)
 
 ## Overview
 
-Three providers added 25 mappings [since v1.30.0](CHANGELOG.md#unreleased). All 25 use partner routing. For an example, compare the IDs and context windows for [GLM-5.4](models/glm-5-4.yaml).
+[Version 1.31.0](CHANGELOG.md) adds 25 mappings across three new providers. All 25 use partner routing. For an example, compare the IDs and context windows for [GLM-5.4](models/glm-5-4.yaml).
 
 | Provider | New mappings | GLM-5.4 API model ID | Context window (tokens) |
 | --- | ---: | --- | ---: |
@@ -324,7 +324,7 @@ python3 validate_registry.py
 python3 -m unittest discover -v
 ```
 
-The December 29 snapshot passes validation for **831 files**. The validator checks 271 model records, 71 provider records, 488 mappings, and one [extended pricing example](mappings/.example-extended-pricing.yaml). The mapping count excludes this example.
+For v1.31.0, the validator checks **831 files**. These include 271 model records, 71 provider records, 488 mappings, and one [extended pricing example](mappings/.example-extended-pricing.yaml). The mapping count excludes this example.
 
 ```text
 ✅ **Validation Passed**
