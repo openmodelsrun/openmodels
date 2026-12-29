@@ -1,24 +1,30 @@
 # OpenModels Registry
 
-OpenModels is an open registry of AI models and inference providers. The community maintains the data in YAML files and validates them against [JSON schemas](#schemas). Each **mapping** connects a model to a provider and records its API model ID, prices, and limits.
+OpenModels is a community-maintained registry of AI models and inference providers. Use it to compare prices, limits, and API compatibility for the same model across providers. Each **mapping** connects a model to a provider and records the API model ID, pricing, and any route restrictions.
 
-**[Registry v1.30.0](https://github.com/openmodelsrun/openmodels/releases/tag/v1.30.0) · December 27, 2026**
+**[271 models](models/) · [71 providers](providers/) · [488 mappings](mappings/)**
 
-[271 models](models/) · [68 providers](providers/) · [463 mappings](mappings/)
+Snapshot of `main` on December 29, 2026 · [Latest release, v1.30.0](https://github.com/openmodelsrun/openmodels/releases/tag/v1.30.0) · [Changes since the release](https://github.com/openmodelsrun/openmodels/compare/v1.30.0...main)
 
 [Browse models](https://openmodels.run/models) · [Compare models](https://openmodels.run/compare) · [Explore providers](https://openmodels.run/providers) · [Contribute](#contributing)
 
 ## Overview
 
-Version 1.30.0 adds [Arka 1.2 Max](models/arka-1-2-max.yaml), [INTELLECT-4](models/intellect-4.yaml), and [Ling 3.3 Flash](models/ling-3-3-flash.yaml). Three providers joined the registry. [TrustedRouter](mappings/trustedrouter/) lists 48 mappings, [Hackrouter](mappings/hackrouter/) lists two, and [BuildItOmi](mappings/builditomi/) serves Arka 1.2 Max.
+Three providers added 25 mappings [since v1.30.0](CHANGELOG.md#unreleased). All 25 use partner routing. For an example, compare the IDs and context windows for [GLM-5.4](models/glm-5-4.yaml).
 
-[BuildItOmi confirms](https://arka.builditomi.com/docs#limits) a **262,144-token context window** for Arka 1.2 Max. The request and response share that window, and the response alone can use up to **65,536 tokens**. Compare the [mapping](mappings/builditomi/arka-1-2-max.yaml) with the [limits shown on OpenModels](https://openmodels.run/models/arka-1-2-max#route-builditomi).
+| Provider | New mappings | GLM-5.4 API model ID | Context window (tokens) |
+| --- | ---: | --- | ---: |
+| [Flatkey](mappings/flatkey/) | 11 | [`glm-5.4`](mappings/flatkey/glm-5-4.yaml) | 1,000,000 |
+| [MartLLM](mappings/martllm/) | 9 | [`z-ai/glm-5.4`](mappings/martllm/glm-5-4.yaml) | 1,000,000 |
+| [DropRouter](mappings/droprouter/) | 5 | [`glm-5.4`](mappings/droprouter/glm-5-4.yaml) | 1,048,576 |
+
+On the [GLM-5.4 page](https://openmodels.run/models/glm-5-4#providers), compare each provider’s terms and open Quick Start for TypeScript, Python, and cURL examples. [MartLLM](providers/martllm.yaml) and [DropRouter](providers/droprouter.yaml) use dynamic pricing. Their YAML files record the rates at the time of each check.
 
 ## Coverage
 
-The [v1.30.0 release](https://github.com/openmodelsrun/openmodels/tree/v1.30.0) adds 62 mappings and removes 37 obsolete ones, a net increase of 25 since [v1.29.0](https://github.com/openmodelsrun/openmodels/compare/v1.29.0...v1.30.0). See the [changelog](CHANGELOG.md) for changes to prices, endpoints, and [additional billed input](#additional-billed-input).
+The [registry totals](https://api.openmodels.run/api/stats) include models and providers without a current mapping. The 488 mappings connect **206 distinct models to 69 providers**. Model counts use registry IDs, so the two records named Gemma 4 31B each count once.
 
-The 463 mappings connect 206 distinct models to 66 providers. The [live statistics](https://api.openmodels.run/api/stats) count all imported records. On December 27, the [active catalog](https://api.openmodels.run/api/catalog/routes) listed 459 routes because it excludes four mappings for the deprecated [Gemini 4 Argon](models/gemini-4-argon.yaml). Model counts use registry IDs, so the two records named Gemma 4 31B each count once.
+The [active catalog](https://api.openmodels.run/api/catalog/routes) lists **484 routes for 205 models across 69 providers**. It excludes four mappings for the deprecated [Gemini 4 Argon](models/gemini-4-argon.yaml). The registry preserves those records for reference.
 
 | Vendor | Models |
 |--------|--------|
@@ -94,7 +100,7 @@ The 463 mappings connect 206 distinct models to 66 providers. The [live statisti
 
 ### Providers
 
-01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · BuildItOmi · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · Featherless · Fireworks · Google AI Studio · Google Cloud Vertex AI · Groq · Hackrouter · Hetzner Inference API · Hugging Face Inference Providers · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Kunavo · Lambda · Meta AI · MiniMax · Mistral AI · Modal · Moonshot AI · Nebius · NLP Cloud · Novita · NVIDIA NIM · OakLM · OpenAI · OpenCode Go · OpenRouter · OVHcloud AI Endpoints · Perplexity · RainDragon · Reka AI · Replicate · Runcrate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · Sidehop · SiliconFlow · Snowflake Cortex AI · Straitly · Synap by Linkrra · Tinker · Together AI · TrustedRouter · Upstage · Vora Compute · Wafer · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
+01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · BuildItOmi · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · DropRouter · Featherless · Fireworks · Flatkey · Google AI Studio · Google Cloud Vertex AI · Groq · Hackrouter · Hetzner Inference API · Hugging Face Inference Providers · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Kunavo · Lambda · MartLLM · Meta AI · MiniMax · Mistral AI · Modal · Moonshot AI · Nebius · NLP Cloud · Novita · NVIDIA NIM · OakLM · OpenAI · OpenCode Go · OpenRouter · OVHcloud AI Endpoints · Perplexity · RainDragon · Reka AI · Replicate · Runcrate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · Sidehop · SiliconFlow · Snowflake Cortex AI · Straitly · Synap by Linkrra · Tinker · Together AI · TrustedRouter · Upstage · Vora Compute · Wafer · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
 
 ## Structure
 
@@ -203,7 +209,7 @@ The [provider schema](schemas/provider.schema.json) requires `id`, `name`, `desc
 Create `mappings/{provider-id}/{model-id}.yaml`. The [OakLM mapping](mappings/oaklm/deepseek-v4-1-flash-1214.yaml) records the provider's [prepaid rates](https://oaklm.com/models/deepseek-v4.1-flash-1214) and [output limit](https://oaklm.com/terms).
 
 ```yaml
-# Source: https://oaklm.com/models/deepseek-v4.1-flash-1214 (checked 2026-12-27).
+# Source: https://oaklm.com/models/deepseek-v4.1-flash-1214 (checked 2026-12-28).
 # Output limit: https://oaklm.com/terms (checked 2026-12-27).
 model_id: deepseek-v4-1-flash-1214
 provider_id: oaklm
@@ -211,11 +217,11 @@ provider_model_name: deepseek-v4.1-flash-1214
 route_restrictions:
   text_only: true
   source_url: https://oaklm.com/models/deepseek-v4.1-flash-1214
-  checked_at: "2026-12-27"
+  checked_at: "2026-12-28"
 pricing:
-  input_per_million: 0.016
+  input_per_million: 0.018
   output_per_million: 0.09
-  cache_read_per_million: 0.0013
+  cache_read_per_million: 0.0015
   currency: USD
 rate_limits:
   requests_per_minute: null
@@ -224,7 +230,7 @@ context_window_override: 1000000
 maximum_output_tokens: 16384
 available_regions: []
 created_at: "2026-12-23T00:00:00.000Z"
-updated_at: "2026-12-27T00:00:00.000Z"
+updated_at: "2026-12-28T00:00:00.000Z"
 ```
 
 The [mapping schema](schemas/mapping.schema.json) requires `model_id`, `provider_id`, `provider_model_name`, `pricing`, `rate_limits`, `available_regions`, `created_at`, and `updated_at`.
@@ -318,12 +324,12 @@ python3 validate_registry.py
 python3 -m unittest discover -v
 ```
 
-For v1.30.0, the validator checks **803 files**. This includes 271 model records, 68 provider records, 463 mappings, and one [extended pricing example](mappings/.example-extended-pricing.yaml). The mapping count excludes this example.
+The December 29 snapshot passes validation for **831 files**. The validator checks 271 model records, 71 provider records, 488 mappings, and one [extended pricing example](mappings/.example-extended-pricing.yaml). The mapping count excludes this example.
 
 ```text
 ✅ **Validation Passed**
 
-Validated 803 files successfully.
+Validated 831 files successfully.
 ```
 
 If validation fails, the report identifies the file, field, and rejected value. For example, a `context_window` of `-1000` violates the minimum of 1. Correct the YAML and run the validator again.

@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- [Flatkey](providers/flatkey.yaml) with [11 mappings](mappings/flatkey/), [MartLLM](providers/martllm.yaml) with [nine](mappings/martllm/), and [DropRouter](providers/droprouter.yaml) with [five](mappings/droprouter/). All 25 mappings identify partner routing. See [GLM-5.4](README.md#overview) for a comparison of their API model IDs and context limits.
+
+### Changed
+
+- Updated the [Qwen4-35B-A3B mapping on Vora Compute](mappings/vora/qwen4-35b-a3b.yaml) to a 1,048,576-token context window and a 131,072-token response limit.
+- Refreshed prices for all eight [OakLM mappings](mappings/oaklm/) and updated the [DeepSeek V4.1 Flash 1214 example](README.md#adding-a-mapping).
+
 ## [1.30.0] - 2026-12-27
 
 The registry contains **271 models, 68 providers, and 463 mappings**. Since v1.29.0, contributors added 62 mappings and removed 37, a net increase of 25.
@@ -729,28 +738,20 @@ First stable release of the OpenModels Registry. The schema, file layout, and va
 [1.30.0]: https://github.com/openmodelsrun/openmodels/compare/v1.29.0...v1.30.0
 [1.29.0]: https://github.com/openmodelsrun/openmodels/compare/v1.28.0...v1.29.0
 [1.28.0]: https://github.com/openmodelsrun/openmodels/releases/tag/v1.28.0
-[1.2.0]: https://github.com/openmodels/openmodels/compare/v1.0.0...v1.2.0
-[1.0.0]: https://github.com/openmodels/openmodels/compare/v0.9.0...v1.0.0
-[0.9.0]: https://github.com/openmodels/openmodels/compare/v0.8.8...v0.9.0
-[0.8.8]: https://github.com/openmodels/openmodels/compare/v0.8.7...v0.8.8
-[0.8.6]: https://github.com/openmodels/openmodels/compare/v0.8.5...v0.8.6
-[0.8.5]: https://github.com/openmodels/openmodels/compare/v0.8.3...v0.8.5
-[0.8.3]: https://github.com/openmodels/openmodels/compare/v0.8.2...v0.8.3
-[0.8.2]: https://github.com/openmodels/openmodels/compare/v0.8.1...v0.8.2
-[0.8.1]: https://github.com/openmodels/openmodels/compare/v0.8.0...v0.8.1
-[0.8.0]: https://github.com/openmodels/openmodels/compare/v0.7.9...v0.8.0
-[0.7.9]: https://github.com/openmodels/openmodels/compare/v0.7.8...v0.7.9
-[0.7.8]: https://github.com/openmodels/openmodels/compare/v0.7.7...v0.7.8
-[0.7.7]: https://github.com/openmodels/openmodels/compare/v0.7.6...v0.7.7
-[0.7.6]: https://github.com/openmodels/openmodels/compare/v0.7.5...v0.7.6
-[0.7.5]: https://github.com/openmodels/openmodels/compare/v0.7.4...v0.7.5
-[0.7.4]: https://github.com/openmodels/openmodels/compare/v0.7.3...v0.7.4
-[0.7.3]: https://github.com/openmodels/openmodels/compare/v0.7.2...v0.7.3
-[0.7.2]: https://github.com/openmodels/openmodels/compare/v0.7.1...v0.7.2
-[0.7.1]: https://github.com/openmodels/openmodels/compare/v0.7.0...v0.7.1
-[0.7.0]: https://github.com/openmodels/openmodels/compare/v0.6.0...v0.7.0
-[0.6.0]: https://github.com/openmodels/openmodels/compare/v0.4.0...v0.6.0
-[0.4.0]: https://github.com/openmodels/openmodels/compare/v0.3.0...v0.4.0
-[0.3.0]: https://github.com/openmodels/openmodels/compare/v0.2.0...v0.3.0
-[0.2.0]: https://github.com/openmodels/openmodels/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/openmodels/openmodels/releases/tag/v0.1.0
+[1.2.0]: https://github.com/openmodelsrun/openmodels/compare/v1.0.0...v1.2.0
+[1.0.0]: https://github.com/openmodelsrun/openmodels/compare/v0.9.0...v1.0.0
+[0.9.0]: https://github.com/openmodelsrun/openmodels/compare/v0.8.8...v0.9.0
+[0.8.8]: https://github.com/openmodelsrun/openmodels/compare/v0.8.7...v0.8.8
+[0.8.0]: https://github.com/openmodelsrun/openmodels/tree/v0.8.0
+[0.7.8]: https://github.com/openmodelsrun/openmodels/compare/v0.7.7...v0.7.8
+[0.7.7]: https://github.com/openmodelsrun/openmodels/compare/v0.7.6...v0.7.7
+[0.7.6]: https://github.com/openmodelsrun/openmodels/compare/v0.7.5...v0.7.6
+[0.7.5]: https://github.com/openmodelsrun/openmodels/compare/v0.7.4...v0.7.5
+[0.7.4]: https://github.com/openmodelsrun/openmodels/compare/v0.7.3...v0.7.4
+[0.7.3]: https://github.com/openmodelsrun/openmodels/compare/v0.7.2...v0.7.3
+[0.7.2]: https://github.com/openmodelsrun/openmodels/compare/v0.7.1...v0.7.2
+[0.7.1]: https://github.com/openmodelsrun/openmodels/compare/v0.7.0...v0.7.1
+[0.7.0]: https://github.com/openmodelsrun/openmodels/compare/v0.6.0...v0.7.0
+[0.6.0]: https://github.com/openmodelsrun/openmodels/compare/v0.4.0...v0.6.0
+[0.4.0]: https://github.com/openmodelsrun/openmodels/tree/v0.4.0
+[0.2.0]: https://github.com/openmodelsrun/openmodels/tree/v0.2.0
