@@ -2,7 +2,7 @@
 
 OpenModels is a community-maintained registry of AI models and inference providers. Use it to compare prices, limits, and API compatibility for the same model across providers. Each **mapping** connects a model to a provider and records the API model ID, pricing, and any route restrictions.
 
-**[271 models](models/) · [71 providers](providers/) · [488 mappings](mappings/)**
+**[271 models](models/) · [72 providers](providers/) · [495 mappings](mappings/)**
 
 [Registry v1.31.0](https://github.com/openmodelsrun/openmodels/releases/tag/v1.31.0) · December 29, 2026 · [Compare with v1.30.0](https://github.com/openmodelsrun/openmodels/compare/v1.30.0...v1.31.0)
 
@@ -22,9 +22,9 @@ On the [GLM-5.4 page](https://openmodels.run/models/glm-5-4#providers), compare 
 
 ## Coverage
 
-The [registry totals](https://api.openmodels.run/api/stats) include models and providers without a current mapping. The 488 mappings connect **206 distinct models to 69 providers**. Model counts use registry IDs, so the two records named Gemma 4 31B each count once.
+The [registry totals](https://api.openmodels.run/api/stats) include models and providers without a current mapping. The 495 mappings connect **206 distinct models to 70 providers**. Model counts use registry IDs, so the two records named Gemma 4 31B each count once.
 
-The [active catalog](https://api.openmodels.run/api/catalog/routes) lists **484 routes for 205 models across 69 providers**. It excludes four mappings for the deprecated [Gemini 4 Argon](models/gemini-4-argon.yaml). The registry preserves those records for reference.
+The [active catalog](https://api.openmodels.run/api/catalog/routes) lists **491 routes for 205 models across 70 providers**. It excludes four mappings for the deprecated [Gemini 4 Argon](models/gemini-4-argon.yaml). The registry preserves those records for reference.
 
 | Vendor | Models |
 |--------|--------|
@@ -100,7 +100,7 @@ The [active catalog](https://api.openmodels.run/api/catalog/routes) lists **484 
 
 ### Providers
 
-01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · BuildItOmi · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · DropRouter · Featherless · Fireworks · Flatkey · Google AI Studio · Google Cloud Vertex AI · Groq · Hackrouter · Hetzner Inference API · Hugging Face Inference Providers · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Kunavo · Lambda · MartLLM · Meta AI · MiniMax · Mistral AI · Modal · Moonshot AI · Nebius · NLP Cloud · Novita · NVIDIA NIM · OakLM · OpenAI · OpenCode Go · OpenRouter · OVHcloud AI Endpoints · Perplexity · RainDragon · Reka AI · Replicate · Runcrate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · Sidehop · SiliconFlow · Snowflake Cortex AI · Straitly · Synap by Linkrra · Tinker · Together AI · TrustedRouter · Upstage · Vora Compute · Wafer · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
+01.AI · AI21 Labs · Alibaba Model Studio · Amazon Bedrock · Anthropic · Anyscale · Azure AI · Baseten · BroadNet Inference · BuildItOmi · Cerebras · Cloudflare Workers AI · Cohere · Deep Infra · DeepSeek · DropRouter · Featherless · Fireworks · Flatkey · Google AI Studio · Google Cloud Vertex AI · Groq · Hackrouter · Hetzner Inference API · Hugging Face Inference Providers · Hyperbolic · IBM watsonx.ai · InclusionAI · Inference.net · Kunavo · Lambda · MartLLM · Meta AI · MiniMax · Mistral AI · Modal · Moonshot AI · Nebius · NLP Cloud · Novita · NVIDIA NIM · OakLM · OpenAI · OpenCode Go · OpenRouter · OVHcloud AI Endpoints · Perplexity · RainDragon · Reka AI · Replicate · Runcrate · Sakana AI · SambaNova · Sarvam AI · Sber · Scaleway · Sidehop · SiliconFlow · Snowflake Cortex AI · Straitly · Synap by Linkrra · Tinker · Together AI · TrustedRouter · Upstage · Vora Compute · Wafer · xAI · Xiaomi MiMo · Yandex Cloud · Z.AI · Zhipu AI
 
 ## Structure
 
