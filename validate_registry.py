@@ -185,6 +185,15 @@ class RegistryValidator:
                 actual=actual
             ))
         
+        if not errors and schema_type == "provider":
+            if data["website"].rstrip("/") == data["api_base_url"].rstrip("/"):
+                errors.append(ValidationError(
+                    field="website",
+                    message="Website must link to the public provider page.",
+                    expected="a website separate from api_base_url",
+                    actual=data["website"],
+                ))
+
         return ValidationResult(
             valid=len(errors) == 0,
             errors=errors

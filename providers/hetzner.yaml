@@ -3,10 +3,11 @@
 id: hetzner
 name: Hetzner Inference API
 description: Managed inference on Hetzner infrastructure in the EU. A project inference token grants metered access to OpenAI-compatible endpoints and the Anthropic Messages API. Hetzner does not retain prompts or generated responses.
+website: https://www.hetzner.com/ai/inference-api/
 api_base_url: https://inference.hetzner.com/v1
 auth_type: bearer
 regions:
   - eu
 compatibility: openai
 created_at: "2026-12-01T00:00:00.000Z"
-updated_at: "2026-12-08T00:00:00.000Z"
+updated_at: "2026-12-29T17:43:28.000Z"

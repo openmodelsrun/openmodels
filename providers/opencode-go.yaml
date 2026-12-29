@@ -9,9 +9,10 @@ description: >-
   and compatible API clients. Use an OpenCode API key with an active Go
   plan. Models share a monthly allowance with weekly and five-hour limits.
   If you enable Use balance, requests beyond those limits can incur extra charges.
+website: https://opencode.ai/console/go
 api_base_url: https://opencode.ai/inference/go/openai/v1
 auth_type: bearer
 regions: []
 compatibility: openai
 created_at: "2026-12-24T00:00:00.000Z"
-updated_at: "2026-12-24T00:00:00.000Z"
+updated_at: "2026-12-29T17:43:28.000Z"
