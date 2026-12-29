@@ -5,6 +5,7 @@ name: Cloudflare Workers AI
 description: Cloudflare-hosted inference via Workers bindings or the account-specific REST API. Replace YOUR_ACCOUNT_ID in the base URL with your Cloudflare account ID and authenticate with a bearer token. The daily neuron allowance applies only to eligible usage; some models require paid billing.
 website: https://www.cloudflare.com/products/workers-ai/
 api_documentation: https://developers.cloudflare.com/workers-ai/configuration/open-ai-compatibility/
+pricing_url: https://developers.cloudflare.com/workers-ai/platform/pricing/
 api_base_url: https://api.cloudflare.com/client/v4/accounts/YOUR_ACCOUNT_ID/ai/v1
 auth_type: bearer
 regions:
@@ -13,4 +14,4 @@ regions:
   - global
 compatibility: openai
 created_at: "2024-01-01T00:00:00.000Z"
-updated_at: "2026-12-29T18:23:16.000Z"
+updated_at: "2026-12-29T18:38:55.000Z"

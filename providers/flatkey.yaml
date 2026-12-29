@@ -14,10 +14,11 @@ description: >-
   Privacy Policy: https://flatkey.ai/privacy. Docs: https://docs.flatkey.ai.
 website: https://flatkey.ai
 api_documentation: https://docs.flatkey.ai
+pricing_url: https://flatkey.ai/models
 api_base_url: https://router.flatkey.ai/v1
 auth_type: bearer
 # Deployment regions are not published.
 regions: []
 compatibility: openai
 created_at: "2026-12-29T00:00:00.000Z"
-updated_at: "2026-12-29T18:23:16.000Z"
+updated_at: "2026-12-29T18:38:55.000Z"

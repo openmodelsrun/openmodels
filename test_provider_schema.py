@@ -17,10 +17,11 @@ class ProviderLinksTest(unittest.TestCase):
         alternate = "https://example.org/api/v2"
         with TemporaryDirectory() as directory:
             path = Path(directory) / "provider.yaml"
-            for field in ("website", "api_documentation"):
+            for field in ("website", "api_documentation", "pricing_url"):
                 for url in (None, "http://example.org", "https://user@example.org",
                             "https://example.org/?token=value", "/docs",
-                            self.provider["api_base_url"] + "/", alternate):
+                            self.provider["api_base_url"] + "/", alternate, alternate + "#pricing",
+                            "https://example.org/pricing#bad%XX"):
                     with self.subTest(field=field, url=url):
                         data = dict(self.provider, additional_api_base_urls=[alternate])
                         if url is None:
@@ -31,6 +32,12 @@ class ProviderLinksTest(unittest.TestCase):
                         result = self.validator.check_schema(path, "provider")
                         self.assertFalse(result.valid)
                         self.assertIn(field, [e.field for e in result.errors])
+
+    def test_pricing_can_link_to_a_section(self):
+        for section in ("pricing", "model-apis", "%E4%BB%B7%E6%A0%BC"):
+            self.validator.provider_validator.validate({
+                **self.provider, "pricing_url": f"https://example.org/plans#{section}",
+            })
 
     def test_public_product_page_is_valid(self):
         self.validator.provider_validator.validate({

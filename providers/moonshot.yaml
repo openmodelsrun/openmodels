@@ -3,6 +3,7 @@ name: Moonshot AI
 description: Chinese AI company behind the Kimi series of models, known for ultra-long context windows and strong reasoning capabilities. Offers OpenAI-compatible API access.
 website: https://platform.kimi.ai
 api_documentation: https://platform.kimi.ai/docs/get-your-api-key
+pricing_url: https://platform.kimi.ai/docs/pricing/chat
 api_base_url: https://api.moonshot.ai/v1
 auth_type: api-key
 regions:
@@ -10,4 +11,4 @@ regions:
   - global
 compatibility: openai
 created_at: "2024-01-01T00:00:00.000Z"
-updated_at: "2026-12-29T18:23:16.000Z"
+updated_at: "2026-12-29T18:38:55.000Z"

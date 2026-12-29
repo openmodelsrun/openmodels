@@ -5,6 +5,8 @@ website: https://lambda.com
 # Lambda is winding down its Inference API. The current reference covers Lambda Cloud.
 # https://lambda.com/inference
 api_documentation: https://docs.lambda.com/api/cloud
+# Current GPU cloud rates for deploying models on Lambda.
+pricing_url: https://lambda.com/pricing
 api_base_url: https://api.lambda.chat/v1
 auth_type: bearer
 regions:
@@ -12,4 +14,4 @@ regions:
   - us-west-2
 compatibility: openai
 created_at: "2024-01-01T00:00:00.000Z"
-updated_at: "2026-12-29T18:23:16.000Z"
+updated_at: "2026-12-29T18:38:55.000Z"

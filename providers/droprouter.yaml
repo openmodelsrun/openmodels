@@ -14,10 +14,11 @@ description: >-
   Docs: https://droprouter.com/docs.
 website: https://droprouter.com
 api_documentation: https://droprouter.com/docs
+pricing_url: https://droprouter.com/models
 api_base_url: https://droprouter.com/v1
 auth_type: bearer
 # Deployment regions are not published.
 regions: []
 compatibility: openai
 created_at: "2026-12-27T00:00:00.000Z"
-updated_at: "2026-12-29T18:23:16.000Z"
+updated_at: "2026-12-29T18:38:55.000Z"

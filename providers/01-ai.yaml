@@ -3,6 +3,7 @@ name: 01.AI
 description: Chinese AI company founded by Kai-Fu Lee, developing the Yi family of large language models. Offers Yi-Lightning and other models through their API platform with strong performance in Chinese, math, and coding tasks.
 website: https://www.lingyiwanwu.com/en/index.html
 api_documentation: https://platform.lingyiwanwu.com/docs/api-reference
+pricing_url: https://platform.lingyiwanwu.com/docs#%E6%A8%A1%E5%9E%8B%E4%B8%8E%E8%AE%A1%E8%B4%B9
 api_base_url: https://api.lingyiwanwu.com/v1
 auth_type: bearer
 regions:
@@ -10,4 +11,4 @@ regions:
   - global
 compatibility: openai
 created_at: "2024-01-01T00:00:00.000Z"
-updated_at: "2026-12-29T18:23:16.000Z"
+updated_at: "2026-12-29T18:38:55.000Z"

@@ -189,8 +189,8 @@ class RegistryValidator:
             endpoints = {url.rstrip("/") for url in (
                 data["api_base_url"], *data.get("additional_api_base_urls", [])
             )}
-            for field in ("website", "api_documentation"):
-                if data[field].rstrip("/") in endpoints:
+            for field in ("website", "api_documentation", "pricing_url"):
+                if data[field].partition("#")[0].rstrip("/") in endpoints:
                     errors.append(ValidationError(
                         field=field,
                         message=f"{field} must link to a public page.",

@@ -3,6 +3,7 @@ name: Google AI Studio
 description: Google's developer platform for accessing Gemini and Gemma models via OpenAI-compatible API. Free tier available with generous rate limits. Data may be used for training outside EU/EEA/UK/CH regions.
 website: https://aistudio.google.com
 api_documentation: https://aistudio.google.com/docs/openai
+pricing_url: https://aistudio.google.com/docs/pricing
 api_base_url: https://generativelanguage.googleapis.com/v1beta/openai
 auth_type: api-key
 regions:
@@ -11,4 +12,4 @@ regions:
   - global
 compatibility: openai
 created_at: "2024-01-01T00:00:00.000Z"
-updated_at: "2026-12-29T18:23:16.000Z"
+updated_at: "2026-12-29T18:38:55.000Z"

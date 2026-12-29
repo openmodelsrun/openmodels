@@ -9,6 +9,7 @@ description: >-
   Data handling policy: https://straitly.ai/privacy. Data retention docs: https://straitly.ai/docs/data-retention.
 website: https://straitly.ai
 api_documentation: https://straitly.ai/docs/quickstart
+pricing_url: https://straitly.ai/pricing
 api_base_url: https://api.straitly.ai/v1
 auth_type: bearer
 regions:
@@ -16,4 +17,4 @@ regions:
   - global
 compatibility: openai
 created_at: "2026-12-01T00:00:00.000Z"
-updated_at: "2026-12-29T18:23:16.000Z"
+updated_at: "2026-12-29T18:38:55.000Z"

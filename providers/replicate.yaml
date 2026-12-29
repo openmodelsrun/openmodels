@@ -3,6 +3,7 @@ name: Replicate
 description: Cloud platform for running open-source AI models with a simple API. Hosts over 1000 community models with serverless GPU inference, pay-per-second pricing, and no infrastructure management required.
 website: https://replicate.com
 api_documentation: https://replicate.com/docs/reference/http
+pricing_url: https://replicate.com/pricing
 api_base_url: https://api.replicate.com/v1
 auth_type: bearer
 regions:
@@ -10,4 +11,4 @@ regions:
   - us-west-2
 compatibility: custom
 created_at: "2024-01-01T00:00:00.000Z"
-updated_at: "2026-12-29T18:23:16.000Z"
+updated_at: "2026-12-29T18:38:55.000Z"
