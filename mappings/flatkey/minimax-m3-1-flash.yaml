@@ -1,0 +1,18 @@
+# Prices and context window: https://flatkey.ai/api/models/price-index (public JSON, no key; checked 2026-12-29, 04:53 UTC).
+# Model page: https://flatkey.ai/models/MiniMax-M3.1-Flash
+model_id: minimax-m3-1-flash
+provider_id: flatkey
+provider_model_name: MiniMax-M3.1-Flash
+pricing:
+  input_per_million: 0.12
+  output_per_million: 0.48
+  cache_read_per_million: 0.012
+  cache_write_per_million: 0.12
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 1000000
+available_regions: []
+created_at: "2026-12-29T00:00:00.000Z"
+updated_at: "2026-12-29T00:00:00.000Z"
