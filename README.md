@@ -192,6 +192,7 @@ description: >-
   See the OakLM Privacy Policy at https://oaklm.com/privacy.
 website: https://oaklm.com
 api_documentation: https://oaklm.com/docs
+pricing_url: https://oaklm.com/models
 api_base_url: https://api.oaklm.com/v1
 auth_type: bearer
 regions: []
@@ -200,10 +201,11 @@ created_at: "2026-12-23T00:00:00.000Z"
 updated_at: "2026-12-27T00:00:00.000Z"
 ```
 
-The [provider schema](schemas/provider.schema.json) requires `id`, `name`, `description`, `website`, `api_documentation`, `api_base_url`, `auth_type`, `regions`, `compatibility`, `created_at`, and `updated_at`.
+The [provider schema](schemas/provider.schema.json) requires `id`, `name`, `description`, `website`, `api_documentation`, `pricing_url`, `api_base_url`, `auth_type`, `regions`, `compatibility`, `created_at`, and `updated_at`.
 
 - Set `website` to the official public HTTPS page for the provider or inference product. Use a direct link without tracking parameters. Keep the SDK endpoint in `api_base_url`.
 - Set `api_documentation` to the official HTTPS API reference or quickstart for the service. Use a direct link without tracking parameters.
+- Set `pricing_url` to the official product pricing page, model price table or billing guide. A fragment such as `#pricing` can link directly to the relevant section. Keep per-model prices in the mappings.
 - `auth_type` accepts `bearer`, `api-key`, `oauth2`, `basic`, or `none`.
 - `compatibility` accepts `openai`, `anthropic`, `google`, `cohere`, or `custom`.
 - Use `regions: []` when the provider's deployment regions are unpublished. Use `global` only for documented global availability.
@@ -343,7 +345,7 @@ To find prices that may need review, run `python3 check_pricing_freshness.py --a
 ## Schemas
 
 - [Model schema](schemas/model.schema.json) covers capabilities, context, licensing, lifecycle, and benchmarks.
-- [Provider schema](schemas/provider.schema.json) covers the official website, API documentation, API access, authentication, compatibility, and regions.
+- [Provider schema](schemas/provider.schema.json) covers the official website, API documentation, pricing page, API access, authentication, compatibility, and regions.
 - [Mapping schema](schemas/mapping.schema.json) covers provider model IDs, prices, limits, and availability.
 
 ## GitHub Actions

@@ -3,6 +3,7 @@ name: Inference.net
 description: Distributed AI inference network providing affordable access to open-source language models through a decentralized GPU marketplace, offering OpenAI-compatible API endpoints with competitive per-token pricing.
 website: https://inference.net
 api_documentation: https://inference.net/docs/api/quickstart/
+pricing_url: https://inference.net/models/
 api_base_url: https://api.inference.net/v1
 auth_type: api-key
 regions:
@@ -10,4 +11,4 @@ regions:
   - eu-west-1
 compatibility: openai
 created_at: "2025-01-10T00:00:00.000Z"
-updated_at: "2026-12-29T18:23:16.000Z"
+updated_at: "2026-12-29T18:38:55.000Z"

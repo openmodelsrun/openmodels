@@ -14,6 +14,7 @@ description: >-
   This listing does not guarantee exclusively local request handling or zero retention. Data handling policy: https://synap402.com/privacy.
 website: https://synap402.com
 api_documentation: https://synap402.com/docs
+pricing_url: https://synap402.com/pricing#modelPrices
 api_base_url: https://synap402.com/v1
 auth_type: bearer
 regions:
@@ -21,4 +22,4 @@ regions:
   - global
 compatibility: openai
 created_at: "2026-10-21T00:00:00.000Z"
-updated_at: "2026-12-29T18:23:16.000Z"
+updated_at: "2026-12-29T18:38:55.000Z"

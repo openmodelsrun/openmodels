@@ -3,10 +3,11 @@ name: Xiaomi MiMo
 description: Xiaomi's AI inference platform providing access to the MiMo family of models via an OpenAI-compatible API endpoint. Offers flagship agentic and multimodal models with competitive pricing.
 website: https://mimo.mi.com
 api_documentation: https://mimo.mi.com/docs/en-US/quick-start/summary/first-api-call
+pricing_url: https://mimo.mi.com/docs/en-US/price/pay-as-you-go
 api_base_url: https://mimo.xiaomi.com/api/v1
 auth_type: api-key
 regions:
   - global
 compatibility: openai
 created_at: "2026-03-18T00:00:00.000Z"
-updated_at: "2026-12-29T18:23:16.000Z"
+updated_at: "2026-12-29T18:38:55.000Z"

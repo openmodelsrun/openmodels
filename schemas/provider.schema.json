@@ -9,6 +9,7 @@
     "description",
     "website",
     "api_documentation",
+    "pricing_url",
     "api_base_url",
     "auth_type",
     "regions",
@@ -48,6 +49,13 @@
       "description": "Official HTTPS API reference or quickstart for this provider.",
       "format": "uri",
       "pattern": "^https://(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\\.)+[a-z]{2,}(?:/[a-zA-Z0-9._~/-]*)?$",
+      "maxLength": 500
+    },
+    "pricing_url": {
+      "type": "string",
+      "description": "Official HTTPS pricing page, model catalog or billing guide for this provider.",
+      "format": "uri",
+      "pattern": "^https://(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\\.)+[a-z]{2,}(?:/[a-zA-Z0-9._~/-]*)?(?:#(?:[a-zA-Z0-9._~-]|%[0-9a-fA-F]{2})+)?$",
       "maxLength": 500
     },
     "api_base_url": {
