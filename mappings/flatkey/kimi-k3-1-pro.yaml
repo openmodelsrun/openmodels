@@ -1,0 +1,22 @@
+# Prices and context window: https://flatkey.ai/api/models/price-index (public JSON, no key; checked 2026-12-29, 04:53 UTC).
+# Model page: https://flatkey.ai/models/kimi-k3.1-pro
+model_id: kimi-k3-1-pro
+provider_id: flatkey
+provider_model_name: kimi-k3.1-pro
+pricing:
+  input_per_million: 2
+  output_per_million: 10
+  cache_read_per_million: 0.2
+  cache_write_per_million: 2
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 1048576
+available_regions: []
+route_restrictions:
+  routing: partner
+  source_url: https://docs.flatkey.ai/reference/faq#which-provider-handles-my-requests
+  checked_at: "2026-12-29"
+created_at: "2026-12-29T00:00:00.000Z"
+updated_at: "2026-12-29T00:00:00.000Z"

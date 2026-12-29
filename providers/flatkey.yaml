@@ -1,0 +1,21 @@
+# Sources checked 2026-12-29:
+# https://docs.flatkey.ai (address, key, request formats)
+# https://flatkey.ai/api/models/price-index (prices and context windows; public JSON, no key)
+# https://flatkey.ai/privacy (data handling, sections 3, 8 and 9)
+id: flatkey
+name: Flatkey
+description: >-
+  AI infrastructure platform from Flatkey Inc. with one prepaid API key for image, video and text models
+  of several makers, such as Nano Banana 3, GPT Image, Seedance, Kling, Gemini and DeepSeek.
+  Pay per use without a monthly fee. The current prices, in USD, are in a public list that needs no key:
+  https://flatkey.ai/api/models/price-index. Some models that are not mapped here cost more at peak hours
+  or for long inputs, and the list marks them.
+  To complete a request, its content may be sent to third-party model and technical services.
+  Privacy Policy: https://flatkey.ai/privacy. Docs: https://docs.flatkey.ai.
+api_base_url: https://router.flatkey.ai/v1
+auth_type: bearer
+# Deployment regions are not published.
+regions: []
+compatibility: openai
+created_at: "2026-12-29T00:00:00.000Z"
+updated_at: "2026-12-29T00:00:00.000Z"
