@@ -1,16 +1,17 @@
-# Sources checked 2026-12-24:
+# Sources checked 2026-12-30:
 # https://www.kimi.ai/blog/kimi-k3-2-flash
 # https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
+# https://openrouter.ai/moonshotai/kimi-k3.2-flash
+# https://api.martllm.com/v1/models/moonshotai/kimi-k3.2-flash
 # https://opencode.ai/console/go
 id: kimi-k3-2-flash
 name: Kimi K3.2 Flash
 description: >-
   Moonshot AI's first Flash model for everyday work and parallel coding
   tasks. It accepts text, images, and video, supports tool calls, and has
-  a 1M-token context window. OpenCode Go subscribers can access the model
-  via the API using kimi-k3.2-flash. It is also available in Kimi Work,
-  Kimi Code, and Kimi chat. Direct API access from Moonshot requires
-  contacting its sales team.
+  a 1M-token context window. Use kimi-k3.2-flash with the Kimi API or
+  OpenCode Go, and moonshotai/kimi-k3.2-flash with OpenRouter or MartLLM.
+  It is also available in Kimi Work, Kimi Code, and Kimi chat.
 capabilities:
   - chat
   - completion
@@ -32,4 +33,4 @@ country: cn
 release_date: "2026-12-22"
 lifecycle_status: active
 created_at: "2026-12-22T00:00:00.000Z"
-updated_at: "2026-12-24T00:00:00.000Z"
+updated_at: "2026-12-30T00:00:00.000Z"
