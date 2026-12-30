@@ -88,14 +88,21 @@
         "none"
       ]
     },
+    "processing_policy_url": {
+      "type": "string",
+      "description": "Official privacy policy identifying processing locations for the service as a whole.",
+      "format": "uri",
+      "pattern": "^https://(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\\.)+[a-z]{2,}(?:/[a-zA-Z0-9._~/-]*)?$",
+      "maxLength": 500
+    },
     "regions": {
       "type": "array",
-      "description": "Published deployment regions or availability zones where the provider operates. An empty array indicates unpublished regions.",
+      "description": "Provider-level processing locations. These do not imply model availability or a choice of data residency. An empty array indicates unpublished locations.",
       "uniqueItems": true,
       "items": {
         "type": "string",
-        "description": "Named region, 'eu' for EU-wide service without a specified zone, or 'global'.",
-        "pattern": "^([a-z]{2}-[a-z]+-\\d+|eu|global)$",
+        "description": "A named zone, a supported country code (us, ca, kr, in), eu for the European Union, or global.",
+        "pattern": "^([a-z]{2}-[a-z]+-\\d+|us|ca|kr|eu|in|global)$",
         "minLength": 1,
         "maxLength": 50
       }
