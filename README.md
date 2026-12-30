@@ -208,7 +208,8 @@ The [provider schema](schemas/provider.schema.json) requires `id`, `name`, `desc
 - Set `pricing_url` to the official product pricing page, model price table or billing guide. A fragment such as `#pricing` can link directly to the relevant section. Keep per-model prices in the mappings.
 - `auth_type` accepts `bearer`, `api-key`, `oauth2`, `basic`, or `none`.
 - `compatibility` accepts `openai`, `anthropic`, `google`, `cohere`, or `custom`.
-- Use `regions: []` when the provider's deployment regions are unpublished. Use `global` only for documented global availability.
+- Use `regions: []` when the provider's processing locations are unpublished. Use `global` only for documented global availability.
+- When a privacy policy lists processing locations for the service as a whole, link it with `processing_policy_url`. Use the published country or region codes (`us`, `ca`, `kr`, `eu`, `in`) without inventing cloud zones. Keep `available_regions: []` on each mapping until the provider publishes model-specific locations. See [BroadNet](providers/broadnet.yaml).
 
 ### Adding a Mapping
 
