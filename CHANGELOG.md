@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- [Kimi K3.2 Flash](models/kimi-k3-2-flash.yaml) now has metered routes on [Moonshot AI](mappings/moonshot/kimi-k3-2-flash.yaml) and [OpenRouter](mappings/openrouter/kimi-k3-2-flash.yaml) alongside MartLLM and OpenCode Go.
 - BroadNet Inference now lists five service-wide processing locations and links to its privacy policy. Individual model regions remain undisclosed.
 - All 72 providers now include a required `pricing_url` linking to their official pricing information.
 - All 72 providers now have a required `api_documentation` field linking to an official API reference or quickstart.
