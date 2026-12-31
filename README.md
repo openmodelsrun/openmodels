@@ -246,7 +246,7 @@ The [mapping schema](schemas/mapping.schema.json) requires `model_id`, `provider
 - Set `context_window_override` when the provider confirms the route's context window, even if it equals the model default. See [Arka 1.2 Max on BuildItOmi](mappings/builditomi/arka-1-2-max.yaml). When only the model default is known, omit the field or set it to `null`.
 - Use `maximum_output_tokens` for the provider's published per-response limit. Cite the source and enter a positive integer up to 10,000,000. Omit the field or set it to `null` when unknown.
 - Both `requests_per_minute` and `tokens_per_minute` are required under `rate_limits`. Use positive integers or `null` for unpublished or account-specific limits.
-- List only regions covered by the provider's `regions`. Use `available_regions: []` when the deployment regions for this model are unpublished.
+- List only regions covered by the provider's `regions`. When the provider confirms a US or EU deployment for this model without specifying a zone, use `us` or `eu` respectively. Keep `available_regions: []` if the provider publishes no location for this model.
 
 #### Route restrictions
 

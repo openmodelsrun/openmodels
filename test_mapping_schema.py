@@ -26,6 +26,39 @@ class MappingOutputLimitTest(unittest.TestCase):
                 self.assertFalse(self.validator.is_valid({**self.mapping, "maximum_output_tokens": limit}))
 
 
+class MappingRegionsTest(unittest.TestCase):
+    def setUp(self):
+        root = Path(__file__).resolve().parent
+        self.registry = RegistryValidator(root)
+        self.mapping = yaml.safe_load((root / "mappings/.example-extended-pricing.yaml").read_text())
+
+    def test_published_and_unspecified_regions(self):
+        validator = self.registry.mapping_validator
+        for regions in ([], ["us"], ["us", "eu"], ["us-east-1"], ["global"]):
+            with self.subTest(regions=regions):
+                validator.validate({**self.mapping, "available_regions": regions})
+        for regions in (["US"], ["usa"], ["zz"], ["us", "us"], ["us-east"]):
+            with self.subTest(regions=regions):
+                self.assertFalse(validator.is_valid({**self.mapping, "available_regions": regions}))
+
+    def test_us_mapping_requires_provider_coverage(self):
+        with TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            self.registry.registry_path = base
+            for folder in ("providers", "models", "mappings"):
+                (base / folder).mkdir()
+            (base / "models/m.yaml").write_text("id: m\n")
+            (base / "mappings/m.yaml").write_text("model_id: m\nprovider_id: p\navailable_regions: [us]\n")
+            provider = base / "providers/p.yaml"
+            for regions in (["us"], ["global"]):
+                with self.subTest(regions=regions):
+                    provider.write_text(yaml.safe_dump({"id": "p", "regions": regions}))
+                    self.assertEqual(self.registry.check_referential_integrity(), [])
+            provider.write_text("id: p\nregions: [eu]\n")
+            errors = self.registry.check_referential_integrity()
+            self.assertIn("available_regions not declared by provider p: us", errors[0])
+
+
 class RouteRestrictionsTest(unittest.TestCase):
     def setUp(self):
         root = Path(__file__).resolve().parent
