@@ -1,0 +1,25 @@
+# Selected enterprise teams only. Use POST /v1/responses.
+# Beta rates (50% off list) for prompts below 256,000 tokens.
+# At >= 256,000 prompt tokens the entire request uses $2 input, $0.20
+# cached input and $6 output per million tokens.
+model_id: grok-5-beta
+provider_id: xai
+provider_model_name: grok-5-beta
+route_restrictions:
+  api_base_url: https://api.grok.com/v1
+  source_url: https://docs.grok.com/developers/grok-5-beta
+  checked_at: "2027-01-01"
+pricing:
+  input_per_million: 1
+  output_per_million: 3
+  cache_read_per_million: 0.1
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: null
+maximum_output_tokens: 128000
+available_regions:
+  - global
+created_at: "2026-12-31T00:00:00.000Z"
+updated_at: "2027-01-01T00:00:00.000Z"
