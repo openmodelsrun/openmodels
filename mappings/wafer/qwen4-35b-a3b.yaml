@@ -1,5 +1,5 @@
 # Prices: https://www.wafer.ai/pricing.json (public, no login; checked 2027-01-01).
-# Model id and context window: https://pass.wafer.ai/v1/models (public, no login; checked 2027-01-01).
+# Model ID and token limits: https://pass.wafer.ai/v1/models/Qwen4-35B-A3B (public, no login; checked 2027-01-01).
 model_id: qwen4-35b-a3b
 provider_id: wafer
 provider_model_name: Qwen4-35B-A3B
@@ -12,6 +12,7 @@ rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 context_window_override: 262144
+maximum_output_tokens: 131072
 available_regions: []
 created_at: "2027-01-01T00:00:00.000Z"
 updated_at: "2027-01-01T00:00:00.000Z"
