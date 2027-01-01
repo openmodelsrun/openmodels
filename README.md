@@ -2,7 +2,7 @@
 
 OpenModels is a community-maintained registry of AI models and inference providers. Use it to compare prices, limits, and API compatibility for the same model across providers. Each **mapping** connects a model to a provider and records the API model ID, pricing, and any route restrictions.
 
-**[271 models](models/) · [72 providers](providers/) · [497 mappings](mappings/)**
+**[273 models](models/) · [72 providers](providers/) · [498 mappings](mappings/)**
 
 [Registry v1.31.0](https://github.com/openmodelsrun/openmodels/releases/tag/v1.31.0) · December 29, 2026 · [Compare with v1.30.0](https://github.com/openmodelsrun/openmodels/compare/v1.30.0...v1.31.0)
 
@@ -22,9 +22,9 @@ On the [GLM-5.4 page](https://openmodels.run/models/glm-5-4#providers), compare 
 
 ## Coverage
 
-The [registry totals](https://api.openmodels.run/api/stats) include models and providers without a current mapping. The 497 mappings connect **206 distinct models to 70 providers**. Model counts use registry IDs, so the two records named Gemma 4 31B each count once.
+The [registry totals](https://api.openmodels.run/api/stats) include models and providers without a current mapping. The 498 mappings connect **207 distinct models to 70 providers**. Model counts use registry IDs, so the two records named Gemma 4 31B each count once.
 
-The [active catalog](https://api.openmodels.run/api/catalog/routes) lists **493 routes for 205 models across 70 providers**. It excludes four mappings for the deprecated [Gemini 4 Argon](models/gemini-4-argon.yaml). The registry preserves those records for reference.
+The [active catalog](https://api.openmodels.run/api/catalog/routes) lists **494 routes for 206 models across 70 providers**. It excludes four mappings for the deprecated [Gemini 4 Argon](models/gemini-4-argon.yaml). The registry preserves those records for reference.
 
 | Vendor | Models |
 |--------|--------|
@@ -32,7 +32,7 @@ The [active catalog](https://api.openmodels.run/api/catalog/routes) lists **493 
 | OpenAI | GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6.1 Sol, GPT-6 Sol, GPT-6 Luna, GPT-6 Astra, GPT-5.6 Terra, GPT-5.6 Sol, GPT-5.6 Luna, GPT-5.5, GPT-5.4 Mini, GPT-OSS 120B, GPT-OSS 20B, GPT-5.4, GPT-5.5 Pro, GPT-5, GPT-4 |
 | Anthropic | Claude Opus 5.6, Claude Sonnet 5.6, Claude Fable 5.2, Claude Haiku 5.5, Claude Sonnet 5.5, Claude Opus 5.5, Claude Fable 5.1, Claude Opus 5, Claude Sonnet 5, Claude Mythos 5, Claude Fable 5, Claude Opus 4.8, Claude Opus 4.7, Claude Sonnet 4.6, Claude Opus 4.6, Claude Sonnet 4.5, Claude Haiku 4.5, Claude 3 Opus |
 | Google | Gemini Helium, Gemini 4 Neon, Gemini 4 Hydrogen, Gemini 4 Carbon, Gemini 4 Argon, Gemini 3.8 Flash, Gemini 3.7 Flash, Gemini 3.6 Flash, Gemini 3.5 Flash-Lite, Gemini 3.5 Flash Cyber, Gemini 3.5 Pro, Gemini 3.5 Flash, Gemini 3.1 Pro, Gemini 3.1 Flash-Lite, Gemini 3 Flash, Gemini 2.5 Pro, Gemini 2.5 Flash, DiffusionGemma, Gemma 4 E2B, Gemma 4 E4B, Gemma 4 12B, Gemma 4 26B, Gemma 4 31B ([`gemma-4`](models/gemma-4.yaml), [`gemma-4-31b`](models/gemma-4-31b.yaml)), Gemma 3 1B, Gemma 3 4B, Gemma 3 12B, Gemma 3 27B |
-| xAI | Grok 4.7, Grok 4.6, Grok 4.5, Grok 4.3, Grok 4.20, Grok 4.1 Fast, Grok 4 |
+| xAI | Grok 5 Beta, Grok 4.7, Grok 4.6, Grok 4.5, Grok 4.3, Grok 4.20, Grok 4.1 Fast, Grok 4 |
 | DeepSeek | DeepSeek V4.1 Flash 1214, DeepSeek V4.1 Flash 1017, DeepSeek V4 Flash 0731, DeepSeek V4 Flash Vision Exp, DeepSeek V4 Pro, DeepSeek V4 Flash, DeepSeek V4, DeepSeek R1, DeepSeek V3 |
 | Meta | Muse Ember 1.1, Muse Ember, Muse Glimmer 1.5, Muse Glimmer 30B, Muse Spark 1.3, Muse Spark 1.2, Muse Spark 1.1, Muse Spark Open, Muse Spark, Muse Wonder Full, Muse Wonder, Llama 4 Scout, Llama 4 Maverick, Llama 3.3 70B Instruct, Llama 3.2 3B Instruct, Llama 3.2 11B Vision Instruct, Llama 3.2 90B Vision Instruct, Llama 3.1 8B Instruct |
 | Kakao | Kanana-2-o-1.3B |
@@ -43,7 +43,7 @@ The [active catalog](https://api.openmodels.run/api/catalog/routes) lists **493 
 | Cohere For AI | Tiny Aya, Aya Expanse 32B |
 | Zhipu | GLM-5.4, GLM-5.3-Prime, GLM-5.3-FlashX, GLM-5.3-Flash, GLM-5.3, GLM-5.2, GLM-5.1, GLM-4.7 |
 | MiniMax | MiniMax M4, MiniMax M3.1 Flash, MiniMax M3, MiniMax M2.7 |
-| China Telecom (TeleAI) | Xing4.1 Preview, Xing4.0-29B-A4B |
+| China Telecom (TeleAI) | Xing4.1 Flash, Xing4.1 Preview, Xing4.0-29B-A4B |
 | Sarvam AI | Sarvam-M, Sarvam-105B, Sarvam-30B, Sarvam-1 |
 | Sakana AI | Sakana Fugu Ultra v2, Sakana Fugu Max, Sakana Namazu, Sakana Fugu Ultra, Sakana Fugu |
 | Motif Technologies | Motif 3 Beta |
@@ -246,7 +246,7 @@ The [mapping schema](schemas/mapping.schema.json) requires `model_id`, `provider
 - Set `context_window_override` when the provider confirms the route's context window, even if it equals the model default. See [Arka 1.2 Max on BuildItOmi](mappings/builditomi/arka-1-2-max.yaml). When only the model default is known, omit the field or set it to `null`.
 - Use `maximum_output_tokens` for the provider's published per-response limit. Cite the source and enter a positive integer up to 10,000,000. Omit the field or set it to `null` when unknown.
 - Both `requests_per_minute` and `tokens_per_minute` are required under `rate_limits`. Use positive integers or `null` for unpublished or account-specific limits.
-- List only regions covered by the provider's `regions`. Use `available_regions: []` when the deployment regions for this model are unpublished.
+- List only regions covered by the provider's `regions`. When the provider confirms a US or EU deployment for this model without specifying a zone, use `us` or `eu` respectively. Keep `available_regions: []` if the provider publishes no location for this model.
 
 #### Route restrictions
 

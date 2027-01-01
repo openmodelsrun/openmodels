@@ -216,8 +216,8 @@
       "uniqueItems": true,
       "items": {
         "type": "string",
-        "description": "Named region, 'eu' for EU-wide service without a specified zone, or 'global'.",
-        "pattern": "^([a-z]{2}-[a-z]+-\\d+|eu|global)$",
+        "description": "A named zone, 'us' for the United States, 'eu' for the European Union, or 'global'.",
+        "pattern": "^([a-z]{2}-[a-z]+-\\d+|us|eu|global)$",
         "minLength": 1,
         "maxLength": 50
       }

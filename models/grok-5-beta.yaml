@@ -1,0 +1,33 @@
+# Sources checked 2027-01-01:
+# https://spacexsi.com/news/grok-5
+# https://docs.grok.com/developers/grok-5-beta
+id: grok-5-beta
+name: Grok 5 Beta
+description: >-
+  xAI's reasoning model accepts text and images, writes code, and calls tools
+  through the Responses API. Access is limited to selected enterprise teams
+  during the beta. The 576,000-token context includes up to 128,000 output
+  tokens by default. Beta prices per million tokens are $1 for input, $0.10 for
+  cached input, and $3 for output. At 256,000 prompt tokens or more, the entire
+  request costs $2, $0.20, and $6 per million tokens, respectively.
+capabilities:
+  - chat
+  - completion
+  - function-calling
+  - vision
+  - code-generation
+  - reasoning
+modalities:
+  - text
+  - image
+  - code
+context_window: 576000
+licensing: proprietary
+openness_status: proprietary
+weights_available: false
+local_deployment_support: false
+country: us
+release_date: "2026-12-31"
+lifecycle_status: active
+created_at: "2026-12-31T00:00:00.000Z"
+updated_at: "2027-01-01T00:00:00.000Z"
