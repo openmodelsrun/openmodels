@@ -7,23 +7,34 @@ import yaml
 from validate_registry import RegistryValidator
 
 
-class MappingOutputLimitTest(unittest.TestCase):
+class MappingTokenLimitTest(unittest.TestCase):
+    fields = ("maximum_input_tokens", "maximum_output_tokens")
+
     def setUp(self):
         root = Path(__file__).resolve().parent
         self.validator = RegistryValidator(root).mapping_validator
         self.mapping = yaml.safe_load((root / "mappings/.example-extended-pricing.yaml").read_text())
-        self.mapping.pop("maximum_output_tokens", None)
+        for field in self.fields:
+            self.mapping.pop(field, None)
 
-    def test_output_limit_is_optional(self):
+    def test_limits_are_independently_optional(self):
         self.validator.validate(self.mapping)
-        for limit in (None, 1, 8192, 10_000_000):
-            with self.subTest(limit=limit):
-                self.validator.validate({**self.mapping, "maximum_output_tokens": limit})
+        for field in self.fields:
+            for limit in (None, 1, 8192, 10_000_000):
+                with self.subTest(field=field, limit=limit):
+                    self.validator.validate({**self.mapping, field: limit})
 
-    def test_invalid_output_limits_are_rejected(self):
-        for limit in (0, -1, 1.5, "8192", True, 10_000_001):
-            with self.subTest(limit=limit):
-                self.assertFalse(self.validator.is_valid({**self.mapping, "maximum_output_tokens": limit}))
+    def test_input_and_output_can_share_a_context_window(self):
+        self.validator.validate({
+            **self.mapping, "context_window_override": 262144,
+            "maximum_input_tokens": 262144, "maximum_output_tokens": 32768,
+        })
+
+    def test_invalid_limits_are_rejected(self):
+        for field in self.fields:
+            for limit in (0, -1, 1.5, "8192", True, 10_000_001):
+                with self.subTest(field=field, limit=limit):
+                    self.assertFalse(self.validator.is_valid({**self.mapping, field: limit}))
 
 
 class MappingRegionsTest(unittest.TestCase):

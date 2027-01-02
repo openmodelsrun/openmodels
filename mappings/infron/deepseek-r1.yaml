@@ -17,7 +17,9 @@ rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 context_window_override: 163840
+# max_input_tokens from https://llm.onerouter.pro/v1/models (checked 2027-01-02).
+maximum_input_tokens: 163840
 maximum_output_tokens: 163840
 available_regions: [us]
 created_at: "2027-01-01T21:27:00.000Z"
-updated_at: "2027-01-02T08:01:00.000Z"
+updated_at: "2027-01-02T15:51:00.000Z"

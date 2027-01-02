@@ -244,7 +244,8 @@ The [mapping schema](schemas/mapping.schema.json) requires `model_id`, `provider
 
 - Copy `provider_model_name` exactly as the provider expects it in API requests. It can differ from the registry's `model_id`.
 - Set `context_window_override` when the provider confirms the route's context window, even if it equals the model default. See [Arka 1.2 Max on BuildItOmi](mappings/builditomi/arka-1-2-max.yaml). When only the model default is known, omit the field or set it to `null`.
-- Use `maximum_output_tokens` for the provider's published per-response limit. Cite the source and enter a positive integer up to 10,000,000. Omit the field or set it to `null` when unknown.
+- Use `maximum_input_tokens` for the provider's published input limit per request and `maximum_output_tokens` for its output limit per response. Cite the source for each known limit and enter a positive integer up to 10,000,000. See [Qwen3 on Infron](mappings/infron/qwen3-30b-a3b-instruct-2507.yaml).
+- Omit each unpublished limit or set it to `null`. A context window alone does not establish either limit. Input and output must still fit within the shared context window.
 - Both `requests_per_minute` and `tokens_per_minute` are required under `rate_limits`. Use positive integers or `null` for unpublished or account-specific limits.
 - List only regions covered by the provider's `regions`. When the provider confirms a US or EU deployment for this model without specifying a zone, use `us` or `eu` respectively. Keep `available_regions: []` if the provider publishes no location for this model.
 
