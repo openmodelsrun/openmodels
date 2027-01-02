@@ -9,8 +9,11 @@ rate_limits:
   requests_per_minute: 300
   tokens_per_minute: 500000
 context_window_override: null
+# max_output_tokens for deepseek-v4-pro (checked 2027-01-02). https://api-docs.deepseek.com/api/list-models/
+# Additional limit reference. https://api-docs.deepseek.com/api/create-chat-completion/
+maximum_output_tokens: 393216
 available_regions:
   - us-east-1
   - global
 created_at: "2026-04-24T00:00:00.000Z"
-updated_at: "2026-05-01T00:00:00.000Z"
+updated_at: "2027-01-02T17:03:00.000Z"

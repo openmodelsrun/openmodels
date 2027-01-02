@@ -15,6 +15,8 @@ rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 context_window_override: null
+# Max output for synchronous Messages requests (checked 2027-01-02). https://platform.claude.com/docs/en/models/opus-5-6/overview
+maximum_output_tokens: 128000
 available_regions: []
 created_at: "2026-12-21T00:00:00.000Z"
-updated_at: "2026-12-22T00:00:00.000Z"
+updated_at: "2027-01-02T17:03:00.000Z"

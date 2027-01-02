@@ -9,8 +9,11 @@ rate_limits:
   requests_per_minute: 300
   tokens_per_minute: 500000
 context_window_override: null
+# Maximum output (128K) for glm-5.2 (checked 2027-01-02). https://docs.bigmodel.cn/cn/guide/models/text/glm-5.2
+# Additional limit reference. https://docs.bigmodel.cn/cn/coding-plan/tool/openclaw
+maximum_output_tokens: 131072
 available_regions:
   - us-east-1
   - global
 created_at: "2026-06-13T00:00:00.000Z"
-updated_at: "2026-06-13T00:00:00.000Z"
+updated_at: "2027-01-02T17:03:00.000Z"

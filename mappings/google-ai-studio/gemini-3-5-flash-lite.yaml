@@ -11,11 +11,12 @@ rate_limits:
 # Gemini 3 uses separate input and output budgets. The context here is the input budget.
 # https://aistudio.google.com/docs/tokens#context-window (checked 2027-01-02)
 context_window_override: 1048576
-# Input token limit (checked 2027-01-02): https://aistudio.google.com/docs/models/gemini-3.5-flash-lite
+# Input and output token limits (checked 2027-01-02). https://aistudio.google.com/docs/models/gemini-3.5-flash-lite
 maximum_input_tokens: 1048576
+maximum_output_tokens: 65536
 available_regions:
   - us-east-1
   - eu-west-1
   - global
 created_at: "2026-07-21T00:00:00.000Z"
-updated_at: "2027-01-02T16:27:00.000Z"
+updated_at: "2027-01-02T17:03:00.000Z"

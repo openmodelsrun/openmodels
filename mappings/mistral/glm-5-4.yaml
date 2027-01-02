@@ -19,7 +19,9 @@ rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 context_window_override: null
+# maxOutputTokens (checked 2027-01-02). https://docs.mistral.ai/models/zai-glm-5-4
+maximum_output_tokens: 128000
 available_regions:
   - eu-west-1
 created_at: "2026-12-02T00:00:00.000Z"
-updated_at: "2026-12-24T09:48:36.000Z"
+updated_at: "2027-01-02T17:03:00.000Z"
