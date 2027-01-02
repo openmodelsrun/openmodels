@@ -1,0 +1,16 @@
+# Source: https://api.sidehop.com/v1/models (public, no login; checked 2027-01-01).
+model_id: qwen3-8-flash
+provider_id: sidehop
+provider_model_name: qwen3.8-flash
+pricing:
+  input_per_million: 0.1
+  output_per_million: 0.34
+  cache_read_per_million: 0.011
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 1000000
+available_regions: []
+created_at: "2027-01-01T00:00:00.000Z"
+updated_at: "2027-01-01T00:00:00.000Z"
