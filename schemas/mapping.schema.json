@@ -120,6 +120,12 @@
       "minimum": 1,
       "maximum": 10000000
     },
+    "maximum_input_tokens": {
+      "type": ["integer", "null"],
+      "description": "Maximum input tokens per request published by this provider for this model. Omit or set to null if unpublished.",
+      "minimum": 1,
+      "maximum": 10000000
+    },
     "maximum_output_tokens": {
       "type": ["integer", "null"],
       "description": "Maximum output tokens per response published by this provider for this model. Omit or set to null if unpublished.",

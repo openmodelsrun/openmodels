@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- The [mapping schema](schemas/mapping.schema.json) now accepts `maximum_input_tokens` for published input limits per request. [Infron](https://llm.onerouter.pro/v1/models) lists 163,840 for [DeepSeek R1-0528](mappings/infron/deepseek-r1.yaml) and 262,144 for [Qwen3 30B A3B Instruct 2507](mappings/infron/qwen3-30b-a3b-instruct-2507.yaml).
 - [Grok 5 Beta](models/grok-5-beta.yaml) is available to selected enterprise teams through the [xAI Responses API](mappings/xai/grok-5-beta.yaml). The mapping lists beta prices for prompts below 256,000 tokens. At or above that threshold all three rates double for the entire request.
 - [Xing4.1 Flash](models/xing-4-1-flash.yaml) adds Apache 2.0 weights for self-hosting, separate from Xing4.1 Preview.
 - [Kimi K3.2 Flash](models/kimi-k3-2-flash.yaml) now has metered routes on [Moonshot AI](mappings/moonshot/kimi-k3-2-flash.yaml) and [OpenRouter](mappings/openrouter/kimi-k3-2-flash.yaml) alongside MartLLM and OpenCode Go.
