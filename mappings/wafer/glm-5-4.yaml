@@ -1,0 +1,18 @@
+# Prices: https://www.wafer.ai/pricing.json (public, no login; checked 2027-01-01).
+# Model ID and token limits: https://pass.wafer.ai/v1/models/GLM-5.4 (public, no login; checked 2027-01-01).
+model_id: glm-5-4
+provider_id: wafer
+provider_model_name: GLM-5.4
+pricing:
+  input_per_million: 1.2
+  output_per_million: 4.0
+  cache_read_per_million: 0.22
+  currency: USD
+rate_limits:
+  requests_per_minute: null
+  tokens_per_minute: null
+context_window_override: 1048576
+maximum_output_tokens: 262144
+available_regions: []
+created_at: "2027-01-01T00:00:00.000Z"
+updated_at: "2027-01-01T00:00:00.000Z"
