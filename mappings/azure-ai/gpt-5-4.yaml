@@ -9,9 +9,11 @@ rate_limits:
   requests_per_minute: 500
   tokens_per_minute: 800000
 context_window_override: null
+# Input column for gpt-5.4 (checked 2027-01-02): https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure#gpt-54
+maximum_input_tokens: 922000
 available_regions:
   - us-east-1
   - us-west-2
   - eu-west-1
 created_at: "2026-03-07T00:00:00.000Z"
-updated_at: "2026-05-11T00:00:00.000Z"
+updated_at: "2027-01-02T16:18:00.000Z"

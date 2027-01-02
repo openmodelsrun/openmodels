@@ -10,10 +10,13 @@ pricing:
 rate_limits:
   requests_per_minute: 360
   tokens_per_minute: 4000000
-context_window_override: null
+context_window_override: 1048576
+# Input token limit for standard Gemini 3 models (checked 2027-01-02): https://docs.cloud.google.com/gemini/platform/models/capabilities/document-understanding
+# Model ID and context window: https://docs.cloud.google.com/gemini/platform/models/gemini/3-flash
+maximum_input_tokens: 1048576
 available_regions:
   - us-east-1
   - eu-west-1
   - global
 created_at: "2026-05-19T00:00:00.000Z"
-updated_at: "2026-05-19T00:00:00.000Z"
+updated_at: "2027-01-02T16:27:00.000Z"

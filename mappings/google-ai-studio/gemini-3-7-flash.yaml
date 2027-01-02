@@ -8,10 +8,15 @@ pricing:
 rate_limits:
   requests_per_minute: 15
   tokens_per_minute: 1000000
-context_window_override: null
+# Gemini 3 uses separate input and output budgets. The context here is the input budget.
+# https://aistudio.google.com/docs/tokens#context-window (checked 2027-01-02)
+context_window_override: 1048576
+# Input token limit (checked 2027-01-02): https://aistudio.google.com/docs/models/gemini-3.7-flash
+# Google redirects this API ID to gemini-3.8-flash, which has the same input limit.
+maximum_input_tokens: 1048576
 available_regions:
   - us-east-1
   - eu-west-1
   - global
 created_at: "2026-08-13T00:00:00.000Z"
-updated_at: "2026-08-13T00:00:00.000Z"
+updated_at: "2027-01-02T16:27:00.000Z"
