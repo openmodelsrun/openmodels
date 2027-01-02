@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Set the context window to 1,048,576 tokens on seven Gemini 3 routes each in [Google Cloud](mappings/google/) and [Google AI Studio](mappings/google-ai-studio/). [AI Studio](https://aistudio.google.com/docs/tokens#context-window) tracks output separately. [GPT-5 on Azure](mappings/azure-ai/gpt-5.yaml) has a 400,000-token window and accepts up to 272,000 input tokens.
 - Recorded published input limits for 32 more mappings across Azure AI, Google Cloud Vertex AI, Google AI Studio, Mistral AI, OpenAI, OpenRouter and xAI. Each mapping cites the source. For [OpenRouter](mappings/openrouter/), every listed endpoint had to report the same prompt limit.
 - The [mapping schema](schemas/mapping.schema.json) now accepts `maximum_input_tokens` for published input limits per request. [Infron](https://llm.onerouter.pro/v1/models) lists 163,840 for [DeepSeek R1-0528](mappings/infron/deepseek-r1.yaml) and 262,144 for [Qwen3 30B A3B Instruct 2507](mappings/infron/qwen3-30b-a3b-instruct-2507.yaml).
 - [Grok 5 Beta](models/grok-5-beta.yaml) is available to selected enterprise teams through the [xAI Responses API](mappings/xai/grok-5-beta.yaml). The mapping lists beta prices for prompts below 256,000 tokens. At or above that threshold all three rates double for the entire request.
