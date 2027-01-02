@@ -10,8 +10,10 @@ rate_limits:
   requests_per_minute: 300
   tokens_per_minute: 500000
 context_window_override: null
+# maxPromptLength for grok-4.7 across all listed clusters (checked 2027-01-02): https://docs.grok.com/developers/models
+maximum_input_tokens: 500000
 available_regions:
   - us-east-1
   - global
 created_at: "2026-09-21T00:00:00.000Z"
-updated_at: "2026-10-01T00:00:00.000Z"
+updated_at: "2027-01-02T16:18:00.000Z"

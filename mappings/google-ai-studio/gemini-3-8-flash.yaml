@@ -10,9 +10,11 @@ rate_limits:
   requests_per_minute: 15
   tokens_per_minute: 1000000
 context_window_override: null
+# Input token limit (checked 2027-01-02): https://aistudio.google.com/docs/models/gemini-3.8-flash
+maximum_input_tokens: 1048576
 available_regions:
   - us-east-1
   - eu-west-1
   - global
 created_at: "2026-09-02T00:00:00.000Z"
-updated_at: "2026-10-01T00:00:00.000Z"
+updated_at: "2027-01-02T16:18:00.000Z"

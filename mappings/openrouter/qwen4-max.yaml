@@ -13,7 +13,9 @@ rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
 context_window_override: null
+# max_prompt_tokens on all 2 listed endpoints (checked 2027-01-02): https://openrouter.ai/api/v1/models/qwen/qwen4-max/endpoints
+maximum_input_tokens: 991808
 available_regions:
   - us-east-1
 created_at: "2026-11-24T00:00:00.000Z"
-updated_at: "2026-11-24T00:00:00.000Z"
+updated_at: "2027-01-02T16:18:00.000Z"
