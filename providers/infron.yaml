@@ -1,0 +1,24 @@
+# API and authentication: https://infron.ai/docs/frameworks-and-integrations/openai-sdk
+# Partner routes and regions checked 2027-01-02:
+# https://infron.ai/models/qwen/qwen3-30b-a3b-instruct-2507
+# https://infron.ai/models/deepseek/deepseek-r1-0528
+# https://infron.ai/docs/routing-and-gateway/inference-provider-routing
+id: infron
+name: Infron
+description: >-
+  Infron routes OpenAI-compatible chat completions to inference providers.
+  Use the full model ID, including its prefix. The DeepSeek R1 mapping
+  serves R1-0528 through DeepInfra. EU and US describe the listed partner
+  deployments. By default, requests can fall back to another region if no
+  eligible endpoint matches. These regions do not guarantee data residency.
+  See the Infron Privacy Policy at https://infron.ai/privacy-policy
+website: https://infron.ai
+api_documentation: https://infron.ai/docs/frameworks-and-integrations/openai-sdk
+pricing_url: https://infron.ai/models
+api_base_url: https://llm.onerouter.pro/v1
+auth_type: bearer
+# Locations of the mapped partner deployments, not a data residency guarantee.
+regions: [eu, us]
+compatibility: openai
+created_at: "2027-01-01T21:27:00.000Z"
+updated_at: "2027-01-02T08:01:00.000Z"
