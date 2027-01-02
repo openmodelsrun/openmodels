@@ -1,13 +1,13 @@
-# Standard route, rates and limits: https://infron.ai/models/deepseek/deepseek-r1 (checked 2027-01-01).
+# Standard route, rates and limits: https://infron.ai/models/deepseek/deepseek-r1-0528 (checked 2027-01-02).
 model_id: deepseek-r1
 provider_id: infron
-provider_model_name: deepseek/deepseek-r1
+provider_model_name: deepseek/deepseek-r1-0528
 route_restrictions:
   routing: partner
   partner_name: DeepInfra
   text_only: true
-  source_url: https://infron.ai/models/deepseek/deepseek-r1
-  checked_at: "2027-01-01"
+  source_url: https://infron.ai/models/deepseek/deepseek-r1-0528
+  checked_at: "2027-01-02"
 pricing:
   input_per_million: 0.5
   output_per_million: 2.15
@@ -20,4 +20,4 @@ context_window_override: 163840
 maximum_output_tokens: 163840
 available_regions: [us]
 created_at: "2027-01-01T21:27:00.000Z"
-updated_at: "2027-01-01T21:27:00.000Z"
+updated_at: "2027-01-02T08:01:00.000Z"
