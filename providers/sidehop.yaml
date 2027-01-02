@@ -3,6 +3,9 @@ name: Sidehop
 description: >-
   OpenAI-compatible inference API for open-weight and uncensored models, with streaming,
   tool calling and JSON schema output. Prices are per million tokens in USD.
+  Reasoning tokens are billed at the output rate. Kimi K3.2 Flash always reasons, even with
+  reasoning_effort set to none, so you can pay for more tokens than the answer shows.
+  Some other models always reason too; see https://sidehop.com/docs/models/.
   Prices, context limits and tool support are published in the public model feed at https://api.sidehop.com/v1/models.
   Docs: https://sidehop.com/docs/. Pricing: https://sidehop.com/pricing/.
   Privacy Policy: https://sidehop.com/privacy/.
@@ -15,4 +18,4 @@ auth_type: bearer
 regions: []
 compatibility: openai
 created_at: "2026-12-21T00:00:00.000Z"
-updated_at: "2026-12-29T18:38:55.000Z"
+updated_at: "2027-01-02T00:00:00.000Z"

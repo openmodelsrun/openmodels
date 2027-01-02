@@ -1,4 +1,4 @@
-# Source: https://api.sidehop.com/v1/models (public, no login; checked 2027-01-01).
+# Source: https://api.sidehop.com/v1/models (public, no login; checked 2027-01-02).
 model_id: gemma-4-26b
 provider_id: sidehop
 provider_model_name: gemma-4-26b-a4b
@@ -10,7 +10,7 @@ pricing:
 rate_limits:
   requests_per_minute: null
   tokens_per_minute: null
-context_window_override: null
+context_window_override: 262144
 available_regions: []
 created_at: "2026-12-21T00:00:00.000Z"
-updated_at: "2027-01-01T00:00:00.000Z"
+updated_at: "2027-01-02T00:00:00.000Z"
