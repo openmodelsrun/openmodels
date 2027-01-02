@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Added published maximum output token counts to 184 mappings across 27 providers. [OpenRouter](mappings/openrouter/) limits require agreement across listed endpoints. [Hugging Face](mappings/hugging-face/) limits follow the serving partner named in each mapping.
+- Set the [Kimi K3](mappings/moonshot/kimi-k3.yaml) context window on Moonshot to 1,048,576 tokens. The maximum completion shares that window with the input.
 - Set the context window to 1,048,576 tokens on seven Gemini 3 routes each in [Google Cloud](mappings/google/) and [Google AI Studio](mappings/google-ai-studio/). [AI Studio](https://aistudio.google.com/docs/tokens#context-window) tracks output separately. [GPT-5 on Azure](mappings/azure-ai/gpt-5.yaml) has a 400,000-token window and accepts up to 272,000 input tokens.
 - Recorded published input limits for 32 more mappings across Azure AI, Google Cloud Vertex AI, Google AI Studio, Mistral AI, OpenAI, OpenRouter and xAI. Each mapping cites the source. For [OpenRouter](mappings/openrouter/), every listed endpoint had to report the same prompt limit.
 - The [mapping schema](schemas/mapping.schema.json) now accepts `maximum_input_tokens` for published input limits per request. [Infron](https://llm.onerouter.pro/v1/models) lists 163,840 for [DeepSeek R1-0528](mappings/infron/deepseek-r1.yaml) and 262,144 for [Qwen3 30B A3B Instruct 2507](mappings/infron/qwen3-30b-a3b-instruct-2507.yaml).

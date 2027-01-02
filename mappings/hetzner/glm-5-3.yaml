@@ -13,7 +13,9 @@ rate_limits:
   requests_per_minute: 100
   tokens_per_minute: null
 context_window_override: 1048576
+# Per-request output limit including reasoning tokens verified in the provider catalog on 2027-01-02.
+maximum_output_tokens: 65536
 available_regions:
   - eu
 created_at: "2026-12-08T00:00:00.000Z"
-updated_at: "2026-12-08T00:00:00.000Z"
+updated_at: "2027-01-02T17:03:00.000Z"
